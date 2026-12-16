@@ -131,7 +131,7 @@ export default function Home() {
                 "linear-gradient(180deg, rgba(13,18,24,0.72) 0%, rgba(13,18,24,0.5) 40%, rgba(13,18,24,0.84) 100%), linear-gradient(90deg, rgba(13,18,24,0.8) 0%, rgba(13,18,24,0.45) 55%, rgba(13,18,24,0.15) 100%)",
             }}
           />
-          <div className="mx-auto flex min-h-[calc(100svh-7.5rem)] max-w-6xl flex-col justify-center px-5 pb-16 pt-14 sm:px-6 sm:pb-20 sm:pt-20 lg:pb-24 lg:pt-24">
+          <div className="mx-auto flex min-h-[calc(100svh-7.5rem)] max-w-6xl flex-col justify-center px-5 pb-14 pt-12 sm:px-6 sm:pb-16 sm:pt-16 lg:pb-16 lg:pt-16">
             <div className="max-w-3xl">
               <p className="eyebrow" style={{ color: "var(--color-gold)" }}>
                 {hero.eyebrow}
