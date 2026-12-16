@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { BookingLink } from "@/components/site/BookingLink";
 import { EditorialPage } from "@/components/site/EditorialPage";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { SITE_URL } from "@/lib/site-url";
@@ -344,9 +345,9 @@ export default function MethodeActivePage() {
             L’appel découverte sert à préciser votre niveau, les textes que vous
             souhaitez lire et le rythme réaliste pour y parvenir.
           </p>
-          <Link href="/#reservation" className="btn btn-primary mt-6">
-            Demander un appel découverte
-          </Link>
+          <BookingLink className="btn btn-primary mt-6">
+            Réserver un appel découverte
+          </BookingLink>
         </div>
       </EditorialPage>
     </>

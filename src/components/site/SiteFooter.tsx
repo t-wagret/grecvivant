@@ -1,6 +1,8 @@
 import Link from "next/link";
-import { Monogram } from "./Monogram";
 import { site, nav } from "@/content/site";
+import { telHref } from "@/lib/tel-href";
+import { BookingLink } from "./BookingLink";
+import { Monogram } from "./Monogram";
 
 export function SiteFooter() {
   return (
@@ -21,8 +23,8 @@ export function SiteFooter() {
           opacity: 0.35,
         }}
       />
-      <div className="mx-auto max-w-5xl px-6 py-14">
-        <div className="flex flex-col gap-10 md:flex-row md:justify-between">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 py-14">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.3fr]">
           <div style={{ maxWidth: "30rem" }}>
             <div className="flex items-center gap-3">
               <Monogram tone="light" />
@@ -45,13 +47,13 @@ export function SiteFooter() {
             </p>
           </div>
 
-          <nav className="flex flex-col gap-3" aria-label="Guides et auteur">
+          <nav className="flex flex-col" aria-label="Guides et auteur">
             <p className="eyebrow" style={{ color: "var(--color-gold)" }}>
               Approfondir
             </p>
             <Link
               href="/methode-active-grec-ancien"
-              className="text-[0.98rem] hover:underline"
+              className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
               style={{ color: "rgba(251,245,230,0.9)" }}
             >
               Méthode active et grec ancien
@@ -59,29 +61,29 @@ export function SiteFooter() {
             <Link
               href="/thibault-wagret"
               rel="author"
-              className="text-[0.98rem] hover:underline"
+              className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
               style={{ color: "rgba(251,245,230,0.9)" }}
             >
               Thibault Wagret
             </Link>
             <Link
               href="/ressources"
-              className="text-[0.98rem] hover:underline"
+              className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
               style={{ color: "rgba(251,245,230,0.9)" }}
             >
               Ressources à venir
             </Link>
           </nav>
 
-          <nav className="flex flex-col gap-3" aria-label="Pied de page">
+          <nav className="flex flex-col" aria-label="Pied de page">
             <p className="eyebrow" style={{ color: "var(--color-gold)" }}>
               Naviguer
             </p>
             {nav.map((l) => (
               <Link
                 key={l.href}
-                href={`/${l.href}`}
-                className="text-[0.98rem] hover:underline"
+                href={l.href}
+                className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
                 style={{ color: "rgba(251,245,230,0.9)" }}
               >
                 {l.label}
@@ -89,19 +91,47 @@ export function SiteFooter() {
             ))}
             <Link
               href="/communaute"
-              className="text-[0.98rem] hover:underline"
+              className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
               style={{ color: "rgba(251,245,230,0.9)" }}
             >
               Communauté
             </Link>
+            <Link
+              href="/connexion"
+              className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
+              style={{ color: "rgba(251,245,230,0.9)" }}
+            >
+              Connexion
+            </Link>
+          </nav>
+
+          <div className="flex flex-col">
+            <p className="eyebrow" style={{ color: "var(--color-gold)" }}>
+              Contact
+            </p>
             <a
               href={`mailto:${site.email}`}
-              className="text-[0.98rem] hover:underline"
+              className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
               style={{ color: "rgba(251,245,230,0.9)" }}
             >
               {site.email}
             </a>
-          </nav>
+            {site.phone && (
+              <a
+                href={telHref(site.phone)}
+                className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
+                style={{ color: "rgba(251,245,230,0.9)" }}
+              >
+                {site.phone}
+              </a>
+            )}
+            <BookingLink
+              className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
+              style={{ color: "rgba(251,245,230,0.9)" }}
+            >
+              Prendre rendez-vous
+            </BookingLink>
+          </div>
         </div>
 
         <div

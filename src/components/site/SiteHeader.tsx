@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { BookingLink } from "./BookingLink";
 import { Monogram } from "./Monogram";
 import { site, nav } from "@/content/site";
 
@@ -79,40 +80,31 @@ export function SiteHeader() {
 
           {/* Navigation bureau */}
           <nav
-            className="hidden lg:flex items-center gap-7"
+            className="hidden lg:flex items-center gap-5 xl:gap-7"
             aria-label="Navigation principale"
           >
             {nav.map((l) => (
               <Link
                 key={l.href}
-                href={`/${l.href}`}
-                className="text-[0.98rem] transition-colors"
+                href={l.href}
+                className="whitespace-nowrap text-[0.98rem] transition-colors"
                 style={{ color: "var(--color-ink)" }}
               >
                 {l.label}
               </Link>
             ))}
-            <Link
-              href="/communaute"
-              className="text-[0.98rem] transition-colors"
-              style={{ color: "var(--color-ink)" }}
-            >
-              Communauté
-            </Link>
           </nav>
 
           {/* Actions bureau */}
           <div className="hidden lg:flex items-center gap-3 shrink-0">
             <Link
               href="/connexion"
-              className="text-[0.95rem]"
+              className="hidden text-[0.95rem] xl:inline"
               style={{ color: "var(--color-accent-dark)" }}
             >
               Connexion
             </Link>
-            <Link href="/#reservation" className="btn btn-primary">
-              Réserver un appel
-            </Link>
+            <BookingLink className="btn btn-primary">Prendre rendez-vous</BookingLink>
           </div>
 
           {/* Bouton menu mobile */}
@@ -155,6 +147,8 @@ export function SiteHeader() {
             background: "var(--color-bg)",
             borderTop: "1px solid var(--color-line)",
             borderBottom: "1px solid var(--color-line)",
+            maxHeight: "calc(100dvh - 4.75rem)",
+            overflowY: "auto",
           }}
         >
           <nav
@@ -165,7 +159,7 @@ export function SiteHeader() {
             {nav.map((l) => (
               <Link
                 key={l.href}
-                href={`/${l.href}`}
+                href={l.href}
                 onClick={() => setOpen(false)}
                 className="py-3 text-[1.1rem]"
                 style={{
@@ -176,32 +170,19 @@ export function SiteHeader() {
                 {l.label}
               </Link>
             ))}
-            <Link
-              href="/communaute"
+            <BookingLink
               onClick={() => setOpen(false)}
-              className="py-3 text-[1.1rem]"
-              style={{
-                color: "var(--color-ink)",
-                borderBottom: "1px solid var(--color-line)",
-              }}
+              className="btn btn-primary mt-4 w-full"
             >
-              Communauté
-            </Link>
-            <Link
-              href="/connexion"
-              onClick={() => setOpen(false)}
-              className="py-3 text-[1.1rem]"
-              style={{ color: "var(--color-accent-dark)" }}
+              Prendre rendez-vous
+            </BookingLink>
+            <a
+              href={`mailto:${site.email}`}
+              className="inline-flex min-h-11 items-center justify-center text-[1rem]"
+              style={{ color: "var(--color-ink-soft)" }}
             >
-              Connexion
-            </Link>
-            <Link
-              href="/#reservation"
-              onClick={() => setOpen(false)}
-              className="btn btn-primary mt-3"
-            >
-              Réserver un appel découverte
-            </Link>
+              {site.email}
+            </a>
           </nav>
         </div>
       )}

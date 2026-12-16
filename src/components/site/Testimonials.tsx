@@ -3,8 +3,7 @@ import type { Quote } from "@/content/site";
 
 /**
  * Section témoignages RÉUTILISABLE.
- * Ne rend RIEN tant qu'il n'y a pas de vrais avis (quotes vide) — il suffira
- * de remplir `temoignages.quotes` dans src/content/site.ts pour l'afficher.
+ * Ne rend RIEN si `temoignages.quotes` (src/content/site.ts) est vide.
  */
 export function Testimonials({
   id,
@@ -31,7 +30,7 @@ export function Testimonials({
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-6 py-20 lg:py-24">
         <SectionHeading eyebrow={eyebrow} title={heading} align="center" />
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <div className="mx-auto mt-12 grid max-w-5xl gap-6 md:grid-cols-2">
           {quotes.map((q, i) => (
             <figure key={i} className="card p-7 flex flex-col">
               <span

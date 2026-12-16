@@ -246,8 +246,8 @@
   font-weight: 500;
   font-size: 0.97rem;
   letter-spacing: 0.005em;
-  line-height: 1;
-  padding: 0.95rem 1.6rem;
+  line-height: 1.25; /* libellés sur deux lignes lisibles sur mobile */
+  padding: 0.85rem 1.6rem;
   border-radius: 3px;
   border: 1px solid transparent;
   cursor: pointer;

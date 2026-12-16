@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { BookingLink } from "@/components/site/BookingLink";
 import { EditorialPage } from "@/components/site/EditorialPage";
 import { StructuredData } from "@/components/seo/StructuredData";
 import { SITE_URL } from "@/lib/site-url";
@@ -203,9 +204,9 @@ export default function ThibaultWagretPage() {
             Débutant, étudiant ou lecteur déjà avancé : l’appel découverte permet
             de définir un point de départ et un parcours réaliste.
           </p>
-          <Link href="/#reservation" className="btn btn-primary mt-6">
-            Demander un appel découverte
-          </Link>
+          <BookingLink className="btn btn-primary mt-6">
+            Réserver un appel découverte
+          </BookingLink>
         </div>
       </EditorialPage>
     </>

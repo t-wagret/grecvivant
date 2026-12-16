@@ -5,12 +5,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: SITE_URL,
-      lastModified: "2026-08-25",
+      lastModified: "2026-12-16",
       changeFrequency: "monthly",
       priority: 1,
       images: [
         `${SITE_URL}/images/parthenon-colonnes.webp`,
-        `${SITE_URL}/images/acropole.webp`,
         `${SITE_URL}/images/thibault.webp`,
         `${SITE_URL}/images/sounion-coucher.webp`,
       ],

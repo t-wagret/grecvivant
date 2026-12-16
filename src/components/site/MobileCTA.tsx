@@ -1,42 +1,33 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
+import { BookingLink } from "./BookingLink";
 
 /**
- * Bouton flottant « Réserver un appel » sur mobile uniquement.
+ * Bouton flottant « Prendre rendez-vous » (Calendly) sur mobile uniquement.
  * (N'utilise PAS la classe .btn : sa règle display écraserait le masquage
  *  desktop. Le masquage ≥1024px est géré par la classe .mobile-cta en CSS.)
- * Apparaît après le héros, se masque quand la réservation est à l'écran.
+ * Apparaît après le héros, se masque dès que la réservation est à l'écran
+ * et jusqu'au pied de page, qui affichent déjà le lien et les coordonnées.
  */
 export function MobileCTA() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setVisible(window.scrollY > 600);
+    const target = document.getElementById("reservation");
+    const onScroll = () => {
+      const reached =
+        !!target &&
+        target.getBoundingClientRect().top < window.innerHeight * 0.7;
+      setVisible(window.scrollY > 600 && !reached);
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-
-    let io: IntersectionObserver | null = null;
-    const target = document.getElementById("reservation");
-    if (target && "IntersectionObserver" in window) {
-      io = new IntersectionObserver(
-        ([e]) => {
-          if (e.isIntersecting) setVisible(false);
-        },
-        { rootMargin: "0px 0px -30% 0px" },
-      );
-      io.observe(target);
-    }
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      io?.disconnect();
-    };
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   return (
-    <Link
-      href="#reservation"
+    <BookingLink
       className="mobile-cta"
       aria-hidden={!visible}
       tabIndex={visible ? 0 : -1}
@@ -60,7 +51,7 @@ export function MobileCTA() {
         pointerEvents: visible ? "auto" : "none",
       }}
     >
-      Réserver un appel découverte
-    </Link>
+      Prendre rendez-vous
+    </BookingLink>
   );
 }
