@@ -271,6 +271,16 @@
   border-color: var(--color-accent);
   color: var(--color-accent-dark);
 }
+.btn-hero-ghost {
+  background-color: rgba(251, 245, 230, 0.06);
+  color: var(--color-aegean-ink);
+  border-color: rgba(251, 245, 230, 0.55);
+}
+.btn-hero-ghost:hover {
+  border-color: var(--color-gold);
+  color: var(--color-surface);
+  background-color: rgba(251, 245, 230, 0.12);
+}
 .btn-on-dark {
   background-color: var(--color-surface);
   color: var(--color-accent-dark);

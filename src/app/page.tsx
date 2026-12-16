@@ -105,70 +105,129 @@ export default function Home() {
       <SiteHeader />
       <MobileCTA />
       <main id="contenu">
-        {/* ===================== HÉROS ===================== */}
-        <section id={hero.id}>
-          <div className="mx-auto max-w-6xl px-5 sm:px-6 pt-10 pb-16 lg:pt-20 lg:pb-24">
-            <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
-              <div>
-                <p className="eyebrow">{hero.eyebrow}</p>
-                <h1 className="h-hero mt-5" style={{ color: "var(--color-ink)" }}>
-                  {hero.heading}
-                </h1>
-                <p className="mt-6 text-[1.2rem] leading-relaxed" style={{ color: "var(--color-ink-soft)", maxWidth: "34rem" }}>
-                  {hero.subheading}
-                </p>
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <BookingLink className="btn btn-primary">{hero.ctaPrimary}</BookingLink>
-                  <Link href="#methode" className="btn btn-ghost">
-                    {hero.ctaSecondary}
-                  </Link>
-                </div>
-                <dl
-                  className="mt-10 grid max-w-[36rem] grid-cols-2 gap-x-8 gap-y-4 border-t pt-5"
-                  style={{ borderColor: "var(--color-line)" }}
-                >
-                  {logistique.map((b) => (
-                    <div key={b.label}>
-                      <dt className="eyebrow" style={{ fontSize: "0.66rem", letterSpacing: "0.12em" }}>
-                        {b.label}
-                      </dt>
-                      <dd
-                        className="mt-1 leading-snug"
-                        style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "1.1rem" }}
-                      >
-                        {b.value}
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
-              </div>
-
-              {/* Frontispice : photographie du Parthénon */}
-              <figure
-                className="card relative aspect-[4/3] lg:aspect-[4/5]"
-                style={{ overflow: "hidden", borderColor: "var(--color-gold)" }}
+        {/* ===================== HÉROS — Parthénon plein cadre ===================== */}
+        <section
+          id={hero.id}
+          className="relative isolate overflow-hidden"
+          style={{ color: "var(--color-aegean-ink)" }}
+        >
+          <Image
+            src="/images/parthenon-colonnes.webp"
+            alt=""
+            aria-hidden
+            fill
+            preload
+            quality={90}
+            sizes="100vw"
+            className="object-cover"
+            style={{ objectPosition: "center 32%", zIndex: -2 }}
+          />
+          <div
+            aria-hidden
+            className="absolute inset-0"
+            style={{
+              zIndex: -1,
+              background:
+                "linear-gradient(180deg, rgba(13,18,24,0.72) 0%, rgba(13,18,24,0.5) 40%, rgba(13,18,24,0.84) 100%), linear-gradient(90deg, rgba(13,18,24,0.8) 0%, rgba(13,18,24,0.45) 55%, rgba(13,18,24,0.15) 100%)",
+            }}
+          />
+          <div className="mx-auto flex min-h-[calc(100svh-7.5rem)] max-w-6xl flex-col justify-center px-5 pb-16 pt-14 sm:px-6 sm:pb-20 sm:pt-20 lg:pb-24 lg:pt-24">
+            <div className="max-w-3xl">
+              <p className="eyebrow" style={{ color: "var(--color-gold)" }}>
+                {hero.eyebrow}
+              </p>
+              <h1
+                className="h-hero mt-5"
+                style={{ color: "var(--color-surface)", textShadow: "0 1px 24px rgba(0,0,0,0.35)" }}
               >
-                <Image
-                  src="/images/parthenon-colonnes.webp"
-                  alt="Les colonnes du Parthénon, sur l'Acropole d'Athènes"
-                  fill
-                  preload
-                  sizes="(min-width: 1280px) 430px, (min-width: 1024px) 36vw, 100vw"
-                  className="img-warm"
-                  style={{ objectFit: "cover" }}
-                />
-                <figcaption
-                  className="absolute inset-x-0 bottom-0"
-                  style={{ padding: "2rem 1.5rem 1.25rem", background: "linear-gradient(to top, rgba(20,16,12,0.88), rgba(20,16,12,0))" }}
-                >
-                  <p className="grec" style={{ color: "var(--color-aegean-ink)", fontSize: "1.4rem" }} lang="grc">
-                    Ὅμηρος · Πλάτων · Σοφοκλῆς
-                  </p>
-                  <p className="italic" style={{ color: "rgba(251,245,230,0.85)", fontSize: "0.95rem" }}>
-                    Homère, Platon, Sophocle
-                  </p>
-                </figcaption>
-              </figure>
+                {hero.heading}
+              </h1>
+              <p
+                className="mt-6 text-[1.2rem] leading-relaxed"
+                style={{ color: "rgba(251,245,230,0.93)", maxWidth: "34rem" }}
+              >
+                {hero.subheading}
+              </p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <BookingLink className="btn btn-primary">{hero.ctaPrimary}</BookingLink>
+                <Link href="#methode" className="btn btn-hero-ghost">
+                  {hero.ctaSecondary}
+                </Link>
+              </div>
+              <p
+                className="mt-6 border-l-2 pl-3 text-[1rem] leading-snug"
+                style={{
+                  borderColor: "var(--color-gold)",
+                  color: "var(--color-surface)",
+                  fontFamily: "var(--font-ui)",
+                  maxWidth: "34rem",
+                }}
+              >
+                {hero.urgency}
+              </p>
+              <dl
+                className="mt-9 grid max-w-[36rem] grid-cols-2 gap-x-8 gap-y-4 border-t pt-5"
+                style={{ borderColor: "rgba(251,245,230,0.28)" }}
+              >
+                {logistique.map((b) => (
+                  <div key={b.label}>
+                    <dt
+                      className="eyebrow"
+                      style={{ color: "var(--color-gold)", fontSize: "0.66rem", letterSpacing: "0.12em" }}
+                    >
+                      {b.label}
+                    </dt>
+                    <dd
+                      className="mt-1 leading-snug"
+                      style={{
+                        color: "var(--color-surface)",
+                        fontFamily: "var(--font-display)",
+                        fontWeight: 600,
+                        fontSize: "1.1rem",
+                      }}
+                    >
+                      {b.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        {/* ===================== LE PROFESSEUR (Égée) ===================== */}
+        <section id={apropos.id} style={{ background: "var(--color-aegean)", color: "var(--color-aegean-ink)" }}>
+          <div className="mx-auto grid max-w-5xl gap-8 px-5 py-16 sm:px-6 md:grid-cols-[auto_1fr] md:items-center md:gap-14 lg:py-20">
+            <Image
+              src="/images/thibault.webp"
+              alt="Portrait de Thibault Wagret"
+              width={236}
+              height={236}
+              sizes="236px"
+              className="rounded-full"
+              style={{ border: "2px solid var(--color-gold)", width: "clamp(160px, 42vw, 236px)", aspectRatio: "1 / 1", objectFit: "cover" }}
+            />
+            <div>
+              <SectionHeading
+                tone="dark"
+                greek={greekTitles.professeur.greek}
+                gloss={greekTitles.professeur.gloss}
+                eyebrow={apropos.eyebrow}
+                title={apropos.heading}
+              />
+              <p className="mt-4 text-[1.1rem] leading-relaxed" style={{ color: "rgba(251,245,230,0.92)" }}>
+                {apropos.body}
+              </p>
+              <ul className="mt-5 flex list-disc flex-col gap-1.5 pl-5 marker:text-[var(--color-gold)]">
+                {apropos.bullets.map((b) => (
+                  <li key={b}>{b}</li>
+                ))}
+              </ul>
+              <p className="mt-4">
+                <Link href="/thibault-wagret" className="inline-flex min-h-11 items-center underline underline-offset-4" style={{ color: "var(--color-gold)" }}>
+                  Voir son parcours et ses publications
+                </Link>
+              </p>
             </div>
           </div>
         </section>
@@ -278,42 +337,6 @@ export default function Home() {
         {/* ===================== TÉMOIGNAGES ===================== */}
         <Testimonials id={temoignages.id} eyebrow={temoignages.eyebrow} greek={greekTitles.temoignages.greek} gloss={greekTitles.temoignages.gloss} heading={temoignages.heading} quotes={temoignages.quotes} />
 
-        {/* ===================== LE PROFESSEUR (Égée) ===================== */}
-        <section id={apropos.id} style={{ background: "var(--color-aegean)", color: "var(--color-aegean-ink)" }}>
-          <div className="mx-auto grid max-w-5xl gap-8 px-5 py-16 sm:px-6 md:grid-cols-[auto_1fr] md:items-center md:gap-14 lg:py-20">
-            <Image
-              src="/images/thibault.webp"
-              alt="Portrait de Thibault Wagret"
-              width={236}
-              height={236}
-              sizes="236px"
-              className="rounded-full"
-              style={{ border: "2px solid var(--color-gold)", width: "clamp(160px, 42vw, 236px)", aspectRatio: "1 / 1", objectFit: "cover" }}
-            />
-            <div>
-              <SectionHeading
-                tone="dark"
-                greek={greekTitles.professeur.greek}
-                gloss={greekTitles.professeur.gloss}
-                eyebrow={apropos.eyebrow}
-                title={apropos.heading}
-              />
-              <p className="mt-4 text-[1.1rem] leading-relaxed" style={{ color: "rgba(251,245,230,0.92)" }}>
-                {apropos.body}
-              </p>
-              <ul className="mt-5 flex list-disc flex-col gap-1.5 pl-5 marker:text-[var(--color-gold)]">
-                {apropos.bullets.map((b) => (
-                  <li key={b}>{b}</li>
-                ))}
-              </ul>
-              <p className="mt-4">
-                <Link href="/thibault-wagret" className="inline-flex min-h-11 items-center underline underline-offset-4" style={{ color: "var(--color-gold)" }}>
-                  Voir son parcours et ses publications
-                </Link>
-              </p>
-            </div>
-          </div>
-        </section>
 
         {/* ===================== COMMENT S'INSCRIRE ===================== */}
         <section id={inscription.id}>
@@ -397,7 +420,13 @@ export default function Home() {
               title={reservation.heading}
               subheading={reservation.subheading}
             />
-            <div className="mt-10">
+            <p
+              className="mt-8"
+              style={{ color: "var(--color-gold)", fontFamily: "var(--font-ui)", fontWeight: 600, fontSize: "1.02rem" }}
+            >
+              {reservation.urgency}
+            </p>
+            <div className="mt-6">
               <BookingCTA />
             </div>
           </div>
