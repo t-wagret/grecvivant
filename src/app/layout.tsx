@@ -120,7 +120,6 @@ const identityJsonLd = {
         "https://thibaultwagret.fr",
         "https://www.hisoma.mom.fr/presentation/annuaire-du-personnel/wagret-thibault",
       ],
-      award: "Vesuvius Challenge — First Letters Prize, papyrus PHerc. 0358 (équipe The Greek Library Team)",
       knowsAbout: [
         "grec ancien",
         "latin",

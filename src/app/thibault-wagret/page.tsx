@@ -8,7 +8,7 @@ import { SITE_URL } from "@/lib/site-url";
 
 const title = "Thibault Wagret, enseignant de grec ancien et doctorant";
 const description =
-  "Parcours de Thibault Wagret : agrégé de Lettres classiques, normalien, doctorant à HiSoMA, lauréat du Vesuvius Challenge (First Letters Prize, papyrus PHerc. 0358), enseignant du grec et du latin vivants et auteur scientifique.";
+  "Parcours de Thibault Wagret : agrégé de Lettres classiques, normalien, doctorant à HiSoMA, enseignant du grec et du latin vivants et auteur scientifique.";
 const url = `${SITE_URL}/thibault-wagret`;
 
 export const metadata: Metadata = {
@@ -75,7 +75,7 @@ export default function ThibaultWagretPage() {
         title="Thibault Wagret"
         lead="Agrégé de Lettres classiques, normalien et doctorant au laboratoire HiSoMA, il travaille sur l’histoire et la pratique des méthodes grammaticales et actives pour le grec ancien."
         published="25 août 2026"
-        updated="16 décembre 2026"
+        updated="25 août 2026"
       >
         <div className="grid gap-8 sm:grid-cols-[180px_1fr] sm:items-start">
           <Image
@@ -91,32 +91,13 @@ export default function ThibaultWagretPage() {
             <strong>En bref :</strong> Thibault Wagret enseigne le grec ancien et
             le latin par des démarches actives. Sa thèse, commencée en 2023 au
             laboratoire HiSoMA, compare les méthodes grammaticales et actives en
-            France et en Allemagne, de 1871 à nos jours. En 2026, son équipe
-            The Greek Library Team remporte le First Letters Prize du Vesuvius
-            Challenge pour les premières lettres du papyrus PHerc. 0358. Le Grec
-            Vivant prolonge ce travail dans un cadre pédagogique en ligne.
+            France et en Allemagne, de 1871 à nos jours. Le Grec Vivant prolonge
+            ce travail dans un cadre pédagogique en ligne.
           </p>
         </div>
 
-        <h2>Distinction</h2>
-        <p>
-          <strong>Lauréat du Vesuvius Challenge — First Letters Prize</strong>{" "}
-          (2026), avec l’équipe The Greek Library Team (Luc Pommeret, Jules
-          Deret, Thibault Wagret), pour les premières lettres lues sur le
-          papyrus carbonisé <strong>PHerc. 0358</strong> d’Herculanum. La même
-          lecture fluide du grec, sans traduction, que Thibault enseigne à ses
-          élèves est celle qui ouvre ces textes ensevelis.
-        </p>
-
         <h2>Formation et recherche</h2>
         <dl className="grid gap-6 sm:grid-cols-[10rem_1fr]">
-          <dt className="font-semibold" style={{ color: "var(--color-ink)" }}>
-            2026
-          </dt>
-          <dd>
-            Lauréat du Vesuvius Challenge — First Letters Prize (papyrus
-            PHerc. 0358, équipe The Greek Library Team).
-          </dd>
           <dt className="font-semibold" style={{ color: "var(--color-ink)" }}>
             Depuis 2023
           </dt>
