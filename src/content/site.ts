@@ -61,11 +61,7 @@ export const inclus = {
   bullets: [
     {
       title: "Un cours en direct chaque semaine",
-      text: "Une heure en visio, menée en grec, à 6 participants au plus.",
-    },
-    {
-      title: "Un diagnostic d’entrée écrit",
-      text: "Vous savez d’où vous partez et par quels textes commencer.",
+      text: "Une heure en groupe, menée en grec, à 6 participants au plus.",
     },
     {
       title: "Des textes avec leur audio",
@@ -236,7 +232,7 @@ export const faq = {
   items: [
     {
       title: "Faut-il déjà connaître le grec pour commencer ?",
-      text: "Non, le programme accueille aussi bien les grands débutants que ceux qui reprennent le grec. Un diagnostic d’entrée fixe votre palier de départ.",
+      text: "Non, le programme accueille aussi bien les grands débutants que ceux qui reprennent le grec. Le palier de départ se fixe ensemble au début du parcours.",
     },
     {
       title: "Combien de temps faut-il y consacrer chaque semaine ?",
@@ -272,7 +268,6 @@ export const greekTitles = {
   professeur: { greek: "τίς εἰμι;", gloss: "qui suis-je ?" },
   methode: { greek: "πῶς μανθάνομεν;", gloss: "comment apprend-on ?" },
   programme: { greek: "ἡ ὁδός", gloss: "le chemin" },
-  tarif: { greek: "πόσου;", gloss: "à quel prix ?" },
   reservation: { greek: "Ἀρχώμεθα", gloss: "commençons !" },
 } as const;
 

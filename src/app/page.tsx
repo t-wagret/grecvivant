@@ -357,14 +357,7 @@ export default function Home() {
         {/* ===================== TARIF ===================== */}
         <section id={tarif.id} style={surface}>
           <div className="mx-auto max-w-2xl px-5 sm:px-6 py-14 text-center">
-            <p className="grec" lang="grc" style={{ color: "var(--color-accent-dark)", fontSize: "1.3rem" }}>
-              {greekTitles.tarif.greek}
-              <span lang="fr" className="italic" style={{ color: "var(--color-ink-soft)", fontFamily: "var(--font-body)", fontSize: "0.95rem" }}>
-                {"  · "}
-                {greekTitles.tarif.gloss}
-              </span>
-            </p>
-            <h2 className="eyebrow mt-2">{tarif.eyebrow}</h2>
+            <h2 className="eyebrow">{tarif.eyebrow}</h2>
             <p className="mt-3">
               <span style={{ fontFamily: "var(--font-display)", fontSize: "2.2rem", fontWeight: 600, color: "var(--color-ink)" }}>
                 {tarif.price}
