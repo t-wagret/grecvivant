@@ -3,7 +3,6 @@ import { Cormorant_Garamond, EB_Garamond, Inter } from "next/font/google";
 import "./globals.css";
 import { site } from "@/content/site";
 import { StructuredData } from "@/components/seo/StructuredData";
-import { AwardBanner } from "@/components/site/AwardBanner";
 import { SITE_URL } from "@/lib/site-url";
 
 // Titres display (latin/français uniquement — pas de glyphes grecs)
@@ -142,7 +141,6 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col antialiased">
         <StructuredData data={identityJsonLd} />
-        <AwardBanner />
         {children}
       </body>
     </html>
