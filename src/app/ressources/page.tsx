@@ -10,7 +10,6 @@ export const metadata: Metadata = {
   title: ressources.metaTitle,
   description: ressources.metaDescription,
   alternates: { canonical: "/ressources" },
-  robots: { index: false, follow: true },
   openGraph: {
     type: "website",
     locale: "fr_FR",
@@ -35,24 +34,16 @@ export const metadata: Metadata = {
   },
 };
 
-const KIND_COLOR: Record<string, string> = {
-  PDF: "var(--color-accent)",
-  Audio: "var(--color-gold)",
-  Vidéo: "var(--color-aegean)",
-  Lien: "var(--color-ink-soft)",
-};
-
-function KindBadge({ kind }: { kind: string }) {
+/** Petite étiquette de format, discrète (texte seul, pas de pastille). */
+function Kind({ kind }: { kind: string }) {
   return (
     <span
-      className="text-[0.66rem] px-2 py-0.5 rounded-full"
+      className="text-[0.68rem] uppercase"
       style={{
         fontFamily: "var(--font-ui)",
         fontWeight: 600,
-        letterSpacing: "0.08em",
-        textTransform: "uppercase",
-        color: kind === "Audio" ? "var(--color-ink)" : "#fff",
-        background: KIND_COLOR[kind] || "var(--color-ink-soft)",
+        letterSpacing: "0.14em",
+        color: "var(--color-accent-dark)",
       }}
     >
       {kind}
@@ -66,11 +57,11 @@ export default function RessourcesPage() {
       <SiteHeader />
       <main id="contenu">
         {/* Hero */}
-        <section className="reveal">
+        <section>
           <div className="mx-auto max-w-4xl px-5 sm:px-6 pt-16 pb-10 lg:pt-24 text-center">
-            <p className="grec" lang="grc" style={{ color: "var(--color-accent-dark)", fontSize: "1.6rem" }}>
+            <p className="grec" lang="grc" style={{ color: "var(--color-accent-dark)", fontSize: "1.5rem", lineHeight: 1.2 }}>
               {ressources.greek}
-              <span className="italic" style={{ color: "var(--color-ink-soft)", fontFamily: "var(--font-body)", fontSize: "0.95rem" }}>
+              <span lang="fr" className="italic" style={{ color: "var(--color-ink-soft)", fontFamily: "var(--font-body)", fontSize: "0.95rem" }}>
                 {"  · "}
                 {ressources.greekGloss}
               </span>
@@ -85,53 +76,60 @@ export default function RessourcesPage() {
           </div>
         </section>
 
-        <div className="mx-auto max-w-5xl px-5 sm:px-6">
-          <hr className="rule-gold" />
-        </div>
-
         {/* Catégories */}
         {ressources.categories.map((cat, ci) => (
-          <section key={ci} className="reveal">
-            <div className="mx-auto max-w-5xl px-5 sm:px-6 py-12 lg:py-16">
+          <section key={ci}>
+            <div className="mx-auto max-w-5xl px-5 sm:px-6 py-12 lg:py-16" style={ci > 0 ? { borderTop: "1px solid var(--color-line)" } : undefined}>
               <SectionHeading as="h2" title={cat.title} subheading={cat.description} />
               <div className="mt-8 grid gap-6 md:grid-cols-3">
-                {cat.items.map((item, ii) => (
-                  <div key={ii} className="card p-6 flex flex-col">
-                    <KindBadge kind={item.kind} />
-                    <h3 className="mt-3" style={{ fontFamily: "var(--font-display)", fontSize: "1.2rem", fontWeight: 600, color: "var(--color-ink)" }}>
-                      {item.title}
-                    </h3>
-                    <p className="mt-2 flex-1" style={{ color: "var(--color-ink-soft)", fontSize: "0.97rem" }}>
-                      {item.note}
-                    </p>
-                    {"href" in item && item.href ? (
-                      <Link
-                        href={item.href}
+                {cat.items.map((item) => {
+                  const external = item.href.startsWith("http");
+                  const body = (
+                    <>
+                      <Kind kind={item.kind} />
+                      <h3
+                        className="mt-2"
+                        style={{ fontFamily: "var(--font-display)", fontSize: "1.2rem", fontWeight: 600, color: "var(--color-ink)" }}
+                      >
+                        {item.title}
+                      </h3>
+                      <p className="mt-2 flex-1 text-[0.97rem]" style={{ color: "var(--color-ink-soft)" }}>
+                        {item.note}
+                      </p>
+                      <span
                         className="mt-4 inline-block text-[0.9rem]"
                         style={{ color: "var(--color-accent-dark)", fontFamily: "var(--font-ui)", fontWeight: 600 }}
                       >
-                        Consulter →
-                      </Link>
-                    ) : (
-                      <span
-                        className="mt-4 inline-block text-[0.8rem] italic"
-                        style={{ color: "var(--color-ink-soft)" }}
-                      >
-                        Bientôt disponible
+                        {external ? "Consulter le site ↗" : "Ouvrir →"}
                       </span>
-                    )}
-                  </div>
-                ))}
+                    </>
+                  );
+                  const cardStyle = { borderTop: "2px solid var(--color-gold)" } as const;
+                  return external ? (
+                    <a
+                      key={item.title}
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="card flex flex-col p-6"
+                      style={cardStyle}
+                    >
+                      {body}
+                      <span className="sr-only"> (nouvel onglet)</span>
+                    </a>
+                  ) : (
+                    <Link key={item.title} href={item.href} className="card flex flex-col p-6" style={cardStyle}>
+                      {body}
+                    </Link>
+                  );
+                })}
               </div>
             </div>
           </section>
         ))}
 
         {/* CTA contribution */}
-        <section
-          className="reveal"
-          style={{ background: "var(--color-aegean)", color: "var(--color-aegean-ink)" }}
-        >
+        <section style={{ background: "var(--color-aegean)", color: "var(--color-aegean-ink)" }}>
           <div className="mx-auto max-w-3xl px-5 sm:px-6 py-16 lg:py-20 text-center">
             <h2 className="h-section" style={{ color: "var(--color-aegean-ink)" }}>
               {ressources.ctaHeading}
@@ -142,12 +140,6 @@ export default function RessourcesPage() {
             <a href={`mailto:${site.email}`} className="btn btn-on-dark mt-7">
               Écrire à Thibault
             </a>
-            <p className="grec mt-8" lang="grc" style={{ color: "var(--color-gold)", fontSize: "1.2rem" }}>
-              ἀρχὴ ἥμισυ παντός
-            </p>
-            <p className="italic" style={{ color: "rgba(251,245,230,0.7)", fontSize: "0.9rem" }}>
-              commencer, c&apos;est déjà la moitié du chemin.
-            </p>
           </div>
         </section>
       </main>

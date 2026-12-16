@@ -22,7 +22,6 @@ import {
   temoignages,
   apropos,
   inscription,
-  tarif,
   faq,
   reservation,
   greekTitles,
@@ -124,13 +123,19 @@ export default function Home() {
                     {hero.ctaSecondary}
                   </Link>
                 </div>
-                <dl className="mt-9 grid grid-cols-2 gap-3" style={{ maxWidth: "34rem" }}>
+                <dl
+                  className="mt-10 grid max-w-[36rem] grid-cols-2 gap-x-8 gap-y-4 border-t pt-5"
+                  style={{ borderColor: "var(--color-line)" }}
+                >
                   {logistique.map((b) => (
-                    <div key={b.label} className="card px-4 py-3">
-                      <dt className="eyebrow" style={{ fontSize: "0.68rem", letterSpacing: "0.1em" }}>
+                    <div key={b.label}>
+                      <dt className="eyebrow" style={{ fontSize: "0.66rem", letterSpacing: "0.12em" }}>
                         {b.label}
                       </dt>
-                      <dd className="mt-1 leading-snug" style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "1.15rem" }}>
+                      <dd
+                        className="mt-1 leading-snug"
+                        style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "1.1rem" }}
+                      >
                         {b.value}
                       </dd>
                     </div>
@@ -171,7 +176,7 @@ export default function Home() {
         {/* ===================== CE QUE VOUS OBTENEZ ===================== */}
         <section id={inclus.id} style={surface}>
           <div className={WRAP}>
-            <SectionHeading eyebrow={inclus.eyebrow} title={inclus.heading} subheading={inclus.subheading} />
+            <SectionHeading greek={greekTitles.inclus.greek} gloss={greekTitles.inclus.gloss} eyebrow={inclus.eyebrow} title={inclus.heading} subheading={inclus.subheading} />
             <ul className="mt-10 grid gap-x-10 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
               {inclus.bullets.map((b) => (
                 <li key={b.title} style={{ borderLeft: "2px solid var(--color-gold)", paddingLeft: "1rem" }}>
@@ -188,7 +193,7 @@ export default function Home() {
         {/* ===================== POUR QUI ===================== */}
         <section id={publicCible.id}>
           <div className={WRAP}>
-            <SectionHeading eyebrow={publicCible.eyebrow} title={publicCible.heading} align="center" />
+            <SectionHeading greek={greekTitles.publicCible.greek} gloss={greekTitles.publicCible.gloss} eyebrow={publicCible.eyebrow} title={publicCible.heading} align="center" />
             <ul className="mt-10 grid gap-6 md:grid-cols-3">
               {publicCible.bullets.map((b) => (
                 <li key={b.title} className="card p-6">
@@ -208,21 +213,16 @@ export default function Home() {
         {/* ===================== LA MÉTHODE (Égée) ===================== */}
         <section id={solution.id} style={{ background: "var(--color-aegean)", color: "var(--color-aegean-ink)" }}>
           <div className={WRAP}>
-            <div className="mx-auto max-w-3xl text-center">
-              <p className="grec" lang="grc" style={{ color: "var(--color-gold)", fontSize: "1.5rem" }}>
-                {greekTitles.methode.greek}
-                <span lang="fr" className="italic" style={{ color: "rgba(251,245,230,0.72)", fontFamily: "var(--font-body)", fontSize: "0.95rem" }}>
-                  {"  · "}
-                  {greekTitles.methode.gloss}
-                </span>
-              </p>
-              <p className="eyebrow mt-2" style={{ color: "var(--color-gold)" }}>
-                {solution.eyebrow}
-              </p>
-              <h2 className="h-section mt-3">{solution.heading}</h2>
-              <p className="mt-5 text-[1.15rem] leading-relaxed" style={{ color: "rgba(251,245,230,0.92)" }}>
-                {solution.subheading}
-              </p>
+            <div className="mx-auto max-w-3xl">
+              <SectionHeading
+                tone="dark"
+                align="center"
+                greek={greekTitles.methode.greek}
+                gloss={greekTitles.methode.gloss}
+                eyebrow={solution.eyebrow}
+                title={solution.heading}
+                subheading={solution.subheading}
+              />
             </div>
             <ol className="mt-10 grid gap-4 lg:grid-cols-5">
               {solution.steps.map((s, i) => (
@@ -276,7 +276,7 @@ export default function Home() {
         </section>
 
         {/* ===================== TÉMOIGNAGES ===================== */}
-        <Testimonials id={temoignages.id} eyebrow={temoignages.eyebrow} heading={temoignages.heading} quotes={temoignages.quotes} />
+        <Testimonials id={temoignages.id} eyebrow={temoignages.eyebrow} greek={greekTitles.temoignages.greek} gloss={greekTitles.temoignages.gloss} heading={temoignages.heading} quotes={temoignages.quotes} />
 
         {/* ===================== LE PROFESSEUR (Égée) ===================== */}
         <section id={apropos.id} style={{ background: "var(--color-aegean)", color: "var(--color-aegean-ink)" }}>
@@ -291,17 +291,13 @@ export default function Home() {
               style={{ border: "2px solid var(--color-gold)", width: "clamp(160px, 42vw, 236px)", aspectRatio: "1 / 1", objectFit: "cover" }}
             />
             <div>
-              <p className="grec" lang="grc" style={{ color: "var(--color-gold)", fontSize: "1.5rem" }}>
-                {greekTitles.professeur.greek}
-                <span lang="fr" className="italic" style={{ color: "rgba(251,245,230,0.72)", fontFamily: "var(--font-body)", fontSize: "0.95rem" }}>
-                  {"  · "}
-                  {greekTitles.professeur.gloss}
-                </span>
-              </p>
-              <p className="eyebrow mt-2" style={{ color: "var(--color-gold)" }}>
-                {apropos.eyebrow}
-              </p>
-              <h2 className="h-section mt-3">{apropos.heading}</h2>
+              <SectionHeading
+                tone="dark"
+                greek={greekTitles.professeur.greek}
+                gloss={greekTitles.professeur.gloss}
+                eyebrow={apropos.eyebrow}
+                title={apropos.heading}
+              />
               <p className="mt-4 text-[1.1rem] leading-relaxed" style={{ color: "rgba(251,245,230,0.92)" }}>
                 {apropos.body}
               </p>
@@ -322,7 +318,7 @@ export default function Home() {
         {/* ===================== COMMENT S'INSCRIRE ===================== */}
         <section id={inscription.id}>
           <div className={WRAP}>
-            <SectionHeading eyebrow={inscription.eyebrow} title={inscription.heading} subheading={inscription.subheading} align="center" />
+            <SectionHeading greek={greekTitles.inscription.greek} gloss={greekTitles.inscription.gloss} eyebrow={inscription.eyebrow} title={inscription.heading} subheading={inscription.subheading} align="center" />
             <ol className="mt-10 grid gap-6 md:grid-cols-3">
               {inscription.steps.map((s, i) => (
                 <li key={s.title} className="card p-6">
@@ -354,26 +350,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ===================== TARIF ===================== */}
-        <section id={tarif.id} style={surface}>
-          <div className="mx-auto max-w-2xl px-5 sm:px-6 py-14 text-center">
-            <h2 className="eyebrow">{tarif.eyebrow}</h2>
-            <p className="mt-3">
-              <span style={{ fontFamily: "var(--font-display)", fontSize: "2.2rem", fontWeight: 600, color: "var(--color-ink)" }}>
-                {tarif.price}
-              </span>
-              <span style={{ color: "var(--color-ink-soft)", fontSize: "1.05rem" }}> {tarif.period}</span>
-            </p>
-            <p className="mt-4" style={{ color: "var(--color-ink-soft)" }}>
-              {tarif.note}
-            </p>
-          </div>
-        </section>
-
         {/* ===================== FAQ ===================== */}
         <section id={faq.id}>
           <div className="mx-auto max-w-3xl px-5 sm:px-6 py-16 lg:py-20">
-            <SectionHeading eyebrow={faq.eyebrow} title={faq.heading} align="center" />
+            <SectionHeading greek={greekTitles.faq.greek} gloss={greekTitles.faq.gloss} eyebrow={faq.eyebrow} title={faq.heading} align="center" />
             <div className="mt-10 flex flex-col">
               {faq.items.map((item, i) => (
                 <details key={item.title} className="group" style={{ borderTop: i === 0 ? "1px solid var(--color-line)" : undefined, borderBottom: "1px solid var(--color-line)" }}>
@@ -408,21 +388,18 @@ export default function Home() {
             style={{ background: "linear-gradient(rgba(36,59,69,0.9), rgba(36,59,69,0.92))" }}
           />
           <div className="relative z-10 mx-auto max-w-3xl px-5 sm:px-6 py-16 lg:py-24 text-center">
-            <p className="grec" lang="grc" style={{ color: "var(--color-gold)", fontSize: "1.5rem" }}>
-              {greekTitles.reservation.greek}
-              <span lang="fr" className="italic" style={{ color: "rgba(251,245,230,0.72)", fontFamily: "var(--font-body)", fontSize: "0.95rem" }}>
-                {"  · "}
-                {greekTitles.reservation.gloss}
-              </span>
-            </p>
-            <p className="eyebrow mt-2" style={{ color: "var(--color-gold)" }}>
-              {reservation.eyebrow}
-            </p>
-            <h2 className="h-section mt-3">{reservation.heading}</h2>
-            <p className="mt-5 mb-10 text-[1.15rem] leading-relaxed" style={{ color: "rgba(251,245,230,0.9)" }}>
-              {reservation.subheading}
-            </p>
-            <BookingCTA />
+            <SectionHeading
+              tone="dark"
+              align="center"
+              greek={greekTitles.reservation.greek}
+              gloss={greekTitles.reservation.gloss}
+              eyebrow={reservation.eyebrow}
+              title={reservation.heading}
+              subheading={reservation.subheading}
+            />
+            <div className="mt-10">
+              <BookingCTA />
+            </div>
           </div>
         </section>
       </main>

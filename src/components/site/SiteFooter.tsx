@@ -13,16 +13,6 @@ export function SiteFooter() {
         color: "var(--color-aegean-ink)",
       }}
     >
-      {/* méandre grec ultra-discret */}
-      <div
-        aria-hidden
-        style={{
-          height: "3px",
-          background:
-            "repeating-linear-gradient(90deg, var(--color-gold) 0 10px, transparent 10px 14px, var(--color-gold) 14px 17px, transparent 17px 27px)",
-          opacity: 0.35,
-        }}
-      />
       <div className="mx-auto max-w-6xl px-5 sm:px-6 py-14">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.3fr]">
           <div style={{ maxWidth: "30rem" }}>
@@ -71,7 +61,7 @@ export function SiteFooter() {
               className="inline-flex min-h-11 items-center text-[0.98rem] hover:underline"
               style={{ color: "rgba(251,245,230,0.9)" }}
             >
-              Ressources à venir
+              Ressources
             </Link>
           </nav>
 
@@ -140,13 +130,6 @@ export function SiteFooter() {
         >
           <p style={{ color: "rgba(251,245,230,0.6)", fontSize: "0.85rem" }}>
             {site.legal}
-          </p>
-          <p
-            className="grec"
-            style={{ color: "var(--color-gold)", fontSize: "1rem" }}
-            lang="grc"
-          >
-            ζῇ καὶ βασιλεύει
           </p>
         </div>
       </div>

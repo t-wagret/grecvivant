@@ -8,11 +8,15 @@ import type { Quote } from "@/content/site";
 export function Testimonials({
   id,
   eyebrow,
+  greek,
+  gloss,
   heading,
   quotes,
 }: {
   id?: string;
   eyebrow?: string;
+  greek?: string;
+  gloss?: string;
   heading: string;
   quotes: Quote[];
 }) {
@@ -28,22 +32,20 @@ export function Testimonials({
         borderBottom: "1px solid var(--color-line)",
       }}
     >
-      <div className="mx-auto max-w-6xl px-5 sm:px-6 py-20 lg:py-24">
-        <SectionHeading eyebrow={eyebrow} title={heading} align="center" />
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 py-16 lg:py-20">
+        <SectionHeading greek={greek} gloss={gloss} eyebrow={eyebrow} title={heading} align="center" />
         <div className="mx-auto mt-12 grid max-w-5xl gap-6 md:grid-cols-2">
           {quotes.map((q, i) => (
-            <figure key={i} className="card p-7 flex flex-col">
-              <span
-                aria-hidden
-                style={{ fontFamily: "var(--font-display)", fontSize: "3rem", lineHeight: 0.6, color: "var(--color-gold)" }}
-              >
-                &ldquo;
-              </span>
-              <blockquote className="mt-2 italic flex-1" style={{ color: "var(--color-ink)" }}>
-                {q.text}
+            <figure
+              key={i}
+              className="card flex flex-col p-7"
+              style={{ borderTop: "2px solid var(--color-gold)" }}
+            >
+              <blockquote className="flex-1 text-[1.05rem] leading-relaxed" style={{ color: "var(--color-ink)" }}>
+                <p>«&nbsp;{q.text}&nbsp;»</p>
               </blockquote>
-              <figcaption className="mt-5">
-                <p style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--color-accent-dark)" }}>
+              <figcaption className="mt-5 pt-4" style={{ borderTop: "1px solid var(--color-line)" }}>
+                <p style={{ fontFamily: "var(--font-ui)", fontWeight: 600, fontSize: "0.95rem", color: "var(--color-ink)" }}>
                   {q.author}
                 </p>
                 {q.role && (

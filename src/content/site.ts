@@ -212,17 +212,7 @@ export const inscription = {
     },
   ] as Step[],
   ctaPrimary: "Réserver mon appel découverte",
-  reassurance: ["Gratuit, 30 minutes, sans engagement", "Réponse écrite sous 48 h"],
-};
-
-// TARIF — montant non affiché sur le site : il est communiqué lors de
-// l'appel découverte.
-export const tarif = {
-  id: "tarif",
-  eyebrow: "Le tarif",
-  price: "Sur demande",
-  period: "lors de l’appel découverte",
-  note: "Prochaine cohorte : première séance la semaine du 11 janvier 2027, inscriptions jusqu’au 8 janvier. 6 places, sans engagement au-delà des 12 semaines.",
+  reassurance: ["Gratuit, 30 minutes, sans engagement", "Réponse écrite sous 48 h", "Inscriptions ouvertes jusqu’au 8 janvier"],
 };
 
 export const faq = {
@@ -265,23 +255,28 @@ export const reservation = {
 
 // Sur-titres grecs bilingues (petits « titres » en grec ancien, avec glose).
 export const greekTitles = {
-  professeur: { greek: "τίς εἰμι;", gloss: "qui suis-je ?" },
-  methode: { greek: "πῶς μανθάνομεν;", gloss: "comment apprend-on ?" },
+  inclus: { greek: "ἃ λαμβάνεις", gloss: "ce que vous recevez" },
+  publicCible: { greek: "τίσιν;", gloss: "pour qui ?" },
+  methode: { greek: "πῶς μανθάνομεν;", gloss: "comment apprend-on ?" },
   programme: { greek: "ἡ ὁδός", gloss: "le chemin" },
-  reservation: { greek: "Ἀρχώμεθα", gloss: "commençons !" },
+  temoignages: { greek: "μαρτυρίαι", gloss: "témoignages" },
+  professeur: { greek: "τίς εἰμι;", gloss: "qui suis-je ?" },
+  inscription: { greek: "πῶς ἀπογράφομαι;", gloss: "comment s’inscrire ?" },
+  faq: { greek: "ἀπορίαι", gloss: "questions fréquentes" },
+  reservation: { greek: "Ἀρχώμεθα", gloss: "commençons !" },
 } as const;
 
-// PAGE RESSOURCES (documents partageables, surtout pour les enseignants).
+// PAGE RESSOURCES — uniquement des liens réels et vérifiés.
 export const ressources = {
-  metaTitle: "Ressources de grec ancien",
+  metaTitle: "Ressources de grec ancien — Le Grec Vivant",
   metaDescription:
-    "Textes gradués, fiches de grammaire en contexte, audio de prononciation et séquences de classe pour enseigner le grec ancien par la méthode active.",
-  heroEyebrow: "Ressources partagées",
+    "Dictionnaires français-grec, lecteurs de grec ancien et enregistrements à écouter : une sélection de ressources libres et disponibles en ligne pour lire et écouter le grec.",
+  heroEyebrow: "Ressources choisies",
   greek: "τὰ ἐφόδια",
   greekGloss: "les provisions de route",
-  heroHeading: "Des outils pour faire vivre le grec ancien",
+  heroHeading: "Lire et écouter le grec ancien",
   heroIntro:
-    "Une bibliothèque de documents conçus pour la méthode active : textes gradués à lire sans dictionnaire, fiches de grammaire en contexte, fichiers audio de prononciation et séquences clés en main. Pensés d'abord pour les enseignants de grec ancien, libres à partager avec vos élèves comme avec vos collègues.",
+    "Une sélection de ressources libres, disponibles en ligne, pour lire du grec dès les premières semaines et habituer l’oreille : lecteurs et textes gradués, enregistrements en grec ancien, livres audio latins — et nos dictionnaires français-grec.",
   categories: [
     {
       title: "Dictionnaires de thème",
@@ -290,54 +285,58 @@ export const ressources = {
       items: [
         {
           title: "Dictionnaires français-grec",
-          kind: "Lien",
+          kind: "Outil",
           note: "Courtaud-Diverneresse, Alexandre-Planche-Defauconpret et Feuillet réunis dans une seule recherche, avec la page imprimée, et le Bailly consulté à rebours.",
           href: "/dictionnaires",
         },
       ],
     },
     {
-      title: "Textes gradués à lire en continu",
+      title: "Lecteurs et textes gradués",
       description:
-        "Des récits écrits pour être lus de bout en bout, sans le détour du dictionnaire — calibrés juste au-dessus du niveau visé.",
+        "Des livres conçus pour lire le grec en continu dès le début : texte grec accompagné de notes ou de vocabulaire, sans traduction.",
       items: [
-        { title: "Μῦθοι ῥᾴδιοι — dix fables d'Ésope adaptées", kind: "PDF", note: "Fables reformulées en grec simple, avec illustrations et lexique réduit. Dès les premières semaines." },
-        { title: "Les travaux d'Héraclès — récit en six épisodes", kind: "PDF", note: "Un feuilleton mythologique à difficulté croissante, pour une lecture continue sur un trimestre." },
-        { title: "Premiers pas chez Xénophon — extraits de l'Anabase", kind: "PDF", note: "Passages authentiques légèrement allégés, marche-pied vers l'auteur véritable." },
+        {
+          title: "A Greek Boy at Home — W. H. D. Rouse (1909)",
+          kind: "PDF",
+          note: "Un récit suivi écrit en grec simple par le père de la méthode directe : à lire d’un bout à l’autre, vocabulaire en fin de volume.",
+          href: "https://archive.org/details/greekboyathomest01rousuoft",
+        },
+        {
+          title: "Tales from Herodotus — G. S. Farnell",
+          kind: "PDF",
+          note: "Des récits d’Hérodote mis à la portée des débutants, avec notes et vocabulaire pour tenir la lecture sans dictionnaire.",
+          href: "https://archive.org/details/talesfromherodot00herorich",
+        },
+        {
+          title: "A Greek Reader for Schools — Freeman & Lowe (1917)",
+          kind: "PDF",
+          note: "Fables d’Ésope, Caractères de Théophraste, Lucien, Hérodote, Thucydide, Xénophon et Platon : un lecteur gradué complet, avec notes et lexique.",
+          href: "https://archive.org/details/AGreekReaderForSchools",
+        },
       ],
     },
     {
-      title: "Fiches de grammaire en contexte",
+      title: "Écouter et prononcer",
       description:
-        "La règle n'arrive pas avant la lecture mais après : on observe une régularité déjà rencontrée, puis on la nomme.",
+        "La langue s’apprend aussi par l’oreille : des textes lus à voix haute en grec ancien et en latin.",
       items: [
-        { title: "L'aoriste, par l'usage", kind: "PDF", note: "Un court récit où l'aoriste revient sans cesse, puis la mise au jour de la régularité." },
-        { title: "Les cas en situation — six tableaux", kind: "PDF", note: "Chaque emploi part d'une phrase concrète tirée des textes gradués, avant toute systématisation." },
-        { title: "Le génitif absolu sans peur", kind: "PDF", note: "Reconnaître la construction d'un coup d'œil en lecture. Exemples chez Lucien et Platon." },
-      ],
-    },
-    {
-      title: "Audio de prononciation et écoute",
-      description:
-        "Une langue s'apprend d'abord par l'oreille : entendre le grec dit à voix haute et habituer l'oreille au rythme de la phrase.",
-      items: [
-        { title: "L'alphabet et les diphtongues", kind: "Audio", note: "Chaque lettre et diphtongue dites lentement puis en mots. Idéal pour les premières séances." },
-        { title: "Cent phrases de la vie quotidienne", kind: "Audio", note: "Énoncés brefs dits à débit naturel, avec une pause pour la reprise." },
-        { title: "Le prologue de l'Évangile de Jean, lu à voix haute", kind: "Audio", note: "Un texte connu, lu posément, pour entendre le mouvement de la phrase grecque." },
-      ],
-    },
-    {
-      title: "Séquences et capsules pour la classe",
-      description:
-        "Des dispositifs prêts à mener, du déroulé d'une séance menée en grec aux courtes vidéos d'input compréhensible.",
-      items: [
-        { title: "Première heure de grec — déroulé minute par minute", kind: "PDF", note: "Une séance d'ouverture entièrement menée dans la langue, gestes et images à l'appui." },
-        { title: "Capsule vidéo : une journée à Athènes", kind: "Vidéo", note: "Court récit illustré et narré en grec simple, à projeter ou à donner en amont." },
-        { title: "Atelier de conversation guidée", kind: "Lien", note: "Cartes-questions et situations pour faire parler la classe en grec, du débutant au lecteur autonome." },
+        {
+          title: "Enregistrements en grec ancien — Luke Ranieri",
+          kind: "Audio",
+          note: "Lectures à voix haute de textes de cours et de dialogues, pour s’habituer au rythme et aux sonorités du grec ancien.",
+          href: "https://lukeranieri.com/audio",
+        },
+        {
+          title: "Livres audio en latin — Accademia Vivarium Novum",
+          kind: "Audio",
+          note: "Poètes, historiens et orateurs latins lus à voix haute par les étudiants de l’Accademia : écouter le latin pour le lire plus facilement.",
+          href: "https://subsidia.vivariumnovum.it/risorse-didattiche/per-la-propria-formazione/audiolibri",
+        },
       ],
     },
   ],
-  ctaHeading: "Une ressource à partager, une demande particulière ?",
+  ctaHeading: "Une ressource à signaler ?",
   ctaText:
-    "Cette bibliothèque s'enrichit au fil des rencontres entre enseignants. Si vous avez créé un texte gradué, une fiche ou une séquence à partager, ou si vous cherchez un document précis pour votre classe, écrivez à Thibault. Les contributions sont les bienvenues et créditées.",
+    "Vous connaissez un texte gradué, un enregistrement ou un outil libre utile pour lire le grec ancien ? Écrivez à Thibault pour le signaler : les bonnes adresses se partagent.",
 };
