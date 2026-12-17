@@ -8,7 +8,7 @@ import { SITE_URL } from "@/lib/site-url";
 
 const title = "Thibault Wagret, enseignant de grec ancien et doctorant";
 const description =
-  "Parcours de Thibault Wagret : agrégé de Lettres classiques, normalien, doctorant à HiSoMA, lauréat du Vesuvius Challenge (First Letters Prize, papyrus PHerc. 0358), enseignant du grec et du latin vivants et auteur scientifique.";
+  "Parcours de Thibault Wagret : agrégé de Lettres classiques, normalien, doctorant à HiSoMA, lauréat du Vesuvius Challenge (First Letters Prize, papyrus PHerc. 358), enseignant du grec et du latin vivants et auteur scientifique.";
 const url = `${SITE_URL}/thibault-wagret`;
 
 export const metadata: Metadata = {
@@ -93,7 +93,7 @@ export default function ThibaultWagretPage() {
             laboratoire HiSoMA, compare les méthodes grammaticales et actives en
             France et en Allemagne, de 1871 à nos jours. En 2026, son équipe
             The Greek Library Team remporte le First Letters Prize du Vesuvius
-            Challenge pour les premières lettres du papyrus PHerc. 0358. Le Grec
+            Challenge pour les premières lettres du papyrus PHerc. 358. Le Grec
             Vivant prolonge ce travail dans un cadre pédagogique en ligne.
           </p>
         </div>
@@ -103,7 +103,7 @@ export default function ThibaultWagretPage() {
           <strong>Lauréat du Vesuvius Challenge — First Letters Prize</strong>{" "}
           (2026), avec l’équipe The Greek Library Team (Luc Pommeret, Jules
           Deret, Thibault Wagret), pour les premières lettres lues sur le
-          papyrus carbonisé <strong>PHerc. 0358</strong> d’Herculanum. La même
+          papyrus carbonisé <strong>PHerc. 358</strong> d’Herculanum. La même
           lecture fluide du grec, sans traduction, que Thibault enseigne à ses
           élèves est celle qui ouvre ces textes ensevelis.
         </p>
@@ -115,7 +115,7 @@ export default function ThibaultWagretPage() {
           </dt>
           <dd>
             Lauréat du Vesuvius Challenge — First Letters Prize (papyrus
-            PHerc. 0358, équipe The Greek Library Team).
+            PHerc. 358, équipe The Greek Library Team).
           </dd>
           <dt className="font-semibold" style={{ color: "var(--color-ink)" }}>
             Depuis 2023

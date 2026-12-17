@@ -34,14 +34,14 @@ export const nav = [
   { label: "Ressources", href: "/ressources" },
 ] as const;
 
-// DISTINCTION — Vesuvius Challenge, First Letters Prize, papyrus PHerc. 0358.
+// DISTINCTION — Vesuvius Challenge, First Letters Prize, papyrus PHerc. 358.
 // Prix collectif : équipe The Greek Library Team (Jules Deret, Thibault Wagret, Luc Pommeret).
 export const award = {
   bannerLabel: "Lauréat du Vesuvius Challenge",
-  bannerDetail: "First Letters Prize · papyrus PHerc. 0358",
-  full: "Lauréat du Vesuvius Challenge — First Letters Prize, papyrus PHerc. 0358 (équipe The Greek Library Team)",
+  bannerDetail: "First Letters Prize · papyrus PHerc. 358",
+  full: "Lauréat du Vesuvius Challenge — First Letters Prize, papyrus PHerc. 358 (équipe The Greek Library Team)",
   team: "The Greek Library Team",
-  papyrus: "PHerc. 0358",
+  papyrus: "PHerc. 358",
   year: "2026",
   url: "https://scrollprize.org/",
 } as const;
@@ -197,9 +197,9 @@ export const apropos = {
   id: "professeur",
   eyebrow: "Le professeur",
   heading: "Thibault Wagret",
-  body: "Thibault Wagret enseigne le grec ancien comme une langue que l’on écoute, que l’on parle et que l’on lit. Sa thèse porte sur la didactique du grec ancien : elle confronte les méthodes grammaticales et les méthodes actives. Car lire le grec avec fluidité ne sert pas qu’à lire Platon : c’est cette lecture directe, appliquée aux papyrus carbonisés d’Herculanum, qui a valu à son équipe The Greek Library Team (avec Luc Pommeret et Jules Deret) de déchiffrer les premières lettres du papyrus PHerc. 0358 et de remporter le First Letters Prize du Vesuvius Challenge. Le programme s’appuie directement sur cette recherche et sur cette pratique.",
+  body: "Thibault Wagret enseigne le grec ancien comme une langue que l’on écoute, que l’on parle et que l’on lit. Sa thèse porte sur la didactique du grec ancien : elle confronte les méthodes grammaticales et les méthodes actives. Car lire le grec avec fluidité ne sert pas qu’à lire Platon : c’est cette lecture directe, appliquée aux papyrus carbonisés d’Herculanum, qui a valu à son équipe The Greek Library Team (avec Luc Pommeret et Jules Deret) de déchiffrer les premières lettres du papyrus PHerc. 358 et de remporter le First Letters Prize du Vesuvius Challenge. Le programme s’appuie directement sur cette recherche et sur cette pratique.",
   bullets: [
-    "Lauréat du Vesuvius Challenge — First Letters Prize (PHerc. 0358), équipe The Greek Library Team",
+    "Lauréat du Vesuvius Challenge — First Letters Prize (PHerc. 358), équipe The Greek Library Team",
     "Agrégé de lettres classiques (2022)",
     "Ancien élève de l’ENS de Lyon",
     "Doctorant au laboratoire HiSoMA",
