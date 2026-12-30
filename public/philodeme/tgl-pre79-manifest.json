@@ -1,0 +1,4036 @@
+{
+  "releaseId": "2.3.0+sha256.caf16cb344e202b9",
+  "cutoff": "notAfter < 79 CE, non-temporary work dates only",
+  "editionPolicy": "one edition per CTS work, rank ogl/perseus/pta; excludes OCR/source-library",
+  "exclusions": "scholia, Aspasius, testimonia, fragments, vitae, collections épistolaires attribuées, epitomes, excerpts, anthology epigrams",
+  "warning": "Work metadata is not a verified historical composition date. Mixed or later transmitted material may remain.",
+  "works": [
+    {
+      "work": "tlg0001.tlg001",
+      "edition": "tlg0001.tlg001.local001",
+      "author": "APOLLONIUS RHODIUS Epic.",
+      "title": "Argonautica",
+      "notAfter": -200,
+      "origin": "perseus",
+      "rows": 4
+    },
+    {
+      "work": "tlg0003.tlg001",
+      "edition": "tlg0003.tlg001.local001",
+      "author": "THUCYDIDES Hist.",
+      "title": "Historiae",
+      "notAfter": -410,
+      "origin": "perseus",
+      "rows": 3587
+    },
+    {
+      "work": "tlg0005.tlg001",
+      "edition": "tlg0005.tlg001.local001",
+      "author": "THEOCRITUS Bucol.",
+      "title": "Idyllia",
+      "notAfter": -259,
+      "origin": "perseus",
+      "rows": 30
+    },
+    {
+      "work": "tlg0005.tlg002",
+      "edition": "tlg0005.tlg002.local001",
+      "author": "THEOCRITUS Bucol.",
+      "title": "Epigrammata",
+      "notAfter": -259,
+      "origin": "perseus",
+      "rows": 24
+    },
+    {
+      "work": "tlg0005.tlg003",
+      "edition": "tlg0005.tlg003.local001",
+      "author": "THEOCRITUS Bucol.",
+      "title": "Syrinx",
+      "notAfter": -259,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0006.tlg001",
+      "edition": "tlg0006.tlg001.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Cyclops",
+      "notAfter": -405,
+      "origin": "perseus",
+      "rows": 19
+    },
+    {
+      "work": "tlg0006.tlg002",
+      "edition": "tlg0006.tlg002.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Alcestis",
+      "notAfter": -437,
+      "origin": "perseus",
+      "rows": 48
+    },
+    {
+      "work": "tlg0006.tlg003",
+      "edition": "tlg0006.tlg003.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Medea",
+      "notAfter": -430,
+      "origin": "perseus",
+      "rows": 43
+    },
+    {
+      "work": "tlg0006.tlg004",
+      "edition": "tlg0006.tlg004.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Heraclidae",
+      "notAfter": -429,
+      "origin": "perseus",
+      "rows": 25
+    },
+    {
+      "work": "tlg0006.tlg005",
+      "edition": "tlg0006.tlg005.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Hippolytus",
+      "notAfter": -427,
+      "origin": "perseus",
+      "rows": 45
+    },
+    {
+      "work": "tlg0006.tlg006",
+      "edition": "tlg0006.tlg006.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Andromacha",
+      "notAfter": -424,
+      "origin": "perseus",
+      "rows": 44
+    },
+    {
+      "work": "tlg0006.tlg007",
+      "edition": "tlg0006.tlg007.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Hecuba",
+      "notAfter": -424,
+      "origin": "perseus",
+      "rows": 29
+    },
+    {
+      "work": "tlg0006.tlg008",
+      "edition": "tlg0006.tlg008.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Supplices",
+      "notAfter": -458,
+      "origin": "perseus",
+      "rows": 47
+    },
+    {
+      "work": "tlg0006.tlg009",
+      "edition": "tlg0006.tlg009.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Hercules",
+      "notAfter": -415,
+      "origin": "perseus",
+      "rows": 87
+    },
+    {
+      "work": "tlg0006.tlg010",
+      "edition": "tlg0006.tlg010.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Ion",
+      "notAfter": -412,
+      "origin": "perseus",
+      "rows": 34
+    },
+    {
+      "work": "tlg0006.tlg011",
+      "edition": "tlg0006.tlg011.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Troiades",
+      "notAfter": -414,
+      "origin": "perseus",
+      "rows": 43
+    },
+    {
+      "work": "tlg0006.tlg012",
+      "edition": "tlg0006.tlg012.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Electra",
+      "notAfter": -418,
+      "origin": "perseus",
+      "rows": 38
+    },
+    {
+      "work": "tlg0006.tlg013",
+      "edition": "tlg0006.tlg013.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Iphigenia Taurica",
+      "notAfter": -413,
+      "origin": "perseus",
+      "rows": 23
+    },
+    {
+      "work": "tlg0006.tlg014",
+      "edition": "tlg0006.tlg014.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Helena",
+      "notAfter": -411,
+      "origin": "perseus",
+      "rows": 32
+    },
+    {
+      "work": "tlg0006.tlg015",
+      "edition": "tlg0006.tlg015.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Phoenissae",
+      "notAfter": -407,
+      "origin": "perseus",
+      "rows": 33
+    },
+    {
+      "work": "tlg0006.tlg016",
+      "edition": "tlg0006.tlg016.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Orestes",
+      "notAfter": -408,
+      "origin": "perseus",
+      "rows": 31
+    },
+    {
+      "work": "tlg0006.tlg017",
+      "edition": "tlg0006.tlg017.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Bacchae",
+      "notAfter": -404,
+      "origin": "perseus",
+      "rows": 48
+    },
+    {
+      "work": "tlg0006.tlg018",
+      "edition": "tlg0006.tlg018.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Iphigenia Aulidensis",
+      "notAfter": -404,
+      "origin": "perseus",
+      "rows": 37
+    },
+    {
+      "work": "tlg0006.tlg019",
+      "edition": "tlg0006.tlg019.local001",
+      "author": "EURIPIDES Trag.",
+      "title": "Rhesus",
+      "notAfter": -449,
+      "origin": "perseus",
+      "rows": 39
+    },
+    {
+      "work": "tlg0007.tlg086",
+      "edition": "tlg0007.tlg086.local001",
+      "author": "PLUTARCHUS Biogr. et Phil.",
+      "title": "De fortuna Romanorum",
+      "notAfter": 65,
+      "origin": "perseus",
+      "rows": 13
+    },
+    {
+      "work": "tlg0010.tlg001",
+      "edition": "tlg0010.tlg001.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "In Euthynum",
+      "notAfter": -401,
+      "origin": "perseus",
+      "rows": 21
+    },
+    {
+      "work": "tlg0010.tlg002",
+      "edition": "tlg0010.tlg002.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "In Callimachum",
+      "notAfter": -401,
+      "origin": "perseus",
+      "rows": 68
+    },
+    {
+      "work": "tlg0010.tlg003",
+      "edition": "tlg0010.tlg003.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "In Lochitem",
+      "notAfter": -393,
+      "origin": "perseus",
+      "rows": 22
+    },
+    {
+      "work": "tlg0010.tlg004",
+      "edition": "tlg0010.tlg004.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "De bigis",
+      "notAfter": -395,
+      "origin": "perseus",
+      "rows": 50
+    },
+    {
+      "work": "tlg0010.tlg005",
+      "edition": "tlg0010.tlg005.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Trapeziticus",
+      "notAfter": -390,
+      "origin": "perseus",
+      "rows": 58
+    },
+    {
+      "work": "tlg0010.tlg006",
+      "edition": "tlg0010.tlg006.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Aegineticus",
+      "notAfter": -389,
+      "origin": "perseus",
+      "rows": 51
+    },
+    {
+      "work": "tlg0010.tlg007",
+      "edition": "tlg0010.tlg007.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad Demonicum (orat. 1)",
+      "notAfter": -369,
+      "origin": "perseus",
+      "rows": 52
+    },
+    {
+      "work": "tlg0010.tlg008",
+      "edition": "tlg0010.tlg008.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "In sophistas",
+      "notAfter": -389,
+      "origin": "perseus",
+      "rows": 22
+    },
+    {
+      "work": "tlg0010.tlg009",
+      "edition": "tlg0010.tlg009.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Helenae encomium",
+      "notAfter": -369,
+      "origin": "perseus",
+      "rows": 69
+    },
+    {
+      "work": "tlg0010.tlg010",
+      "edition": "tlg0010.tlg010.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Busiris",
+      "notAfter": -369,
+      "origin": "perseus",
+      "rows": 50
+    },
+    {
+      "work": "tlg0010.tlg011",
+      "edition": "tlg0010.tlg011.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Panegyricus",
+      "notAfter": -379,
+      "origin": "perseus",
+      "rows": 189
+    },
+    {
+      "work": "tlg0010.tlg012",
+      "edition": "tlg0010.tlg012.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Plataicus",
+      "notAfter": -370,
+      "origin": "perseus",
+      "rows": 63
+    },
+    {
+      "work": "tlg0010.tlg013",
+      "edition": "tlg0010.tlg013.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad Nicoclem",
+      "notAfter": -373,
+      "origin": "perseus",
+      "rows": 54
+    },
+    {
+      "work": "tlg0010.tlg014",
+      "edition": "tlg0010.tlg014.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Nicocles",
+      "notAfter": -364,
+      "origin": "perseus",
+      "rows": 64
+    },
+    {
+      "work": "tlg0010.tlg015",
+      "edition": "tlg0010.tlg015.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Evagoras",
+      "notAfter": -364,
+      "origin": "perseus",
+      "rows": 81
+    },
+    {
+      "work": "tlg0010.tlg016",
+      "edition": "tlg0010.tlg016.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Archidamus",
+      "notAfter": -365,
+      "origin": "perseus",
+      "rows": 111
+    },
+    {
+      "work": "tlg0010.tlg017",
+      "edition": "tlg0010.tlg017.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "De pace",
+      "notAfter": -354,
+      "origin": "perseus",
+      "rows": 145
+    },
+    {
+      "work": "tlg0010.tlg018",
+      "edition": "tlg0010.tlg018.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Areopagiticus",
+      "notAfter": -356,
+      "origin": "perseus",
+      "rows": 84
+    },
+    {
+      "work": "tlg0010.tlg019",
+      "edition": "tlg0010.tlg019.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Antidosis",
+      "notAfter": -352,
+      "origin": "perseus",
+      "rows": 323
+    },
+    {
+      "work": "tlg0010.tlg020",
+      "edition": "tlg0010.tlg020.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Philippus",
+      "notAfter": -345,
+      "origin": "perseus",
+      "rows": 155
+    },
+    {
+      "work": "tlg0010.tlg021",
+      "edition": "tlg0010.tlg021.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Panathenaicus",
+      "notAfter": -338,
+      "origin": "perseus",
+      "rows": 272
+    },
+    {
+      "work": "tlg0010.tlg022",
+      "edition": "tlg0010.tlg022.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad Dionysium",
+      "notAfter": -367,
+      "origin": "perseus",
+      "rows": 10
+    },
+    {
+      "work": "tlg0010.tlg023",
+      "edition": "tlg0010.tlg023.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad filios Jasonis (epist. 6)",
+      "notAfter": -358,
+      "origin": "perseus",
+      "rows": 14
+    },
+    {
+      "work": "tlg0010.tlg024",
+      "edition": "tlg0010.tlg024.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad Archidamum",
+      "notAfter": -355,
+      "origin": "perseus",
+      "rows": 19
+    },
+    {
+      "work": "tlg0010.tlg025",
+      "edition": "tlg0010.tlg025.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad reges Mytilenaeos (epist. 8)",
+      "notAfter": -349,
+      "origin": "perseus",
+      "rows": 10
+    },
+    {
+      "work": "tlg0010.tlg026",
+      "edition": "tlg0010.tlg026.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad Timotheum",
+      "notAfter": -344,
+      "origin": "perseus",
+      "rows": 13
+    },
+    {
+      "work": "tlg0010.tlg027",
+      "edition": "tlg0010.tlg027.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad Philippum",
+      "notAfter": -341,
+      "origin": "perseus",
+      "rows": 24
+    },
+    {
+      "work": "tlg0010.tlg028",
+      "edition": "tlg0010.tlg028.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad Alexandrum",
+      "notAfter": -341,
+      "origin": "perseus",
+      "rows": 5
+    },
+    {
+      "work": "tlg0010.tlg029",
+      "edition": "tlg0010.tlg029.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad Antipatrum (epist. 4)",
+      "notAfter": -339,
+      "origin": "perseus",
+      "rows": 13
+    },
+    {
+      "work": "tlg0010.tlg030",
+      "edition": "tlg0010.tlg030.local001",
+      "author": "ISOCRATES Orat.",
+      "title": "Ad Philippum",
+      "notAfter": -337,
+      "origin": "perseus",
+      "rows": 6
+    },
+    {
+      "work": "tlg0017.tlg001",
+      "edition": "tlg0017.tlg001.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Cleonymo",
+      "notAfter": -354,
+      "origin": "perseus",
+      "rows": 52
+    },
+    {
+      "work": "tlg0017.tlg002",
+      "edition": "tlg0017.tlg002.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Menecle",
+      "notAfter": -352,
+      "origin": "perseus",
+      "rows": 48
+    },
+    {
+      "work": "tlg0017.tlg003",
+      "edition": "tlg0017.tlg003.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Pyrrho",
+      "notAfter": -388,
+      "origin": "perseus",
+      "rows": 81
+    },
+    {
+      "work": "tlg0017.tlg004",
+      "edition": "tlg0017.tlg004.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Nicostrato",
+      "notAfter": -349,
+      "origin": "perseus",
+      "rows": 32
+    },
+    {
+      "work": "tlg0017.tlg005",
+      "edition": "tlg0017.tlg005.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Dicaeogene",
+      "notAfter": -388,
+      "origin": "perseus",
+      "rows": 48
+    },
+    {
+      "work": "tlg0017.tlg006",
+      "edition": "tlg0017.tlg006.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Philoctemone",
+      "notAfter": -362,
+      "origin": "perseus",
+      "rows": 66
+    },
+    {
+      "work": "tlg0017.tlg007",
+      "edition": "tlg0017.tlg007.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Apollodoro",
+      "notAfter": -348,
+      "origin": "perseus",
+      "rows": 46
+    },
+    {
+      "work": "tlg0017.tlg008",
+      "edition": "tlg0017.tlg008.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Cirone",
+      "notAfter": -364,
+      "origin": "perseus",
+      "rows": 47
+    },
+    {
+      "work": "tlg0017.tlg009",
+      "edition": "tlg0017.tlg009.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Astyphilo",
+      "notAfter": -364,
+      "origin": "perseus",
+      "rows": 38
+    },
+    {
+      "work": "tlg0017.tlg010",
+      "edition": "tlg0017.tlg010.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Aristarcho",
+      "notAfter": -370,
+      "origin": "perseus",
+      "rows": 27
+    },
+    {
+      "work": "tlg0017.tlg011",
+      "edition": "tlg0017.tlg011.local001",
+      "author": "ISAEUS Orat.",
+      "title": "De Hagnia",
+      "notAfter": -356,
+      "origin": "perseus",
+      "rows": 51
+    },
+    {
+      "work": "tlg0017.tlg012",
+      "edition": "tlg0017.tlg012.local001",
+      "author": "ISAEUS Orat.",
+      "title": "Pro Euphileto",
+      "notAfter": -342,
+      "origin": "perseus",
+      "rows": 13
+    },
+    {
+      "work": "tlg0018.tlg001",
+      "edition": "tlg0018.tlg001.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De opificio mundi",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 172
+    },
+    {
+      "work": "tlg0018.tlg002",
+      "edition": "tlg0018.tlg002.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "Legum allegoriarum libri iiii",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 469
+    },
+    {
+      "work": "tlg0018.tlg003",
+      "edition": "tlg0018.tlg003.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De cherubim",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 130
+    },
+    {
+      "work": "tlg0018.tlg004",
+      "edition": "tlg0018.tlg004.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De sacrificiis Abelis et Caini",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 139
+    },
+    {
+      "work": "tlg0018.tlg005",
+      "edition": "tlg0018.tlg005.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "Quod deterius potiori insidiari soleat",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 178
+    },
+    {
+      "work": "tlg0018.tlg006",
+      "edition": "tlg0018.tlg006.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De posteritate Caini",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 185
+    },
+    {
+      "work": "tlg0018.tlg007",
+      "edition": "tlg0018.tlg007.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De gigantibus",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 67
+    },
+    {
+      "work": "tlg0018.tlg008",
+      "edition": "tlg0018.tlg008.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "Quod deus sit immutabilis",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 183
+    },
+    {
+      "work": "tlg0018.tlg009",
+      "edition": "tlg0018.tlg009.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De agricultura",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 181
+    },
+    {
+      "work": "tlg0018.tlg010",
+      "edition": "tlg0018.tlg010.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De plantatione",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 177
+    },
+    {
+      "work": "tlg0018.tlg011",
+      "edition": "tlg0018.tlg011.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De ebrietate",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 224
+    },
+    {
+      "work": "tlg0018.tlg012",
+      "edition": "tlg0018.tlg012.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De sobrietate",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 69
+    },
+    {
+      "work": "tlg0018.tlg013",
+      "edition": "tlg0018.tlg013.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De confusione linguarum",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 198
+    },
+    {
+      "work": "tlg0018.tlg014",
+      "edition": "tlg0018.tlg014.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De migratione Abrahami",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 225
+    },
+    {
+      "work": "tlg0018.tlg015",
+      "edition": "tlg0018.tlg015.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "Quis rerum divinarum heres sit",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 316
+    },
+    {
+      "work": "tlg0018.tlg016",
+      "edition": "tlg0018.tlg016.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De congressu eruditionis gratia",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 180
+    },
+    {
+      "work": "tlg0018.tlg017",
+      "edition": "tlg0018.tlg017.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De fuga et inventione",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 213
+    },
+    {
+      "work": "tlg0018.tlg018",
+      "edition": "tlg0018.tlg018.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De mutatione nominum",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 270
+    },
+    {
+      "work": "tlg0018.tlg019",
+      "edition": "tlg0018.tlg019.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De somniis",
+      "notAfter": 35,
+      "origin": "ogl",
+      "rows": 558
+    },
+    {
+      "work": "tlg0018.tlg020",
+      "edition": "tlg0018.tlg020.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De Abrahamo",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 276
+    },
+    {
+      "work": "tlg0018.tlg021",
+      "edition": "tlg0018.tlg021.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De Josepho",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 270
+    },
+    {
+      "work": "tlg0018.tlg023",
+      "edition": "tlg0018.tlg023.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De decalogo",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 178
+    },
+    {
+      "work": "tlg0018.tlg024",
+      "edition": "tlg0018.tlg024.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De specialibus legibus",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 1054
+    },
+    {
+      "work": "tlg0018.tlg025",
+      "edition": "tlg0018.tlg025.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De virtutibus",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 227
+    },
+    {
+      "work": "tlg0018.tlg026",
+      "edition": "tlg0018.tlg026.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De praemiis et poenis",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 172
+    },
+    {
+      "work": "tlg0018.tlg027",
+      "edition": "tlg0018.tlg027.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "Quod omnis probus liber sit",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 160
+    },
+    {
+      "work": "tlg0018.tlg029",
+      "edition": "tlg0018.tlg029.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "De aeternitate mundi",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 150
+    },
+    {
+      "work": "tlg0018.tlg030",
+      "edition": "tlg0018.tlg030.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "In Flaccum",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 191
+    },
+    {
+      "work": "tlg0018.tlg031",
+      "edition": "tlg0018.tlg031.local001",
+      "author": "PHILO JUDAEUS Phil.",
+      "title": "Legatio ad Gaium",
+      "notAfter": 49,
+      "origin": "ogl",
+      "rows": 373
+    },
+    {
+      "work": "tlg0019.tlg001",
+      "edition": "tlg0019.tlg001.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Acharnenses",
+      "notAfter": -424,
+      "origin": "perseus",
+      "rows": 56
+    },
+    {
+      "work": "tlg0019.tlg002",
+      "edition": "tlg0019.tlg002.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Equites",
+      "notAfter": -423,
+      "origin": "perseus",
+      "rows": 53
+    },
+    {
+      "work": "tlg0019.tlg003",
+      "edition": "tlg0019.tlg003.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Nubes",
+      "notAfter": -417,
+      "origin": "perseus",
+      "rows": 53
+    },
+    {
+      "work": "tlg0019.tlg004",
+      "edition": "tlg0019.tlg004.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Vespae",
+      "notAfter": -422,
+      "origin": "perseus",
+      "rows": 67
+    },
+    {
+      "work": "tlg0019.tlg005",
+      "edition": "tlg0019.tlg005.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Pax",
+      "notAfter": -420,
+      "origin": "perseus",
+      "rows": 55
+    },
+    {
+      "work": "tlg0019.tlg006",
+      "edition": "tlg0019.tlg006.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Aves",
+      "notAfter": -413,
+      "origin": "perseus",
+      "rows": 67
+    },
+    {
+      "work": "tlg0019.tlg007",
+      "edition": "tlg0019.tlg007.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Lysistrata",
+      "notAfter": -410,
+      "origin": "perseus",
+      "rows": 50
+    },
+    {
+      "work": "tlg0019.tlg008",
+      "edition": "tlg0019.tlg008.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Thesmophoriazusae",
+      "notAfter": -410,
+      "origin": "perseus",
+      "rows": 49
+    },
+    {
+      "work": "tlg0019.tlg009",
+      "edition": "tlg0019.tlg009.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Ranae",
+      "notAfter": -404,
+      "origin": "perseus",
+      "rows": 72
+    },
+    {
+      "work": "tlg0019.tlg010",
+      "edition": "tlg0019.tlg010.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Ecclesiazusae",
+      "notAfter": -390,
+      "origin": "perseus",
+      "rows": 32
+    },
+    {
+      "work": "tlg0019.tlg011",
+      "edition": "tlg0019.tlg011.local001",
+      "author": "ARISTOPHANES Comic.",
+      "title": "Plutus",
+      "notAfter": -387,
+      "origin": "perseus",
+      "rows": 19
+    },
+    {
+      "work": "tlg0022.tlg001",
+      "edition": "tlg0022.tlg001.local001",
+      "author": "NICANDER Epic.",
+      "title": "Theriaca",
+      "notAfter": -200,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0022.tlg002",
+      "edition": "tlg0022.tlg002.local001",
+      "author": "NICANDER Epic.",
+      "title": "Alexipharmaca",
+      "notAfter": -174,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0026.tlg001",
+      "edition": "tlg0026.tlg001.local001",
+      "author": "AESCHINES Orat.",
+      "title": "In Timarchum",
+      "notAfter": -344,
+      "origin": "perseus",
+      "rows": 196
+    },
+    {
+      "work": "tlg0026.tlg002",
+      "edition": "tlg0026.tlg002.local001",
+      "author": "AESCHINES Orat.",
+      "title": "De falsa legatione",
+      "notAfter": -342,
+      "origin": "perseus",
+      "rows": 184
+    },
+    {
+      "work": "tlg0026.tlg003",
+      "edition": "tlg0026.tlg003.local001",
+      "author": "AESCHINES Orat.",
+      "title": "In Ctesiphontem",
+      "notAfter": -329,
+      "origin": "perseus",
+      "rows": 260
+    },
+    {
+      "work": "tlg0026.tlg004",
+      "edition": "tlg0026.tlg004.local001",
+      "author": "AESCHINES Orat.",
+      "title": "Epistulae",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 76
+    },
+    {
+      "work": "tlg0027.tlg001",
+      "edition": "tlg0027.tlg001.local001",
+      "author": "ANDOCIDES Orat.",
+      "title": "De mysteriis",
+      "notAfter": -398,
+      "origin": "perseus",
+      "rows": 150
+    },
+    {
+      "work": "tlg0027.tlg002",
+      "edition": "tlg0027.tlg002.local001",
+      "author": "ANDOCIDES Orat.",
+      "title": "De reditu suo",
+      "notAfter": -409,
+      "origin": "perseus",
+      "rows": 28
+    },
+    {
+      "work": "tlg0027.tlg003",
+      "edition": "tlg0027.tlg003.local001",
+      "author": "ANDOCIDES Orat.",
+      "title": "De pace",
+      "notAfter": -390,
+      "origin": "perseus",
+      "rows": 41
+    },
+    {
+      "work": "tlg0027.tlg004",
+      "edition": "tlg0027.tlg004.local001",
+      "author": "ANDOCIDES Orat.",
+      "title": "In Alcibiadem",
+      "notAfter": -415,
+      "origin": "perseus",
+      "rows": 42
+    },
+    {
+      "work": "tlg0028.tlg001",
+      "edition": "tlg0028.tlg001.local001",
+      "author": "ANTIPHON Orat.",
+      "title": "In novercam",
+      "notAfter": -410,
+      "origin": "perseus",
+      "rows": 31
+    },
+    {
+      "work": "tlg0028.tlg002",
+      "edition": "tlg0028.tlg002.local001",
+      "author": "ANTIPHON Orat.",
+      "title": "Tetralogia 1",
+      "notAfter": -410,
+      "origin": "perseus",
+      "rows": 47
+    },
+    {
+      "work": "tlg0028.tlg003",
+      "edition": "tlg0028.tlg003.local001",
+      "author": "ANTIPHON Orat.",
+      "title": "Tetralogia 2",
+      "notAfter": -410,
+      "origin": "perseus",
+      "rows": 36
+    },
+    {
+      "work": "tlg0028.tlg005",
+      "edition": "tlg0028.tlg005.local001",
+      "author": "ANTIPHON Orat.",
+      "title": "De caede Herodis",
+      "notAfter": -417,
+      "origin": "perseus",
+      "rows": 96
+    },
+    {
+      "work": "tlg0028.tlg006",
+      "edition": "tlg0028.tlg006.local001",
+      "author": "ANTIPHON Orat.",
+      "title": "De choreuta",
+      "notAfter": -418,
+      "origin": "perseus",
+      "rows": 51
+    },
+    {
+      "work": "tlg0029.tlg004",
+      "edition": "tlg0029.tlg004.local001",
+      "author": "DINARCHUS Orat.",
+      "title": "In Demosthenem",
+      "notAfter": -322,
+      "origin": "perseus",
+      "rows": 114
+    },
+    {
+      "work": "tlg0029.tlg005",
+      "edition": "tlg0029.tlg005.local001",
+      "author": "DINARCHUS Orat.",
+      "title": "In Aristogitonem",
+      "notAfter": -323,
+      "origin": "perseus",
+      "rows": 26
+    },
+    {
+      "work": "tlg0029.tlg006",
+      "edition": "tlg0029.tlg006.local001",
+      "author": "DINARCHUS Orat.",
+      "title": "In Philoclem",
+      "notAfter": -322,
+      "origin": "perseus",
+      "rows": 22
+    },
+    {
+      "work": "tlg0030.tlg001",
+      "edition": "tlg0030.tlg001.local001",
+      "author": "HYPERIDES Orat.",
+      "title": "In Demosthenem",
+      "notAfter": -332,
+      "origin": "perseus",
+      "rows": 27
+    },
+    {
+      "work": "tlg0030.tlg002",
+      "edition": "tlg0030.tlg002.local001",
+      "author": "HYPERIDES Orat.",
+      "title": "Pro Lycophrone",
+      "notAfter": -335,
+      "origin": "perseus",
+      "rows": 21
+    },
+    {
+      "work": "tlg0030.tlg003",
+      "edition": "tlg0030.tlg003.local001",
+      "author": "HYPERIDES Orat.",
+      "title": "Pro Euxenippo",
+      "notAfter": -323,
+      "origin": "perseus",
+      "rows": 37
+    },
+    {
+      "work": "tlg0030.tlg004",
+      "edition": "tlg0030.tlg004.local001",
+      "author": "HYPERIDES Orat.",
+      "title": "In Philippidem",
+      "notAfter": -323,
+      "origin": "perseus",
+      "rows": 41
+    },
+    {
+      "work": "tlg0030.tlg005",
+      "edition": "tlg0030.tlg005.local001",
+      "author": "HYPERIDES Orat.",
+      "title": "In Athenogenem",
+      "notAfter": -322,
+      "origin": "perseus",
+      "rows": 10
+    },
+    {
+      "work": "tlg0030.tlg006",
+      "edition": "tlg0030.tlg006.local001",
+      "author": "HYPERIDES Orat.",
+      "title": "Epitaphius",
+      "notAfter": -321,
+      "origin": "perseus",
+      "rows": 43
+    },
+    {
+      "work": "tlg0031.tlg002",
+      "edition": "tlg0031.tlg002.local003",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Evangelium secundum Marcum",
+      "notAfter": 70,
+      "origin": "perseus",
+      "rows": 674
+    },
+    {
+      "work": "tlg0031.tlg006",
+      "edition": "tlg0031.tlg006.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Romanos",
+      "notAfter": 57,
+      "origin": "perseus",
+      "rows": 432
+    },
+    {
+      "work": "tlg0031.tlg007",
+      "edition": "tlg0031.tlg007.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Corinthios i",
+      "notAfter": 57,
+      "origin": "perseus",
+      "rows": 437
+    },
+    {
+      "work": "tlg0031.tlg008",
+      "edition": "tlg0031.tlg008.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Corinthios ii",
+      "notAfter": 56,
+      "origin": "perseus",
+      "rows": 256
+    },
+    {
+      "work": "tlg0031.tlg009",
+      "edition": "tlg0031.tlg009.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Galatas",
+      "notAfter": 48,
+      "origin": "perseus",
+      "rows": 149
+    },
+    {
+      "work": "tlg0031.tlg010",
+      "edition": "tlg0031.tlg010.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Ephesios",
+      "notAfter": 62,
+      "origin": "perseus",
+      "rows": 155
+    },
+    {
+      "work": "tlg0031.tlg011",
+      "edition": "tlg0031.tlg011.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Philippenses",
+      "notAfter": 62,
+      "origin": "perseus",
+      "rows": 104
+    },
+    {
+      "work": "tlg0031.tlg012",
+      "edition": "tlg0031.tlg012.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Colossenses",
+      "notAfter": 62,
+      "origin": "perseus",
+      "rows": 95
+    },
+    {
+      "work": "tlg0031.tlg013",
+      "edition": "tlg0031.tlg013.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Thessalonicenses i",
+      "notAfter": 52,
+      "origin": "perseus",
+      "rows": 89
+    },
+    {
+      "work": "tlg0031.tlg018",
+      "edition": "tlg0031.tlg018.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Philemonem",
+      "notAfter": 62,
+      "origin": "perseus",
+      "rows": 25
+    },
+    {
+      "work": "tlg0031.tlg019",
+      "edition": "tlg0031.tlg019.local002",
+      "author": "NOVUM TESTAMENTUM",
+      "title": "Epistula Pauli ad Hebraeos",
+      "notAfter": 64,
+      "origin": "perseus",
+      "rows": 303
+    },
+    {
+      "work": "tlg0032.tlg001",
+      "edition": "tlg0032.tlg001.local001",
+      "author": "XENOPHON Hist.",
+      "title": "Hellenica",
+      "notAfter": -353,
+      "origin": "perseus",
+      "rows": 1146
+    },
+    {
+      "work": "tlg0032.tlg002",
+      "edition": "tlg0032.tlg002.local001",
+      "author": "XENOPHON Hist.",
+      "title": "Memorabilia",
+      "notAfter": -353,
+      "origin": "perseus",
+      "rows": 608
+    },
+    {
+      "work": "tlg0032.tlg004",
+      "edition": "tlg0032.tlg004.local001",
+      "author": "XENOPHON Hist.",
+      "title": "Symposium",
+      "notAfter": -360,
+      "origin": "perseus",
+      "rows": 196
+    },
+    {
+      "work": "tlg0032.tlg005",
+      "edition": "tlg0032.tlg005.local001",
+      "author": "XENOPHON Hist.",
+      "title": "Apologia Socratis",
+      "notAfter": -353,
+      "origin": "perseus",
+      "rows": 34
+    },
+    {
+      "work": "tlg0032.tlg006",
+      "edition": "tlg0032.tlg006.local001",
+      "author": "XENOPHON Hist.",
+      "title": "Anabasis",
+      "notAfter": -359,
+      "origin": "perseus",
+      "rows": 1457
+    },
+    {
+      "work": "tlg0032.tlg007",
+      "edition": "tlg0032.tlg007.local001",
+      "author": "XENOPHON Hist.",
+      "title": "Cyropaedia",
+      "notAfter": -365,
+      "origin": "perseus",
+      "rows": 1408
+    },
+    {
+      "work": "tlg0032.tlg008",
+      "edition": "tlg0032.tlg008.local001",
+      "author": "XENOPHON Hist.",
+      "title": "Hiero",
+      "notAfter": -356,
+      "origin": "perseus",
+      "rows": 153
+    },
+    {
+      "work": "tlg0032.tlg009",
+      "edition": "tlg0032.tlg009.local001",
+      "author": "XENOPHON Hist.",
+      "title": "Agesilaus",
+      "notAfter": -359,
+      "origin": "perseus",
+      "rows": 137
+    },
+    {
+      "work": "tlg0032.tlg011",
+      "edition": "tlg0032.tlg011.local001",
+      "author": "XENOPHON Hist.",
+      "title": "De vectigalibus",
+      "notAfter": -353,
+      "origin": "perseus",
+      "rows": 97
+    },
+    {
+      "work": "tlg0032.tlg012",
+      "edition": "tlg0032.tlg012.local001",
+      "author": "XENOPHON Hist.",
+      "title": "Hipparchicus",
+      "notAfter": -363,
+      "origin": "perseus",
+      "rows": 139
+    },
+    {
+      "work": "tlg0032.tlg013",
+      "edition": "tlg0032.tlg013.local001",
+      "author": "XENOPHON Hist.",
+      "title": "De re equestri",
+      "notAfter": -363,
+      "origin": "perseus",
+      "rows": 154
+    },
+    {
+      "work": "tlg0034.tlg001",
+      "edition": "tlg0034.tlg001.local001",
+      "author": "LYCURGUS Orat.",
+      "title": "Oratio in Leocratem",
+      "notAfter": -330,
+      "origin": "perseus",
+      "rows": 151
+    },
+    {
+      "work": "tlg0035.tlg001",
+      "edition": "tlg0035.tlg001.local001",
+      "author": "MOSCHUS Bucol.",
+      "title": "Eros drapeta",
+      "notAfter": -100,
+      "origin": "perseus",
+      "rows": 1
+    },
+    {
+      "work": "tlg0035.tlg002",
+      "edition": "tlg0035.tlg002.local001",
+      "author": "MOSCHUS Bucol.",
+      "title": "Europa",
+      "notAfter": -149,
+      "origin": "perseus",
+      "rows": 1
+    },
+    {
+      "work": "tlg0035.tlg003",
+      "edition": "tlg0035.tlg003.local001",
+      "author": "MOSCHUS Bucol.",
+      "title": "Epitaphius Bionis",
+      "notAfter": -100,
+      "origin": "perseus",
+      "rows": 1
+    },
+    {
+      "work": "tlg0035.tlg004",
+      "edition": "tlg0035.tlg004.local001",
+      "author": "MOSCHUS Bucol.",
+      "title": "Megara",
+      "notAfter": -100,
+      "origin": "perseus",
+      "rows": 1
+    },
+    {
+      "work": "tlg0048.tlg001",
+      "edition": "tlg0048.tlg001.local001",
+      "author": "PHILIPPUS II Rex Macedonum <Epist.>",
+      "title": "Epistulae",
+      "notAfter": -335,
+      "origin": "ogl",
+      "rows": 31
+    },
+    {
+      "work": "tlg0059.tlg037",
+      "edition": "tlg0059.tlg037.local001",
+      "author": "PLATO Phil.",
+      "title": "Definitiones",
+      "notAfter": -346,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0060.tlg001",
+      "edition": "tlg0060.tlg001.local001",
+      "author": "DIODORUS SICULUS Hist.",
+      "title": "Bibliotheca historica",
+      "notAfter": -29,
+      "origin": "perseus",
+      "rows": 3957
+    },
+    {
+      "work": "tlg0064.tlg001",
+      "edition": "tlg0064.tlg001.local001",
+      "author": "PERIPLUS HANNONIS",
+      "title": "Periplus Hannonis",
+      "notAfter": -1,
+      "origin": "ogl",
+      "rows": 18
+    },
+    {
+      "work": "tlg0065.tlg001",
+      "edition": "tlg0065.tlg001.local001",
+      "author": "SCYLAX Perieg.",
+      "title": "Periplus Scylacis",
+      "notAfter": -336,
+      "origin": "ogl",
+      "rows": 115
+    },
+    {
+      "work": "tlg0068.tlg001",
+      "edition": "tlg0068.tlg001.local001",
+      "author": "Pseudo-SCYMNUS Geogr.",
+      "title": "Ad Nicomedem regem, vv. 1",
+      "notAfter": -99,
+      "origin": "ogl",
+      "rows": 3
+    },
+    {
+      "work": "tlg0069.tlg001",
+      "edition": "tlg0069.tlg001.local001",
+      "author": "DIONYSIUS Geogr.",
+      "title": "Descriptio Graeciae",
+      "notAfter": -77,
+      "origin": "ogl",
+      "rows": 2
+    },
+    {
+      "work": "tlg0081.tlg001",
+      "edition": "tlg0081.tlg001.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "Antiquitates Romanae",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 4256
+    },
+    {
+      "work": "tlg0081.tlg002",
+      "edition": "tlg0081.tlg002.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De antiquis oratoribus",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 4
+    },
+    {
+      "work": "tlg0081.tlg003",
+      "edition": "tlg0081.tlg003.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De Lysia",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 34
+    },
+    {
+      "work": "tlg0081.tlg004",
+      "edition": "tlg0081.tlg004.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De Isocrate",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 20
+    },
+    {
+      "work": "tlg0081.tlg005",
+      "edition": "tlg0081.tlg005.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De Isaeo",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 20
+    },
+    {
+      "work": "tlg0081.tlg006",
+      "edition": "tlg0081.tlg006.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De Demosthenis dictione",
+      "notAfter": -6,
+      "origin": "ogl",
+      "rows": 58
+    },
+    {
+      "work": "tlg0081.tlg007",
+      "edition": "tlg0081.tlg007.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "Libri secundi de antiquis oratoribus reliquiae",
+      "notAfter": -6,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0081.tlg008",
+      "edition": "tlg0081.tlg008.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "Ad Ammaeum",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 12
+    },
+    {
+      "work": "tlg0081.tlg009",
+      "edition": "tlg0081.tlg009.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De Dinarcho",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 13
+    },
+    {
+      "work": "tlg0081.tlg010",
+      "edition": "tlg0081.tlg010.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De Thucydide",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 55
+    },
+    {
+      "work": "tlg0081.tlg011",
+      "edition": "tlg0081.tlg011.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De Thucydidis idiomatibus",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 17
+    },
+    {
+      "work": "tlg0081.tlg012",
+      "edition": "tlg0081.tlg012.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De compositione verborum",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 26
+    },
+    {
+      "work": "tlg0081.tlg013",
+      "edition": "tlg0081.tlg013.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De compositione verborum",
+      "notAfter": -6,
+      "origin": "ogl",
+      "rows": 26
+    },
+    {
+      "work": "tlg0081.tlg014",
+      "edition": "tlg0081.tlg014.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "De imitatione",
+      "notAfter": -6,
+      "origin": "ogl",
+      "rows": 31
+    },
+    {
+      "work": "tlg0081.tlg015",
+      "edition": "tlg0081.tlg015.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "Epistula ad Pompeium Geminum",
+      "notAfter": -6,
+      "origin": "perseus",
+      "rows": 73
+    },
+    {
+      "work": "tlg0081.tlg016",
+      "edition": "tlg0081.tlg016.local001",
+      "author": "DIONYSIUS HALICARNASSENSIS",
+      "title": "Ars rhetorica",
+      "notAfter": -6,
+      "origin": "ogl",
+      "rows": 105
+    },
+    {
+      "work": "tlg0085.tlg001",
+      "edition": "tlg0085.tlg001.local001",
+      "author": "AESCHYLUS Trag.",
+      "title": "Supplices",
+      "notAfter": -458,
+      "origin": "perseus",
+      "rows": 85
+    },
+    {
+      "work": "tlg0085.tlg002",
+      "edition": "tlg0085.tlg002.local001",
+      "author": "AESCHYLUS Trag.",
+      "title": "Persae",
+      "notAfter": -471,
+      "origin": "perseus",
+      "rows": 72
+    },
+    {
+      "work": "tlg0085.tlg003",
+      "edition": "tlg0085.tlg003.local001",
+      "author": "AESCHYLUS Trag.",
+      "title": "Prometheus vinctus",
+      "notAfter": -455,
+      "origin": "perseus",
+      "rows": 42
+    },
+    {
+      "work": "tlg0085.tlg004",
+      "edition": "tlg0085.tlg004.local001",
+      "author": "AESCHYLUS Trag.",
+      "title": "Septem contra Thebas",
+      "notAfter": -466,
+      "origin": "perseus",
+      "rows": 63
+    },
+    {
+      "work": "tlg0085.tlg005",
+      "edition": "tlg0085.tlg005.local001",
+      "author": "AESCHYLUS Trag.",
+      "title": "Agamemnon",
+      "notAfter": -457,
+      "origin": "perseus",
+      "rows": 78
+    },
+    {
+      "work": "tlg0085.tlg006",
+      "edition": "tlg0085.tlg006.local001",
+      "author": "AESCHYLUS Trag.",
+      "title": "Choephoroe",
+      "notAfter": -457,
+      "origin": "perseus",
+      "rows": 70
+    },
+    {
+      "work": "tlg0085.tlg007",
+      "edition": "tlg0085.tlg007.local001",
+      "author": "AESCHYLUS Trag.",
+      "title": "Eumenides",
+      "notAfter": -457,
+      "origin": "perseus",
+      "rows": 54
+    },
+    {
+      "work": "tlg0086.tlg001",
+      "edition": "tlg0086.tlg001.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Analytica priora et posteriora",
+      "notAfter": -349,
+      "origin": "ogl",
+      "rows": 126
+    },
+    {
+      "work": "tlg0086.tlg002",
+      "edition": "tlg0086.tlg002.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De anima",
+      "notAfter": -322,
+      "origin": "ogl",
+      "rows": 30
+    },
+    {
+      "work": "tlg0086.tlg003",
+      "edition": "tlg0086.tlg003.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Ἀθηναίων πολιτεία",
+      "notAfter": -324,
+      "origin": "ogl",
+      "rows": 69
+    },
+    {
+      "work": "tlg0086.tlg004",
+      "edition": "tlg0086.tlg004.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De audibilibus",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 74
+    },
+    {
+      "work": "tlg0086.tlg005",
+      "edition": "tlg0086.tlg005.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De caelo",
+      "notAfter": -349,
+      "origin": "ogl",
+      "rows": 39
+    },
+    {
+      "work": "tlg0086.tlg006",
+      "edition": "tlg0086.tlg006.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Categoriae",
+      "notAfter": -346,
+      "origin": "ogl",
+      "rows": 15
+    },
+    {
+      "work": "tlg0086.tlg007",
+      "edition": "tlg0086.tlg007.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De coloribus",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 110
+    },
+    {
+      "work": "tlg0086.tlg008",
+      "edition": "tlg0086.tlg008.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De divinatione per somnum",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 2
+    },
+    {
+      "work": "tlg0086.tlg011",
+      "edition": "tlg0086.tlg011.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Epistulae",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 6
+    },
+    {
+      "work": "tlg0086.tlg012",
+      "edition": "tlg0086.tlg012.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De generatione animalium",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 60
+    },
+    {
+      "work": "tlg0086.tlg013",
+      "edition": "tlg0086.tlg013.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De generatione et corruptione",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 21
+    },
+    {
+      "work": "tlg0086.tlg014",
+      "edition": "tlg0086.tlg014.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Historia animalium",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 238
+    },
+    {
+      "work": "tlg0086.tlg015",
+      "edition": "tlg0086.tlg015.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De incessu animalium",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 19
+    },
+    {
+      "work": "tlg0086.tlg016",
+      "edition": "tlg0086.tlg016.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De insomniis",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 3
+    },
+    {
+      "work": "tlg0086.tlg017",
+      "edition": "tlg0086.tlg017.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De interpretatione",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 14
+    },
+    {
+      "work": "tlg0086.tlg018",
+      "edition": "tlg0086.tlg018.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De juventute et senectute",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 6
+    },
+    {
+      "work": "tlg0086.tlg019",
+      "edition": "tlg0086.tlg019.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De lineis insecabilibus",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 60
+    },
+    {
+      "work": "tlg0086.tlg021",
+      "edition": "tlg0086.tlg021.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De motu animalium",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 11
+    },
+    {
+      "work": "tlg0086.tlg022",
+      "edition": "tlg0086.tlg022.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Magna moralia",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 435
+    },
+    {
+      "work": "tlg0086.tlg023",
+      "edition": "tlg0086.tlg023.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Mechanica",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 158
+    },
+    {
+      "work": "tlg0086.tlg024",
+      "edition": "tlg0086.tlg024.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De memoria et reminiscentia",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 2
+    },
+    {
+      "work": "tlg0086.tlg026",
+      "edition": "tlg0086.tlg026.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Meteorologica",
+      "notAfter": -339,
+      "origin": "ogl",
+      "rows": 41
+    },
+    {
+      "work": "tlg0086.tlg027",
+      "edition": "tlg0086.tlg027.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Mirabilium auscultationes",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 224
+    },
+    {
+      "work": "tlg0086.tlg030",
+      "edition": "tlg0086.tlg030.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De partibus animalium",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 466
+    },
+    {
+      "work": "tlg0086.tlg031",
+      "edition": "tlg0086.tlg031.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Physica",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 71
+    },
+    {
+      "work": "tlg0086.tlg032",
+      "edition": "tlg0086.tlg032.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Physiognomonica",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 128
+    },
+    {
+      "work": "tlg0086.tlg034",
+      "edition": "tlg0086.tlg034.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Poetica",
+      "notAfter": -334,
+      "origin": "perseus",
+      "rows": 381
+    },
+    {
+      "work": "tlg0086.tlg036",
+      "edition": "tlg0086.tlg036.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Problemata",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 889
+    },
+    {
+      "work": "tlg0086.tlg037",
+      "edition": "tlg0086.tlg037.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De respiratione",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 21
+    },
+    {
+      "work": "tlg0086.tlg039",
+      "edition": "tlg0086.tlg039.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De plantis [Dub.]",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 242
+    },
+    {
+      "work": "tlg0086.tlg040",
+      "edition": "tlg0086.tlg040.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Sophistici elenchi",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 33
+    },
+    {
+      "work": "tlg0086.tlg041",
+      "edition": "tlg0086.tlg041.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De sensu et sensibilibus",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 162
+    },
+    {
+      "work": "tlg0086.tlg042",
+      "edition": "tlg0086.tlg042.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De somno et vigilia",
+      "notAfter": -334,
+      "origin": "ogl",
+      "rows": 3
+    },
+    {
+      "work": "tlg0086.tlg043",
+      "edition": "tlg0086.tlg043.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De spiritu",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 9
+    },
+    {
+      "work": "tlg0086.tlg044",
+      "edition": "tlg0086.tlg044.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Topica",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 83
+    },
+    {
+      "work": "tlg0086.tlg046",
+      "edition": "tlg0086.tlg046.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De ventorum situ et nominibus",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 8
+    },
+    {
+      "work": "tlg0086.tlg047",
+      "edition": "tlg0086.tlg047.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De Xenophane, de Zenone, de Gorgia",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 94
+    },
+    {
+      "work": "tlg0086.tlg048",
+      "edition": "tlg0086.tlg048.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Divisiones Aristoteleae",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 100
+    },
+    {
+      "work": "tlg0086.tlg052",
+      "edition": "tlg0086.tlg052.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "De anima",
+      "notAfter": -322,
+      "origin": "ogl",
+      "rows": 4
+    },
+    {
+      "work": "tlg0086.tlg054",
+      "edition": "tlg0086.tlg054.local001",
+      "author": "ARISTOTELES Phil. et CORPUS AR-",
+      "title": "Physicorum libri octavi textus alter",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 3
+    },
+    {
+      "work": "tlg0088.tlg001",
+      "edition": "tlg0088.tlg001.local001",
+      "author": "ARISTOXENUS Mus.",
+      "title": "Elementa harmonica",
+      "notAfter": -321,
+      "origin": "ogl",
+      "rows": 77
+    },
+    {
+      "work": "tlg0093.tlg001",
+      "edition": "tlg0093.tlg001.local001",
+      "author": "THEOPHRASTUS Phil.",
+      "title": "Historia plantarum",
+      "notAfter": -285,
+      "origin": "ogl",
+      "rows": 784
+    },
+    {
+      "work": "tlg0093.tlg002",
+      "edition": "tlg0093.tlg002.local001",
+      "author": "THEOPHRASTUS Phil.",
+      "title": "De causis plantarum",
+      "notAfter": -285,
+      "origin": "ogl",
+      "rows": 797
+    },
+    {
+      "work": "tlg0093.tlg003",
+      "edition": "tlg0093.tlg003.local001",
+      "author": "THEOPHRASTUS Phil.",
+      "title": "De sensu et sensibilibus (= fr. 1, Wimmer)",
+      "notAfter": -285,
+      "origin": "ogl",
+      "rows": 16
+    },
+    {
+      "work": "tlg0093.tlg004",
+      "edition": "tlg0093.tlg004.local001",
+      "author": "THEOPHRASTUS Phil.",
+      "title": "De lapidibus",
+      "notAfter": -285,
+      "origin": "ogl",
+      "rows": 9
+    },
+    {
+      "work": "tlg0093.tlg005",
+      "edition": "tlg0093.tlg005.local001",
+      "author": "THEOPHRASTUS Phil.",
+      "title": "De igne",
+      "notAfter": -285,
+      "origin": "ogl",
+      "rows": 76
+    },
+    {
+      "work": "tlg0093.tlg006",
+      "edition": "tlg0093.tlg006.local001",
+      "author": "THEOPHRASTUS Phil.",
+      "title": "Metaphysica",
+      "notAfter": -285,
+      "origin": "ogl",
+      "rows": 34
+    },
+    {
+      "work": "tlg0093.tlg009",
+      "edition": "tlg0093.tlg009.local001",
+      "author": "THEOPHRASTUS Phil.",
+      "title": "Characteres",
+      "notAfter": -316,
+      "origin": "perseus",
+      "rows": 332
+    },
+    {
+      "work": "tlg0096.tlg002",
+      "edition": "tlg0096.tlg002.local001",
+      "author": "AESOPUS et AESOPICA Scr. Fab.",
+      "title": "Fabulae",
+      "notAfter": -500,
+      "origin": "ogl",
+      "rows": 522
+    },
+    {
+      "work": "tlg0199.tlg001",
+      "edition": "tlg0199.tlg001.local001",
+      "author": "BACCHYLIDES Lyr.",
+      "title": "Epinicia",
+      "notAfter": -450,
+      "origin": "perseus",
+      "rows": 15
+    },
+    {
+      "work": "tlg0199.tlg002",
+      "edition": "tlg0199.tlg002.local001",
+      "author": "BACCHYLIDES Lyr.",
+      "title": "Dithyrambi",
+      "notAfter": -450,
+      "origin": "perseus",
+      "rows": 6
+    },
+    {
+      "work": "tlg0357.tlg001",
+      "edition": "tlg0357.tlg001.local001",
+      "author": "DIDYMUS Scriptor De Mensuris",
+      "title": "Mensurae marmorum ac lignorum",
+      "notAfter": -9,
+      "origin": "ogl",
+      "rows": 43
+    },
+    {
+      "work": "tlg0361.tlg001",
+      "edition": "tlg0361.tlg001.local001",
+      "author": "CLEONIDES Mus.",
+      "title": "Introductio harmonica",
+      "notAfter": 1,
+      "origin": "ogl",
+      "rows": 14
+    },
+    {
+      "work": "tlg0509.tlg001",
+      "edition": "tlg0509.tlg001.local001",
+      "author": "Myia Phil.",
+      "title": "Epistula ad Phyllidem",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 4
+    },
+    {
+      "work": "tlg0527.tlg001",
+      "edition": "tlg0527.tlg001.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Genesis",
+      "notAfter": -200,
+      "origin": "ogl",
+      "rows": 1523
+    },
+    {
+      "work": "tlg0527.tlg002",
+      "edition": "tlg0527.tlg002.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Exodus",
+      "notAfter": -200,
+      "origin": "ogl",
+      "rows": 1160
+    },
+    {
+      "work": "tlg0527.tlg003",
+      "edition": "tlg0527.tlg003.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Leviticus",
+      "notAfter": -200,
+      "origin": "ogl",
+      "rows": 858
+    },
+    {
+      "work": "tlg0527.tlg004",
+      "edition": "tlg0527.tlg004.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Numeri",
+      "notAfter": -200,
+      "origin": "ogl",
+      "rows": 1285
+    },
+    {
+      "work": "tlg0527.tlg005",
+      "edition": "tlg0527.tlg005.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Deuteronomium",
+      "notAfter": -200,
+      "origin": "ogl",
+      "rows": 947
+    },
+    {
+      "work": "tlg0527.tlg006",
+      "edition": "tlg0527.tlg006.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Josue",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 661
+    },
+    {
+      "work": "tlg0527.tlg008",
+      "edition": "tlg0527.tlg008.local001",
+      "author": "SEPTUAGINTA",
+      "title": "Judices",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 618
+    },
+    {
+      "work": "tlg0527.tlg010",
+      "edition": "tlg0527.tlg010.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Ruth",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 85
+    },
+    {
+      "work": "tlg0527.tlg011",
+      "edition": "tlg0527.tlg011.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Regnorum i",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 767
+    },
+    {
+      "work": "tlg0527.tlg012",
+      "edition": "tlg0527.tlg012.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Regnorum ii",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 695
+    },
+    {
+      "work": "tlg0527.tlg013",
+      "edition": "tlg0527.tlg013.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Regnorum iii",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 829
+    },
+    {
+      "work": "tlg0527.tlg014",
+      "edition": "tlg0527.tlg014.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Regnorum iv",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 721
+    },
+    {
+      "work": "tlg0527.tlg015",
+      "edition": "tlg0527.tlg015.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Paralipomenon i",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 933
+    },
+    {
+      "work": "tlg0527.tlg016",
+      "edition": "tlg0527.tlg016.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Paralipomenon ii",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 833
+    },
+    {
+      "work": "tlg0527.tlg017",
+      "edition": "tlg0527.tlg017.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Esdras i",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 432
+    },
+    {
+      "work": "tlg0527.tlg018",
+      "edition": "tlg0527.tlg018.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Esdras ii",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 655
+    },
+    {
+      "work": "tlg0527.tlg019",
+      "edition": "tlg0527.tlg019.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Esther",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 270
+    },
+    {
+      "work": "tlg0527.tlg020",
+      "edition": "tlg0527.tlg020.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Judith",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 341
+    },
+    {
+      "work": "tlg0527.tlg021",
+      "edition": "tlg0527.tlg021.local003",
+      "author": "SEPTUAGINTA",
+      "title": "Tobias",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 246
+    },
+    {
+      "work": "tlg0527.tlg023",
+      "edition": "tlg0527.tlg023.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Machabaeorum i",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 928
+    },
+    {
+      "work": "tlg0527.tlg024",
+      "edition": "tlg0527.tlg024.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Machabaeorum ii",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 563
+    },
+    {
+      "work": "tlg0527.tlg025",
+      "edition": "tlg0527.tlg025.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Machabaeorum iii",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 229
+    },
+    {
+      "work": "tlg0527.tlg026",
+      "edition": "tlg0527.tlg026.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Machabaeorum iv",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 484
+    },
+    {
+      "work": "tlg0527.tlg027",
+      "edition": "tlg0527.tlg027.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Psalmi",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 2655
+    },
+    {
+      "work": "tlg0527.tlg028",
+      "edition": "tlg0527.tlg028.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Odae",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 243
+    },
+    {
+      "work": "tlg0527.tlg029",
+      "edition": "tlg0527.tlg029.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Proverbia",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 957
+    },
+    {
+      "work": "tlg0527.tlg031",
+      "edition": "tlg0527.tlg031.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Canticum",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 122
+    },
+    {
+      "work": "tlg0527.tlg032",
+      "edition": "tlg0527.tlg032.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Job",
+      "notAfter": -74,
+      "origin": "ogl",
+      "rows": 1115
+    },
+    {
+      "work": "tlg0527.tlg033",
+      "edition": "tlg0527.tlg033.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Sapientia Salomonis",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 441
+    },
+    {
+      "work": "tlg0527.tlg034",
+      "edition": "tlg0527.tlg034.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Ecclesiasticus",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 1401
+    },
+    {
+      "work": "tlg0527.tlg035",
+      "edition": "tlg0527.tlg035.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Psalmi Salomonis",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 349
+    },
+    {
+      "work": "tlg0527.tlg036",
+      "edition": "tlg0527.tlg036.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Osee",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 200
+    },
+    {
+      "work": "tlg0527.tlg037",
+      "edition": "tlg0527.tlg037.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Amos",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 149
+    },
+    {
+      "work": "tlg0527.tlg038",
+      "edition": "tlg0527.tlg038.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Michaeas",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 107
+    },
+    {
+      "work": "tlg0527.tlg039",
+      "edition": "tlg0527.tlg039.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Joel",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 75
+    },
+    {
+      "work": "tlg0527.tlg040",
+      "edition": "tlg0527.tlg040.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Abdias",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 22
+    },
+    {
+      "work": "tlg0527.tlg041",
+      "edition": "tlg0527.tlg041.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Jonas",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 51
+    },
+    {
+      "work": "tlg0527.tlg042",
+      "edition": "tlg0527.tlg042.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Nahum",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 50
+    },
+    {
+      "work": "tlg0527.tlg043",
+      "edition": "tlg0527.tlg043.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Habacuc",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 58
+    },
+    {
+      "work": "tlg0527.tlg044",
+      "edition": "tlg0527.tlg044.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Sophonias",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 54
+    },
+    {
+      "work": "tlg0527.tlg045",
+      "edition": "tlg0527.tlg045.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Aggaeus",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 39
+    },
+    {
+      "work": "tlg0527.tlg046",
+      "edition": "tlg0527.tlg046.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Zacharias",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 212
+    },
+    {
+      "work": "tlg0527.tlg047",
+      "edition": "tlg0527.tlg047.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Malachias",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 57
+    },
+    {
+      "work": "tlg0527.tlg048",
+      "edition": "tlg0527.tlg048.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Isaias",
+      "notAfter": -149,
+      "origin": "ogl",
+      "rows": 1300
+    },
+    {
+      "work": "tlg0527.tlg049",
+      "edition": "tlg0527.tlg049.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Jeremias",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 1310
+    },
+    {
+      "work": "tlg0527.tlg050",
+      "edition": "tlg0527.tlg050.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Baruch",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 143
+    },
+    {
+      "work": "tlg0527.tlg051",
+      "edition": "tlg0527.tlg051.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Threni",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 155
+    },
+    {
+      "work": "tlg0527.tlg052",
+      "edition": "tlg0527.tlg052.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Epistula Jeremiae",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 72
+    },
+    {
+      "work": "tlg0527.tlg053",
+      "edition": "tlg0527.tlg053.local002",
+      "author": "SEPTUAGINTA",
+      "title": "Ezechiel",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 1272
+    },
+    {
+      "work": "tlg0527.tlg054",
+      "edition": "tlg0527.tlg054.local003",
+      "author": "SEPTUAGINTA",
+      "title": "Susanna",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 47
+    },
+    {
+      "work": "tlg0527.tlg055",
+      "edition": "tlg0527.tlg055.local001",
+      "author": "SEPTUAGINTA",
+      "title": "Susanna",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 65
+    },
+    {
+      "work": "tlg0527.tlg056",
+      "edition": "tlg0527.tlg056.local003",
+      "author": "SEPTUAGINTA",
+      "title": "Daniel",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 420
+    },
+    {
+      "work": "tlg0527.tlg057",
+      "edition": "tlg0527.tlg057.local001",
+      "author": "SEPTUAGINTA",
+      "title": "Daniel",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 417
+    },
+    {
+      "work": "tlg0527.tlg058",
+      "edition": "tlg0527.tlg058.local003",
+      "author": "SEPTUAGINTA",
+      "title": "Bel et Draco",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 36
+    },
+    {
+      "work": "tlg0527.tlg059",
+      "edition": "tlg0527.tlg059.local001",
+      "author": "SEPTUAGINTA",
+      "title": "Bel et Draco",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 37
+    },
+    {
+      "work": "tlg0529.tlg002",
+      "edition": "tlg0529.tlg002.local001",
+      "author": "ARIUS DIDYMUS Doxogr.",
+      "title": "Liber de philosophorum sectis",
+      "notAfter": -9,
+      "origin": "ogl",
+      "rows": 45
+    },
+    {
+      "work": "tlg0533.tlg006",
+      "edition": "tlg0533.tlg006.local001",
+      "author": "CALLIMACHUS Philol.",
+      "title": "Aetia",
+      "notAfter": -249,
+      "origin": "ogl",
+      "rows": 41
+    },
+    {
+      "work": "tlg0533.tlg007",
+      "edition": "tlg0533.tlg007.local001",
+      "author": "CALLIMACHUS Philol.",
+      "title": "Iambi",
+      "notAfter": -249,
+      "origin": "ogl",
+      "rows": 31
+    },
+    {
+      "work": "tlg0533.tlg009",
+      "edition": "tlg0533.tlg009.local001",
+      "author": "CALLIMACHUS Philol.",
+      "title": "Hecala",
+      "notAfter": -249,
+      "origin": "ogl",
+      "rows": 43
+    },
+    {
+      "work": "tlg0537.tlg010",
+      "edition": "tlg0537.tlg010.local001",
+      "author": "EPICURUS Phil.",
+      "title": "Epistula ad Herodotum",
+      "notAfter": -270,
+      "origin": "ogl",
+      "rows": 49
+    },
+    {
+      "work": "tlg0537.tlg011",
+      "edition": "tlg0537.tlg011.local001",
+      "author": "EPICURUS Phil.",
+      "title": "Epistula ad Pythoclem",
+      "notAfter": -270,
+      "origin": "ogl",
+      "rows": 33
+    },
+    {
+      "work": "tlg0537.tlg012",
+      "edition": "tlg0537.tlg012.local001",
+      "author": "EPICURUS Phil.",
+      "title": "Epistula ad Menoeceum",
+      "notAfter": -270,
+      "origin": "ogl",
+      "rows": 14
+    },
+    {
+      "work": "tlg0537.tlg013",
+      "edition": "tlg0537.tlg013.local001",
+      "author": "EPICURUS Phil.",
+      "title": "Ratae sententiae",
+      "notAfter": -270,
+      "origin": "ogl",
+      "rows": 16
+    },
+    {
+      "work": "tlg0537.tlg014",
+      "edition": "tlg0537.tlg014.local001",
+      "author": "EPICURUS Phil.",
+      "title": "Gnomologium Vaticanum Epicureum",
+      "notAfter": -270,
+      "origin": "ogl",
+      "rows": 81
+    },
+    {
+      "work": "tlg0540.tlg001",
+      "edition": "tlg0540.tlg001.local001",
+      "author": "LYSIAS Orat.",
+      "title": "De caede Eratosthenis",
+      "notAfter": -401,
+      "origin": "perseus",
+      "rows": 50
+    },
+    {
+      "work": "tlg0540.tlg002",
+      "edition": "tlg0540.tlg002.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Epitaphius",
+      "notAfter": -393,
+      "origin": "perseus",
+      "rows": 81
+    },
+    {
+      "work": "tlg0540.tlg003",
+      "edition": "tlg0540.tlg003.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Contra Simonem",
+      "notAfter": -379,
+      "origin": "perseus",
+      "rows": 48
+    },
+    {
+      "work": "tlg0540.tlg004",
+      "edition": "tlg0540.tlg004.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Περὶ τραύματος ἐκ προνοίας ὑπὲρ οὗ καὶ πρὸς ὃν <ἄδηλον>",
+      "notAfter": -379,
+      "origin": "perseus",
+      "rows": 20
+    },
+    {
+      "work": "tlg0540.tlg005",
+      "edition": "tlg0540.tlg005.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Pro Callia",
+      "notAfter": -379,
+      "origin": "perseus",
+      "rows": 5
+    },
+    {
+      "work": "tlg0540.tlg006",
+      "edition": "tlg0540.tlg006.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Andocidem",
+      "notAfter": -398,
+      "origin": "perseus",
+      "rows": 55
+    },
+    {
+      "work": "tlg0540.tlg007",
+      "edition": "tlg0540.tlg007.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Areopagiticus",
+      "notAfter": -394,
+      "origin": "perseus",
+      "rows": 43
+    },
+    {
+      "work": "tlg0540.tlg008",
+      "edition": "tlg0540.tlg008.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Κατηγορία πρὸς τοὺς συνουσιαστὰς κακολογιῶν [Sp.]",
+      "notAfter": -379,
+      "origin": "perseus",
+      "rows": 20
+    },
+    {
+      "work": "tlg0540.tlg009",
+      "edition": "tlg0540.tlg009.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Pro milite",
+      "notAfter": -386,
+      "origin": "perseus",
+      "rows": 22
+    },
+    {
+      "work": "tlg0540.tlg010",
+      "edition": "tlg0540.tlg010.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Theomnestum 1",
+      "notAfter": -382,
+      "origin": "perseus",
+      "rows": 32
+    },
+    {
+      "work": "tlg0540.tlg011",
+      "edition": "tlg0540.tlg011.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Theomnestum 2",
+      "notAfter": -382,
+      "origin": "perseus",
+      "rows": 12
+    },
+    {
+      "work": "tlg0540.tlg012",
+      "edition": "tlg0540.tlg012.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Eratosthenem",
+      "notAfter": -402,
+      "origin": "perseus",
+      "rows": 100
+    },
+    {
+      "work": "tlg0540.tlg013",
+      "edition": "tlg0540.tlg013.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Agoratum",
+      "notAfter": -397,
+      "origin": "perseus",
+      "rows": 97
+    },
+    {
+      "work": "tlg0540.tlg014",
+      "edition": "tlg0540.tlg014.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Alcibiadem 1",
+      "notAfter": -394,
+      "origin": "perseus",
+      "rows": 47
+    },
+    {
+      "work": "tlg0540.tlg015",
+      "edition": "tlg0540.tlg015.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Alcibiadem 2",
+      "notAfter": -394,
+      "origin": "perseus",
+      "rows": 12
+    },
+    {
+      "work": "tlg0540.tlg016",
+      "edition": "tlg0540.tlg016.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Pro Mantitheo",
+      "notAfter": -391,
+      "origin": "perseus",
+      "rows": 21
+    },
+    {
+      "work": "tlg0540.tlg017",
+      "edition": "tlg0540.tlg017.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Πρὸς τὸ δημόσιον περὶ τῶν Ἐράτωνος χρημάτων",
+      "notAfter": -396,
+      "origin": "perseus",
+      "rows": 10
+    },
+    {
+      "work": "tlg0540.tlg018",
+      "edition": "tlg0540.tlg018.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Περὶ τῆς δημεύσεως <τῶν> τοῦ Νικίου ἀδελφοῦ ἐπίλογος",
+      "notAfter": -384,
+      "origin": "perseus",
+      "rows": 27
+    },
+    {
+      "work": "tlg0540.tlg019",
+      "edition": "tlg0540.tlg019.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Ὑπὲρ τῶν Ἀριστοφάνους χρημάτων, πρὸς τὸ δημόσιον",
+      "notAfter": -386,
+      "origin": "perseus",
+      "rows": 64
+    },
+    {
+      "work": "tlg0540.tlg020",
+      "edition": "tlg0540.tlg020.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Pro Polystrato",
+      "notAfter": -404,
+      "origin": "perseus",
+      "rows": 36
+    },
+    {
+      "work": "tlg0540.tlg021",
+      "edition": "tlg0540.tlg021.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Ἀπολογία δωροδοκίας ἀπαράσημος",
+      "notAfter": -401,
+      "origin": "perseus",
+      "rows": 25
+    },
+    {
+      "work": "tlg0540.tlg022",
+      "edition": "tlg0540.tlg022.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Κατὰ τῶν σιτοπωλῶν",
+      "notAfter": -389,
+      "origin": "perseus",
+      "rows": 22
+    },
+    {
+      "work": "tlg0540.tlg023",
+      "edition": "tlg0540.tlg023.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Pancleonem",
+      "notAfter": -398,
+      "origin": "perseus",
+      "rows": 16
+    },
+    {
+      "work": "tlg0540.tlg024",
+      "edition": "tlg0540.tlg024.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Ὑπὲρ τοῦ ἀδυνάτου",
+      "notAfter": -402,
+      "origin": "perseus",
+      "rows": 27
+    },
+    {
+      "work": "tlg0540.tlg025",
+      "edition": "tlg0540.tlg025.local001",
+      "author": "LYSIAS Orat.",
+      "title": "[Δήμου καταλύσεως] ἀπολογία",
+      "notAfter": -399,
+      "origin": "perseus",
+      "rows": 35
+    },
+    {
+      "work": "tlg0540.tlg026",
+      "edition": "tlg0540.tlg026.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Περὶ τῆς Εὐάνδρου δοκιμασίας",
+      "notAfter": -381,
+      "origin": "perseus",
+      "rows": 24
+    },
+    {
+      "work": "tlg0540.tlg027",
+      "edition": "tlg0540.tlg027.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Epicratem",
+      "notAfter": -389,
+      "origin": "perseus",
+      "rows": 16
+    },
+    {
+      "work": "tlg0540.tlg028",
+      "edition": "tlg0540.tlg028.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Ergoclem",
+      "notAfter": -388,
+      "origin": "perseus",
+      "rows": 17
+    },
+    {
+      "work": "tlg0540.tlg029",
+      "edition": "tlg0540.tlg029.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Philocratem",
+      "notAfter": -388,
+      "origin": "perseus",
+      "rows": 14
+    },
+    {
+      "work": "tlg0540.tlg030",
+      "edition": "tlg0540.tlg030.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Nicomachum",
+      "notAfter": -398,
+      "origin": "perseus",
+      "rows": 35
+    },
+    {
+      "work": "tlg0540.tlg031",
+      "edition": "tlg0540.tlg031.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Philonem",
+      "notAfter": -394,
+      "origin": "perseus",
+      "rows": 34
+    },
+    {
+      "work": "tlg0540.tlg032",
+      "edition": "tlg0540.tlg032.local001",
+      "author": "LYSIAS Orat.",
+      "title": "In Diogitonem",
+      "notAfter": -399,
+      "origin": "perseus",
+      "rows": 29
+    },
+    {
+      "work": "tlg0540.tlg033",
+      "edition": "tlg0540.tlg033.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Olympiacus",
+      "notAfter": -387,
+      "origin": "perseus",
+      "rows": 9
+    },
+    {
+      "work": "tlg0540.tlg034",
+      "edition": "tlg0540.tlg034.local001",
+      "author": "LYSIAS Orat.",
+      "title": "Περὶ τοῦ μὴ καταλῦσαι τὴν πάτριον πολιτείαν Ἀθήνησι",
+      "notAfter": -402,
+      "origin": "perseus",
+      "rows": 11
+    },
+    {
+      "work": "tlg0543.tlg001",
+      "edition": "tlg0543.tlg001.local001",
+      "author": "POLYBIUS Hist.",
+      "title": "Historiae",
+      "notAfter": -117,
+      "origin": "perseus",
+      "rows": 12153
+    },
+    {
+      "work": "tlg0550.tlg001",
+      "edition": "tlg0550.tlg001.local001",
+      "author": "APOLLONIUS Geom.",
+      "title": "Conica",
+      "notAfter": -189,
+      "origin": "ogl",
+      "rows": 57
+    },
+    {
+      "work": "tlg0552.tlg001",
+      "edition": "tlg0552.tlg001.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "De sphaera et cylindro",
+      "notAfter": -224,
+      "origin": "ogl",
+      "rows": 55
+    },
+    {
+      "work": "tlg0552.tlg002",
+      "edition": "tlg0552.tlg002.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "Dimensio circuli",
+      "notAfter": -224,
+      "origin": "ogl",
+      "rows": 3
+    },
+    {
+      "work": "tlg0552.tlg003",
+      "edition": "tlg0552.tlg003.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "De conoidibus et sphaeroidibus",
+      "notAfter": -231,
+      "origin": "ogl",
+      "rows": 32
+    },
+    {
+      "work": "tlg0552.tlg004",
+      "edition": "tlg0552.tlg004.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "De lineis spiralibus",
+      "notAfter": -224,
+      "origin": "ogl",
+      "rows": 29
+    },
+    {
+      "work": "tlg0552.tlg005",
+      "edition": "tlg0552.tlg005.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "De planorum aequilibriis",
+      "notAfter": -262,
+      "origin": "ogl",
+      "rows": 26
+    },
+    {
+      "work": "tlg0552.tlg006",
+      "edition": "tlg0552.tlg006.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "Arenarius",
+      "notAfter": -231,
+      "origin": "ogl",
+      "rows": 4
+    },
+    {
+      "work": "tlg0552.tlg007",
+      "edition": "tlg0552.tlg007.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "Quadratura parabolae",
+      "notAfter": -231,
+      "origin": "ogl",
+      "rows": 25
+    },
+    {
+      "work": "tlg0552.tlg008",
+      "edition": "tlg0552.tlg008.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "De corporibus fluitantibus",
+      "notAfter": -231,
+      "origin": "ogl",
+      "rows": 20
+    },
+    {
+      "work": "tlg0552.tlg009",
+      "edition": "tlg0552.tlg009.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "Stomachion",
+      "notAfter": -231,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0552.tlg010",
+      "edition": "tlg0552.tlg010.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "Ad Eratosthenem methodus",
+      "notAfter": -231,
+      "origin": "ogl",
+      "rows": 17
+    },
+    {
+      "work": "tlg0552.tlg011",
+      "edition": "tlg0552.tlg011.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "Liber assumptorum",
+      "notAfter": -231,
+      "origin": "ogl",
+      "rows": 15
+    },
+    {
+      "work": "tlg0552.tlg012",
+      "edition": "tlg0552.tlg012.local001",
+      "author": "ARCHIMEDES Geom.",
+      "title": "Problema bovinum",
+      "notAfter": -231,
+      "origin": "ogl",
+      "rows": 2
+    },
+    {
+      "work": "tlg0609.tlg001",
+      "edition": "tlg0609.tlg001.local001",
+      "author": "TRYPHON I Gramm.",
+      "title": "Περὶ τρόπων",
+      "notAfter": 0,
+      "origin": "ogl",
+      "rows": 39
+    },
+    {
+      "work": "tlg0627.tlg001",
+      "edition": "tlg0627.tlg001.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De prisca medicina",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 24
+    },
+    {
+      "work": "tlg0627.tlg002",
+      "edition": "tlg0627.tlg002.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De ae+re aquis et locis",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 24
+    },
+    {
+      "work": "tlg0627.tlg003",
+      "edition": "tlg0627.tlg003.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "Prognosticon",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 25
+    },
+    {
+      "work": "tlg0627.tlg004",
+      "edition": "tlg0627.tlg004.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De diaeta in morbis acutis",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 18
+    },
+    {
+      "work": "tlg0627.tlg005",
+      "edition": "tlg0627.tlg005.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De diaeta acutorum",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 39
+    },
+    {
+      "work": "tlg0627.tlg006",
+      "edition": "tlg0627.tlg006.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De morbis popularibus",
+      "notAfter": -469,
+      "origin": "ogl",
+      "rows": 636
+    },
+    {
+      "work": "tlg0627.tlg007",
+      "edition": "tlg0627.tlg007.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De capitis vulneribus",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 21
+    },
+    {
+      "work": "tlg0627.tlg008",
+      "edition": "tlg0627.tlg008.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De officina medici",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 25
+    },
+    {
+      "work": "tlg0627.tlg009",
+      "edition": "tlg0627.tlg009.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De fracturis",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 48
+    },
+    {
+      "work": "tlg0627.tlg010",
+      "edition": "tlg0627.tlg010.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De articulis",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 87
+    },
+    {
+      "work": "tlg0627.tlg011",
+      "edition": "tlg0627.tlg011.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "Vectiarius",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 42
+    },
+    {
+      "work": "tlg0627.tlg012",
+      "edition": "tlg0627.tlg012.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "Aphorismi",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 413
+    },
+    {
+      "work": "tlg0627.tlg013",
+      "edition": "tlg0627.tlg013.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "Jusjurandum",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0627.tlg014",
+      "edition": "tlg0627.tlg014.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "Lex",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 5
+    },
+    {
+      "work": "tlg0627.tlg015",
+      "edition": "tlg0627.tlg015.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De humoribus",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 21
+    },
+    {
+      "work": "tlg0627.tlg016",
+      "edition": "tlg0627.tlg016.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "Prorrheticon",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 213
+    },
+    {
+      "work": "tlg0627.tlg017",
+      "edition": "tlg0627.tlg017.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "Coa praesagia",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 35
+    },
+    {
+      "work": "tlg0627.tlg018",
+      "edition": "tlg0627.tlg018.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De arte",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 13
+    },
+    {
+      "work": "tlg0627.tlg019",
+      "edition": "tlg0627.tlg019.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De natura hominis",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 15
+    },
+    {
+      "work": "tlg0627.tlg020",
+      "edition": "tlg0627.tlg020.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De diaeta salubri",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 9
+    },
+    {
+      "work": "tlg0627.tlg021",
+      "edition": "tlg0627.tlg021.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De flatibus",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 15
+    },
+    {
+      "work": "tlg0627.tlg022",
+      "edition": "tlg0627.tlg022.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De humidorum usu",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 7
+    },
+    {
+      "work": "tlg0627.tlg023",
+      "edition": "tlg0627.tlg023.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De morbis iiii",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 152
+    },
+    {
+      "work": "tlg0627.tlg025",
+      "edition": "tlg0627.tlg025.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De affectionibus",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 61
+    },
+    {
+      "work": "tlg0627.tlg026",
+      "edition": "tlg0627.tlg026.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De locis in homine",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 47
+    },
+    {
+      "work": "tlg0627.tlg027",
+      "edition": "tlg0627.tlg027.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De morbo sacro",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 18
+    },
+    {
+      "work": "tlg0627.tlg028",
+      "edition": "tlg0627.tlg028.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De ulceribus",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 27
+    },
+    {
+      "work": "tlg0627.tlg029",
+      "edition": "tlg0627.tlg029.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De haemorrhoidibus",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 9
+    },
+    {
+      "work": "tlg0627.tlg030",
+      "edition": "tlg0627.tlg030.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De fistulis",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 10
+    },
+    {
+      "work": "tlg0627.tlg031",
+      "edition": "tlg0627.tlg031.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De diaeta iiv",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 93
+    },
+    {
+      "work": "tlg0627.tlg032",
+      "edition": "tlg0627.tlg032.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De affectionibus interioribus",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 54
+    },
+    {
+      "work": "tlg0627.tlg033",
+      "edition": "tlg0627.tlg033.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De natura muliebri",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 109
+    },
+    {
+      "work": "tlg0627.tlg035",
+      "edition": "tlg0627.tlg035.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De octimestri partu",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 4
+    },
+    {
+      "work": "tlg0627.tlg036",
+      "edition": "tlg0627.tlg036.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De mulierum affectibus iiii",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 249
+    },
+    {
+      "work": "tlg0627.tlg037",
+      "edition": "tlg0627.tlg037.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De virginum morbis",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0627.tlg038",
+      "edition": "tlg0627.tlg038.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De superfetatione",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 43
+    },
+    {
+      "work": "tlg0627.tlg039",
+      "edition": "tlg0627.tlg039.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De exsectione foetus",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 5
+    },
+    {
+      "work": "tlg0627.tlg040",
+      "edition": "tlg0627.tlg040.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De anatome",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0627.tlg041",
+      "edition": "tlg0627.tlg041.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De dentitione",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 32
+    },
+    {
+      "work": "tlg0627.tlg042",
+      "edition": "tlg0627.tlg042.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De glandulis",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 17
+    },
+    {
+      "work": "tlg0627.tlg045",
+      "edition": "tlg0627.tlg045.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De corde",
+      "notAfter": -32,
+      "origin": "ogl",
+      "rows": 12
+    },
+    {
+      "work": "tlg0627.tlg046",
+      "edition": "tlg0627.tlg046.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De alimento",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 55
+    },
+    {
+      "work": "tlg0627.tlg047",
+      "edition": "tlg0627.tlg047.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De visu",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 9
+    },
+    {
+      "work": "tlg0627.tlg048",
+      "edition": "tlg0627.tlg048.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De ossium natura",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 19
+    },
+    {
+      "work": "tlg0627.tlg049",
+      "edition": "tlg0627.tlg049.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De medico",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 14
+    },
+    {
+      "work": "tlg0627.tlg050",
+      "edition": "tlg0627.tlg050.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De decente habitu",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 18
+    },
+    {
+      "work": "tlg0627.tlg051",
+      "edition": "tlg0627.tlg051.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "Praeceptiones",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 14
+    },
+    {
+      "work": "tlg0627.tlg052",
+      "edition": "tlg0627.tlg052.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De judicationibus",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 64
+    },
+    {
+      "work": "tlg0627.tlg053",
+      "edition": "tlg0627.tlg053.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "De diebus judicatoriis",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 11
+    },
+    {
+      "work": "tlg0627.tlg055",
+      "edition": "tlg0627.tlg055.local001",
+      "author": "HIPPOCRATES Med. et CORPUS HIP-",
+      "title": "Epistulae",
+      "notAfter": -400,
+      "origin": "ogl",
+      "rows": 27
+    },
+    {
+      "work": "tlg0629.tlg001",
+      "edition": "tlg0629.tlg001.local001",
+      "author": "PERIANDER <Phil.>",
+      "title": "Epistulae",
+      "notAfter": -586,
+      "origin": "ogl",
+      "rows": 2
+    },
+    {
+      "work": "tlg0633.tlg001",
+      "edition": "tlg0633.tlg001.local001",
+      "author": "Lysis Phil.",
+      "title": "Epistula ad Hipparchum",
+      "notAfter": -399,
+      "origin": "ogl",
+      "rows": 6
+    },
+    {
+      "work": "tlg0639.tlg001",
+      "edition": "tlg0639.tlg001.local001",
+      "author": "MENECRATES Med.",
+      "title": "Epistula",
+      "notAfter": -349,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg0655.tlg001",
+      "edition": "tlg0655.tlg001.local001",
+      "author": "PARTHENIUS Myth.",
+      "title": "Narrationes amatoriae",
+      "notAfter": 0,
+      "origin": "perseus",
+      "rows": 135
+    },
+    {
+      "work": "tlg0656.tlg001",
+      "edition": "tlg0656.tlg001.local001",
+      "author": "DIOSCORIDES PEDANIUS Med.",
+      "title": "De materia medica",
+      "notAfter": 70,
+      "origin": "ogl",
+      "rows": 1509
+    },
+    {
+      "work": "tlg0656.tlg002",
+      "edition": "tlg0656.tlg002.local001",
+      "author": "DIOSCORIDES PEDANIUS Med.",
+      "title": "Euporista",
+      "notAfter": 70,
+      "origin": "ogl",
+      "rows": 645
+    },
+    {
+      "work": "tlg0751.tlg034",
+      "edition": "tlg0751.tlg034.local001",
+      "author": "Pseudo-HIPPOCRATES Med.",
+      "title": "De septimestri partu",
+      "notAfter": -300,
+      "origin": "ogl",
+      "rows": 9
+    },
+    {
+      "work": "tlg1129.tlg001",
+      "edition": "tlg1129.tlg001.local001",
+      "author": "ANONYMI DE BARBARISMO ET SO-",
+      "title": "De barbarismo et soloecismo",
+      "notAfter": -100,
+      "origin": "ogl",
+      "rows": 4
+    },
+    {
+      "work": "tlg1181.tlg001",
+      "edition": "tlg1181.tlg001.local001",
+      "author": "ARISTARCHUS Astron.",
+      "title": "De magnitudinibus et distantiis solis et lunae",
+      "notAfter": -229,
+      "origin": "ogl",
+      "rows": 19
+    },
+    {
+      "work": "tlg1194.tlg001",
+      "edition": "tlg1194.tlg001.local001",
+      "author": "ARISTONICUS Gramm.",
+      "title": "De signis Odysseae",
+      "notAfter": 14,
+      "origin": "ogl",
+      "rows": 921
+    },
+    {
+      "work": "tlg1210.tlg001",
+      "edition": "tlg1210.tlg001.local001",
+      "author": "AUTOLYCUS Astron.",
+      "title": "De sphaera quae movetur",
+      "notAfter": -299,
+      "origin": "ogl",
+      "rows": 13
+    },
+    {
+      "work": "tlg1210.tlg002",
+      "edition": "tlg1210.tlg002.local001",
+      "author": "AUTOLYCUS Astron.",
+      "title": "De ortibus et occasibus",
+      "notAfter": -299,
+      "origin": "ogl",
+      "rows": 41
+    },
+    {
+      "work": "tlg1383.tlg001",
+      "edition": "tlg1383.tlg001.local001",
+      "author": "GEMINUS Astron.",
+      "title": "Elementa astronomiae",
+      "notAfter": -34,
+      "origin": "ogl",
+      "rows": 524
+    },
+    {
+      "work": "tlg1431.tlg003",
+      "edition": "tlg1431.tlg003.local001",
+      "author": "HIPPARCHUS Astron. et Geogr.",
+      "title": "In Arati et Eudoxi phaenomena commentariorum libri iii",
+      "notAfter": -125,
+      "origin": "ogl",
+      "rows": 452
+    },
+    {
+      "work": "tlg1463.tlg001",
+      "edition": "tlg1463.tlg001.local001",
+      "author": "LIBER ENOCH",
+      "title": "Apocalypsis Enochi",
+      "notAfter": -169,
+      "origin": "ogl",
+      "rows": 251
+    },
+    {
+      "work": "tlg1486.tlg001",
+      "edition": "tlg1486.tlg001.local001",
+      "author": "MATRON Parodius",
+      "title": "Convivium Atticum",
+      "notAfter": -300,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1595.tlg221",
+      "edition": "tlg1595.tlg221.local001",
+      "author": "PHILODEMUS Phil.",
+      "title": "Περὶ μουσικῆς (P. Herc. 225, 411, 424, 1094, 1497, 1572, 1575, 1576, 1578, 1583)",
+      "notAfter": -34,
+      "origin": "ogl",
+      "rows": 148
+    },
+    {
+      "work": "tlg1595.tlg370",
+      "edition": "tlg1595.tlg370.local001",
+      "author": "PHILODEMUS Phil.",
+      "title": "Περὶ ῥητορικῆς (P. Herc. 220, 221, 224, 240, 245, 250, 380, 398, 408, 409, 425, 426, 455, 467, 468, 473, 1004, 1007, 1015/832, 1078/1080, 1079, 1086, 1095, 1114, 1117, 1423, 1426, 1427, 1506, 1573, 1580, 1612, 1633, 1669, 1672, 1674)",
+      "notAfter": -34,
+      "origin": "ogl",
+      "rows": 82
+    },
+    {
+      "work": "tlg1699.tlg001",
+      "edition": "tlg1699.tlg001.local001",
+      "author": "TELES Phil.",
+      "title": "Περὶ τοῦ δοκεῖν καὶ τοῦ εἶναι",
+      "notAfter": -234,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1699.tlg002",
+      "edition": "tlg1699.tlg002.local001",
+      "author": "TELES Phil.",
+      "title": "Περὶ αὐταρκείας",
+      "notAfter": -234,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1699.tlg003",
+      "edition": "tlg1699.tlg003.local001",
+      "author": "TELES Phil.",
+      "title": "Περὶ φυγῆς",
+      "notAfter": -241,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1699.tlg004",
+      "edition": "tlg1699.tlg004.local001",
+      "author": "TELES Phil.",
+      "title": "Περὶ συγκρίσεως πενίας καὶ πλούτου (ap. Stobaeum)",
+      "notAfter": -234,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1699.tlg005",
+      "edition": "tlg1699.tlg005.local001",
+      "author": "TELES Phil.",
+      "title": "Περὶ συγκρίσεως πενίας καὶ πλούτου (ap. Stobaeum)",
+      "notAfter": -234,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1699.tlg006",
+      "edition": "tlg1699.tlg006.local001",
+      "author": "TELES Phil.",
+      "title": "Περὶ τοῦ μὴ εἶναι τέλος ἡδονήν",
+      "notAfter": -234,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1699.tlg007",
+      "edition": "tlg1699.tlg007.local001",
+      "author": "TELES Phil.",
+      "title": "Περὶ περιστάσεων",
+      "notAfter": -234,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1699.tlg008",
+      "edition": "tlg1699.tlg008.local001",
+      "author": "TELES Phil.",
+      "title": "Περὶ ἀπαθείας",
+      "notAfter": -234,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1705.tlg001",
+      "edition": "tlg1705.tlg001.local001",
+      "author": "THALES Phil.",
+      "title": "Epistulae",
+      "notAfter": -549,
+      "origin": "ogl",
+      "rows": 2
+    },
+    {
+      "work": "tlg1719.tlg001",
+      "edition": "tlg1719.tlg001.local001",
+      "author": "THEODOSIUS Astron. et Math.",
+      "title": "Sphaerica",
+      "notAfter": -1,
+      "origin": "ogl",
+      "rows": 63
+    },
+    {
+      "work": "tlg1763.tlg001",
+      "edition": "tlg1763.tlg001.local001",
+      "author": "TRYPHON II Gramm.",
+      "title": "De tropis",
+      "notAfter": 1,
+      "origin": "ogl",
+      "rows": 28
+    },
+    {
+      "work": "tlg1799.tlg001",
+      "edition": "tlg1799.tlg001.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Elementa",
+      "notAfter": -264,
+      "origin": "perseus",
+      "rows": 602
+    },
+    {
+      "work": "tlg1799.tlg007",
+      "edition": "tlg1799.tlg007.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Data",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 95
+    },
+    {
+      "work": "tlg1799.tlg008",
+      "edition": "tlg1799.tlg008.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Data",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 22
+    },
+    {
+      "work": "tlg1799.tlg009",
+      "edition": "tlg1799.tlg009.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Optica",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 59
+    },
+    {
+      "work": "tlg1799.tlg010",
+      "edition": "tlg1799.tlg010.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Opticorum recensio Theonis",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 59
+    },
+    {
+      "work": "tlg1799.tlg011",
+      "edition": "tlg1799.tlg011.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Catoptrica",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 31
+    },
+    {
+      "work": "tlg1799.tlg012",
+      "edition": "tlg1799.tlg012.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Phaenomena",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 18
+    },
+    {
+      "work": "tlg1799.tlg013",
+      "edition": "tlg1799.tlg013.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Phaenomena",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1799.tlg014",
+      "edition": "tlg1799.tlg014.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Phaenomena",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 4
+    },
+    {
+      "work": "tlg1799.tlg015",
+      "edition": "tlg1799.tlg015.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Sectio canonis",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 22
+    },
+    {
+      "work": "tlg1799.tlg017",
+      "edition": "tlg1799.tlg017.local001",
+      "author": "EUCLIDES Geom.",
+      "title": "Epigramma",
+      "notAfter": -264,
+      "origin": "ogl",
+      "rows": 1
+    },
+    {
+      "work": "tlg1802.tlg001",
+      "edition": "tlg1802.tlg001.local001",
+      "author": "HOMERICA",
+      "title": "Versus heroici Homero adscripti",
+      "notAfter": -700,
+      "origin": "ogl",
+      "rows": 24
+    },
+    {
+      "work": "tlg2138.tlg001",
+      "edition": "tlg2138.tlg001.local001",
+      "author": "CANTICUM EURIPIDIS",
+      "title": "Ex Orestis stasimo i (P. Vindob. 2315)",
+      "notAfter": -407,
+      "origin": "ogl",
+      "rows": 1
+    }
+  ],
+  "missing": [],
+  "rows": 93699,
+  "characters": 40996281,
+  "publicSelection": "Only entries explicitly marked CC BY-SA 4.0 in the local catalog; excludes 125 works without an explicit license. This is not the complete offline selection."
+}

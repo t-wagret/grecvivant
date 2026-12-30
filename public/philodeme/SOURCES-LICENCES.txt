@@ -1,0 +1,465 @@
+Philodème · lettres voisines — édition publique réduite
+
+Les textes ont été sélectionnés et mis en segments à partir de The Greek Library,
+version 2.3.0, https://gitlab.lisn.upsaclay.fr/thegreeklibrary/thegreeklibrary.pages.lisn.upsaclay.fr
+Seules les éditions portant explicitement CC BY-SA 4.0 dans le catalogue local ont été publiées.
+Licence des textes et de leur adaptation en segments : https://creativecommons.org/licenses/by-sa/4.0/
+Modifications : sélection chronologique par métadonnées, segmentation, normalisation et recherche.
+Sélection chronologique : 447 œuvres / 93 699 segments. Sélection thématique Philodème : 20 sections.
+Les dates des œuvres ne certifient pas individuellement leurs passages.
+Le catalogue complet des éditions, de leur origine et de leurs éditeurs suit ci-dessous.
+
+L’inventaire partiel de formes nominales et adjectivales vient de UniMorph grc,
+révision 7f4a58df733726c75c1355dd3a038e950d5e308f ; source Wikimedia CC BY-SA 3.0.
+Licence de cet inventaire : https://creativecommons.org/licenses/by-sa/3.0/
+Modifications : filtrage des formes ancrées dans la sélection philodémienne locale.
+Cet inventaire n’est pas exhaustif et ne contient pas les verbes.
+
+Éditions textuelles utilisées (identifiant | auteur | titre | éditeurs | origine | source locale) :
+tlg0001.tlg001.local001 | APOLLONIUS RHODIUS Epic. | Argonautica | George W. Mooney | perseus | texts/tlg0001/tlg001/text-001.xml
+tlg0003.tlg001.local001 | THUCYDIDES Hist. | Historiae | Henry Stuart Jones | perseus | texts/tlg0003/tlg001/text-001.xml
+tlg0005.tlg001.local001 | THEOCRITUS Bucol. | Idyllia | Roger James Cholmeley | perseus | texts/tlg0005/tlg001/text-001.xml
+tlg0005.tlg002.local001 | THEOCRITUS Bucol. | Epigrammata | Roger James Cholmeley | perseus | texts/tlg0005/tlg002/text-001.xml
+tlg0005.tlg003.local001 | THEOCRITUS Bucol. | Syrinx | A. S. F. Gow | ogl | texts/tlg0005/tlg003/text-001.xml
+tlg0006.tlg001.local001 | EURIPIDES Trag. | Cyclops | Gilbert Murray | perseus | texts/tlg0006/tlg001/text-001.xml
+tlg0006.tlg002.local001 | EURIPIDES Trag. | Alcestis | Gilbert Murray | perseus | texts/tlg0006/tlg002/text-001.xml
+tlg0006.tlg003.local001 | EURIPIDES Trag. | Medea | Gilbert Murray | perseus | texts/tlg0006/tlg003/text-001.xml
+tlg0006.tlg004.local001 | EURIPIDES Trag. | Heraclidae | Gilbert Murray | perseus | texts/tlg0006/tlg004/text-001.xml
+tlg0006.tlg005.local001 | EURIPIDES Trag. | Hippolytus | Gilbert Murray | perseus | texts/tlg0006/tlg005/text-001.xml
+tlg0006.tlg006.local001 | EURIPIDES Trag. | Andromacha | Gilbert Murray | perseus | texts/tlg0006/tlg006/text-001.xml
+tlg0006.tlg007.local001 | EURIPIDES Trag. | Hecuba | Gilbert Murray | perseus | texts/tlg0006/tlg007/text-001.xml
+tlg0006.tlg008.local001 | EURIPIDES Trag. | Supplices | Gilbert Murray | perseus | texts/tlg0006/tlg008/text-001.xml
+tlg0006.tlg009.local001 | EURIPIDES Trag. | Hercules | Gilbert Murray | perseus | texts/tlg0006/tlg009/text-001.xml
+tlg0006.tlg010.local001 | EURIPIDES Trag. | Ion | Gilbert Murray | perseus | texts/tlg0006/tlg010/text-001.xml
+tlg0006.tlg011.local001 | EURIPIDES Trag. | Troiades | Gilbert Murray | perseus | texts/tlg0006/tlg011/text-001.xml
+tlg0006.tlg012.local001 | EURIPIDES Trag. | Electra | Gilbert Murray | perseus | texts/tlg0006/tlg012/text-001.xml
+tlg0006.tlg013.local001 | EURIPIDES Trag. | Iphigenia Taurica | Gilbert Murray | perseus | texts/tlg0006/tlg013/text-001.xml
+tlg0006.tlg014.local001 | EURIPIDES Trag. | Helena | Gilbert Murray | perseus | texts/tlg0006/tlg014/text-001.xml
+tlg0006.tlg015.local001 | EURIPIDES Trag. | Phoenissae | Gilbert Murray | perseus | texts/tlg0006/tlg015/text-001.xml
+tlg0006.tlg016.local001 | EURIPIDES Trag. | Orestes | Gilbert Murray | perseus | texts/tlg0006/tlg016/text-001.xml
+tlg0006.tlg017.local001 | EURIPIDES Trag. | Bacchae | Gilbert Murray | perseus | texts/tlg0006/tlg017/text-001.xml
+tlg0006.tlg018.local001 | EURIPIDES Trag. | Iphigenia Aulidensis | Gilbert Murray | perseus | texts/tlg0006/tlg018/text-001.xml
+tlg0006.tlg019.local001 | EURIPIDES Trag. | Rhesus | Gilbert Murray | perseus | texts/tlg0006/tlg019/text-001.xml
+tlg0007.tlg086.local001 | PLUTARCHUS Biogr. et Phil. | De fortuna Romanorum | Frank Cole Babbitt | perseus | texts/tlg0007/tlg086/text-001.xml
+tlg0010.tlg001.local001 | ISOCRATES Orat. | In Euthynum | Larue Van Hook | perseus | texts/tlg0010/tlg001/text-001.xml
+tlg0010.tlg002.local001 | ISOCRATES Orat. | In Callimachum | Larue Van Hook | perseus | texts/tlg0010/tlg002/text-001.xml
+tlg0010.tlg003.local001 | ISOCRATES Orat. | In Lochitem | Larue Van Hook | perseus | texts/tlg0010/tlg003/text-001.xml
+tlg0010.tlg004.local001 | ISOCRATES Orat. | De bigis | Larue Van Hook | perseus | texts/tlg0010/tlg004/text-001.xml
+tlg0010.tlg005.local001 | ISOCRATES Orat. | Trapeziticus | Larue Van Hook | perseus | texts/tlg0010/tlg005/text-001.xml
+tlg0010.tlg006.local001 | ISOCRATES Orat. | Aegineticus | Larue Van Hook | perseus | texts/tlg0010/tlg006/text-001.xml
+tlg0010.tlg007.local001 | ISOCRATES Orat. | Ad Demonicum (orat. 1) | George Norlin, Larue Van Hook | perseus | texts/tlg0010/tlg007/text-001.xml
+tlg0010.tlg008.local001 | ISOCRATES Orat. | In sophistas | George Norlin | perseus | texts/tlg0010/tlg008/text-001.xml
+tlg0010.tlg009.local001 | ISOCRATES Orat. | Helenae encomium | Larue Van Hook | perseus | texts/tlg0010/tlg009/text-001.xml
+tlg0010.tlg010.local001 | ISOCRATES Orat. | Busiris | Larue Van Hook | perseus | texts/tlg0010/tlg010/text-001.xml
+tlg0010.tlg011.local001 | ISOCRATES Orat. | Panegyricus | George Norlin | perseus | texts/tlg0010/tlg011/text-001.xml
+tlg0010.tlg012.local001 | ISOCRATES Orat. | Plataicus | Larue Van Hook | perseus | texts/tlg0010/tlg012/text-001.xml
+tlg0010.tlg013.local001 | ISOCRATES Orat. | Ad Nicoclem | George Norlin | perseus | texts/tlg0010/tlg013/text-001.xml
+tlg0010.tlg014.local001 | ISOCRATES Orat. | Nicocles | George Norlin | perseus | texts/tlg0010/tlg014/text-001.xml
+tlg0010.tlg015.local001 | ISOCRATES Orat. | Evagoras | Larue Van Hook | perseus | texts/tlg0010/tlg015/text-001.xml
+tlg0010.tlg016.local001 | ISOCRATES Orat. | Archidamus | George Norlin | perseus | texts/tlg0010/tlg016/text-001.xml
+tlg0010.tlg017.local001 | ISOCRATES Orat. | De pace | George Norlin | perseus | texts/tlg0010/tlg017/text-001.xml
+tlg0010.tlg018.local001 | ISOCRATES Orat. | Areopagiticus | George Norlin | perseus | texts/tlg0010/tlg018/text-001.xml
+tlg0010.tlg019.local001 | ISOCRATES Orat. | Antidosis | George Norlin | perseus | texts/tlg0010/tlg019/text-001.xml
+tlg0010.tlg020.local001 | ISOCRATES Orat. | Philippus | George Norlin | perseus | texts/tlg0010/tlg020/text-001.xml
+tlg0010.tlg021.local001 | ISOCRATES Orat. | Panathenaicus | George Norlin | perseus | texts/tlg0010/tlg021/text-001.xml
+tlg0010.tlg022.local001 | ISOCRATES Orat. | Ad Dionysium | Larue Van Hook | perseus | texts/tlg0010/tlg022/text-001.xml
+tlg0010.tlg023.local001 | ISOCRATES Orat. | Ad filios Jasonis (epist. 6) | Larue Van Hook | perseus | texts/tlg0010/tlg023/text-001.xml
+tlg0010.tlg024.local001 | ISOCRATES Orat. | Ad Archidamum | Larue Van Hook | perseus | texts/tlg0010/tlg024/text-001.xml
+tlg0010.tlg025.local001 | ISOCRATES Orat. | Ad reges Mytilenaeos (epist. 8) | Larue Van Hook | perseus | texts/tlg0010/tlg025/text-001.xml
+tlg0010.tlg026.local001 | ISOCRATES Orat. | Ad Timotheum | Larue Van Hook | perseus | texts/tlg0010/tlg026/text-001.xml
+tlg0010.tlg027.local001 | ISOCRATES Orat. | Ad Philippum | Larue Van Hook | perseus | texts/tlg0010/tlg027/text-001.xml
+tlg0010.tlg028.local001 | ISOCRATES Orat. | Ad Alexandrum | Larue Van Hook | perseus | texts/tlg0010/tlg028/text-001.xml
+tlg0010.tlg029.local001 | ISOCRATES Orat. | Ad Antipatrum (epist. 4) | Larue Van Hook | perseus | texts/tlg0010/tlg029/text-001.xml
+tlg0010.tlg030.local001 | ISOCRATES Orat. | Ad Philippum | Larue Van Hook | perseus | texts/tlg0010/tlg030/text-001.xml
+tlg0017.tlg001.local001 | ISAEUS Orat. | De Cleonymo | Edward Seymour Forster | perseus | texts/tlg0017/tlg001/text-001.xml
+tlg0017.tlg002.local001 | ISAEUS Orat. | De Menecle | Edward Seymour Forster | perseus | texts/tlg0017/tlg002/text-001.xml
+tlg0017.tlg003.local001 | ISAEUS Orat. | De Pyrrho | Edward Seymour Forster | perseus | texts/tlg0017/tlg003/text-001.xml
+tlg0017.tlg004.local001 | ISAEUS Orat. | De Nicostrato | Edward Seymour Forster | perseus | texts/tlg0017/tlg004/text-001.xml
+tlg0017.tlg005.local001 | ISAEUS Orat. | De Dicaeogene | Edward Seymour Forster | perseus | texts/tlg0017/tlg005/text-001.xml
+tlg0017.tlg006.local001 | ISAEUS Orat. | De Philoctemone | Edward Seymour Forster | perseus | texts/tlg0017/tlg006/text-001.xml
+tlg0017.tlg007.local001 | ISAEUS Orat. | De Apollodoro | Edward Seymour Forster | perseus | texts/tlg0017/tlg007/text-001.xml
+tlg0017.tlg008.local001 | ISAEUS Orat. | De Cirone | Edward Seymour Forster | perseus | texts/tlg0017/tlg008/text-001.xml
+tlg0017.tlg009.local001 | ISAEUS Orat. | De Astyphilo | Edward Seymour Forster | perseus | texts/tlg0017/tlg009/text-001.xml
+tlg0017.tlg010.local001 | ISAEUS Orat. | De Aristarcho | Edward Seymour Forster | perseus | texts/tlg0017/tlg010/text-001.xml
+tlg0017.tlg011.local001 | ISAEUS Orat. | De Hagnia | Edward Seymour Forster | perseus | texts/tlg0017/tlg011/text-001.xml
+tlg0017.tlg012.local001 | ISAEUS Orat. | Pro Euphileto | Edward Seymour Forster | perseus | texts/tlg0017/tlg012/text-001.xml
+tlg0018.tlg001.local001 | PHILO JUDAEUS Phil. | De opificio mundi | Leopold Cohn | ogl | texts/tlg0018/tlg001/text-001.xml
+tlg0018.tlg002.local001 | PHILO JUDAEUS Phil. | Legum allegoriarum libri iiii | Leopold Cohn | ogl | texts/tlg0018/tlg002/text-001.xml
+tlg0018.tlg003.local001 | PHILO JUDAEUS Phil. | De cherubim | Leopold Cohn | ogl | texts/tlg0018/tlg003/text-001.xml
+tlg0018.tlg004.local001 | PHILO JUDAEUS Phil. | De sacrificiis Abelis et Caini | Leopold Cohn | ogl | texts/tlg0018/tlg004/text-001.xml
+tlg0018.tlg005.local001 | PHILO JUDAEUS Phil. | Quod deterius potiori insidiari soleat | Leopold Cohn | ogl | texts/tlg0018/tlg005/text-001.xml
+tlg0018.tlg006.local001 | PHILO JUDAEUS Phil. | De posteritate Caini | Paul Wendland | ogl | texts/tlg0018/tlg006/text-001.xml
+tlg0018.tlg007.local001 | PHILO JUDAEUS Phil. | De gigantibus | Paul Wendland | ogl | texts/tlg0018/tlg007/text-001.xml
+tlg0018.tlg008.local001 | PHILO JUDAEUS Phil. | Quod deus sit immutabilis | Paul Wendland | ogl | texts/tlg0018/tlg008/text-001.xml
+tlg0018.tlg009.local001 | PHILO JUDAEUS Phil. | De agricultura | Paul Wendland | ogl | texts/tlg0018/tlg009/text-001.xml
+tlg0018.tlg010.local001 | PHILO JUDAEUS Phil. | De plantatione | Paul Wendland | ogl | texts/tlg0018/tlg010/text-001.xml
+tlg0018.tlg011.local001 | PHILO JUDAEUS Phil. | De ebrietate | Paul Wendland | ogl | texts/tlg0018/tlg011/text-001.xml
+tlg0018.tlg012.local001 | PHILO JUDAEUS Phil. | De sobrietate | Paul Wendland | ogl | texts/tlg0018/tlg012/text-001.xml
+tlg0018.tlg013.local001 | PHILO JUDAEUS Phil. | De confusione linguarum | Paul Wendland | ogl | texts/tlg0018/tlg013/text-001.xml
+tlg0018.tlg014.local001 | PHILO JUDAEUS Phil. | De migratione Abrahami | Paul Wendland | ogl | texts/tlg0018/tlg014/text-001.xml
+tlg0018.tlg015.local001 | PHILO JUDAEUS Phil. | Quis rerum divinarum heres sit | Paul Wendland | ogl | texts/tlg0018/tlg015/text-001.xml
+tlg0018.tlg016.local001 | PHILO JUDAEUS Phil. | De congressu eruditionis gratia | Paul Wendland | ogl | texts/tlg0018/tlg016/text-001.xml
+tlg0018.tlg017.local001 | PHILO JUDAEUS Phil. | De fuga et inventione | Paul Wendland | ogl | texts/tlg0018/tlg017/text-001.xml
+tlg0018.tlg018.local001 | PHILO JUDAEUS Phil. | De mutatione nominum | Paul Wendland | ogl | texts/tlg0018/tlg018/text-001.xml
+tlg0018.tlg019.local001 | PHILO JUDAEUS Phil. | De somniis | Paul Wendland | ogl | texts/tlg0018/tlg019/text-001.xml
+tlg0018.tlg020.local001 | PHILO JUDAEUS Phil. | De Abrahamo | Leopold Cohn | ogl | texts/tlg0018/tlg020/text-001.xml
+tlg0018.tlg021.local001 | PHILO JUDAEUS Phil. | De Josepho | Leopold Cohn | ogl | texts/tlg0018/tlg021/text-001.xml
+tlg0018.tlg023.local001 | PHILO JUDAEUS Phil. | De decalogo | Leopold Cohn | ogl | texts/tlg0018/tlg023/text-001.xml
+tlg0018.tlg024.local001 | PHILO JUDAEUS Phil. | De specialibus legibus | Leopold Cohn, Paul Wendland, Leopold Cohn Paul Wendland | ogl | texts/tlg0018/tlg024/text-001.xml
+tlg0018.tlg025.local001 | PHILO JUDAEUS Phil. | De virtutibus | Leopold Cohn | ogl | texts/tlg0018/tlg025/text-001.xml
+tlg0018.tlg026.local001 | PHILO JUDAEUS Phil. | De praemiis et poenis | Leopold Cohn | ogl | texts/tlg0018/tlg026/text-001.xml
+tlg0018.tlg027.local001 | PHILO JUDAEUS Phil. | Quod omnis probus liber sit | Leopold Cohn, Siegfried Reiter | ogl | texts/tlg0018/tlg027/text-001.xml
+tlg0018.tlg029.local001 | PHILO JUDAEUS Phil. | De aeternitate mundi | Siegfried Reiter, Leopold Cohn | ogl | texts/tlg0018/tlg029/text-001.xml
+tlg0018.tlg030.local001 | PHILO JUDAEUS Phil. | In Flaccum | Leopold Cohn, Siegfried Reiter | ogl | texts/tlg0018/tlg030/text-001.xml
+tlg0018.tlg031.local001 | PHILO JUDAEUS Phil. | Legatio ad Gaium | Leopold Cohn, Siegfried Reiter | ogl | texts/tlg0018/tlg031/text-001.xml
+tlg0019.tlg001.local001 | ARISTOPHANES Comic. | Acharnenses | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg001/text-001.xml
+tlg0019.tlg002.local001 | ARISTOPHANES Comic. | Equites | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg002/text-001.xml
+tlg0019.tlg003.local001 | ARISTOPHANES Comic. | Nubes | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg003/text-001.xml
+tlg0019.tlg004.local001 | ARISTOPHANES Comic. | Vespae | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg004/text-001.xml
+tlg0019.tlg005.local001 | ARISTOPHANES Comic. | Pax | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg005/text-001.xml
+tlg0019.tlg006.local001 | ARISTOPHANES Comic. | Aves | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg006/text-001.xml
+tlg0019.tlg007.local001 | ARISTOPHANES Comic. | Lysistrata | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg007/text-001.xml
+tlg0019.tlg008.local001 | ARISTOPHANES Comic. | Thesmophoriazusae | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg008/text-001.xml
+tlg0019.tlg009.local001 | ARISTOPHANES Comic. | Ranae | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg009/text-001.xml
+tlg0019.tlg010.local001 | ARISTOPHANES Comic. | Ecclesiazusae | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg010/text-001.xml
+tlg0019.tlg011.local001 | ARISTOPHANES Comic. | Plutus | F. W. Hall, W. M. Geldart, William M. Geldart | perseus | texts/tlg0019/tlg011/text-001.xml
+tlg0022.tlg001.local001 | NICANDER Epic. | Theriaca | Otto Schneider | ogl | texts/tlg0022/tlg001/text-001.xml
+tlg0022.tlg002.local001 | NICANDER Epic. | Alexipharmaca | Otto Schneider | ogl | texts/tlg0022/tlg002/text-001.xml
+tlg0026.tlg001.local001 | AESCHINES Orat. | In Timarchum | Charles Darwin Adams | perseus | texts/tlg0026/tlg001/text-001.xml
+tlg0026.tlg002.local001 | AESCHINES Orat. | De falsa legatione | Charles Darwin Adams | perseus | texts/tlg0026/tlg002/text-001.xml
+tlg0026.tlg003.local001 | AESCHINES Orat. | In Ctesiphontem | Charles Darwin Adams | perseus | texts/tlg0026/tlg003/text-001.xml
+tlg0026.tlg004.local001 | AESCHINES Orat. | Epistulae | Friedrich Blass | ogl | texts/tlg0026/tlg004/text-001.xml
+tlg0027.tlg001.local001 | ANDOCIDES Orat. | De mysteriis | Kenneth John Maidment | perseus | texts/tlg0027/tlg001/text-001.xml
+tlg0027.tlg002.local001 | ANDOCIDES Orat. | De reditu suo | Kenneth John Maidment | perseus | texts/tlg0027/tlg002/text-001.xml
+tlg0027.tlg003.local001 | ANDOCIDES Orat. | De pace | Kenneth John Maidment | perseus | texts/tlg0027/tlg003/text-001.xml
+tlg0027.tlg004.local001 | ANDOCIDES Orat. | In Alcibiadem | Kenneth John Maidment | perseus | texts/tlg0027/tlg004/text-001.xml
+tlg0028.tlg001.local001 | ANTIPHON Orat. | In novercam | Kenneth John Maidment | perseus | texts/tlg0028/tlg001/text-001.xml
+tlg0028.tlg002.local001 | ANTIPHON Orat. | Tetralogia 1 | Kenneth John Maidment | perseus | texts/tlg0028/tlg002/text-001.xml
+tlg0028.tlg003.local001 | ANTIPHON Orat. | Tetralogia 2 | Kenneth John Maidment | perseus | texts/tlg0028/tlg003/text-001.xml
+tlg0028.tlg005.local001 | ANTIPHON Orat. | De caede Herodis | Kenneth John Maidment | perseus | texts/tlg0028/tlg005/text-001.xml
+tlg0028.tlg006.local001 | ANTIPHON Orat. | De choreuta | Kenneth John Maidment | perseus | texts/tlg0028/tlg006/text-001.xml
+tlg0029.tlg004.local001 | DINARCHUS Orat. | In Demosthenem | J. O. Burtt | perseus | texts/tlg0029/tlg004/text-001.xml
+tlg0029.tlg005.local001 | DINARCHUS Orat. | In Aristogitonem | J. O. Burtt | perseus | texts/tlg0029/tlg005/text-001.xml
+tlg0029.tlg006.local001 | DINARCHUS Orat. | In Philoclem | J. O. Burtt | perseus | texts/tlg0029/tlg006/text-001.xml
+tlg0030.tlg001.local001 | HYPERIDES Orat. | In Demosthenem | J. O. Burtt | perseus | texts/tlg0030/tlg001/text-001.xml
+tlg0030.tlg002.local001 | HYPERIDES Orat. | Pro Lycophrone | J. O. Burtt | perseus | texts/tlg0030/tlg002/text-001.xml
+tlg0030.tlg003.local001 | HYPERIDES Orat. | Pro Euxenippo | J. O. Burtt | perseus | texts/tlg0030/tlg003/text-001.xml
+tlg0030.tlg004.local001 | HYPERIDES Orat. | In Philippidem | J. O. Burtt | perseus | texts/tlg0030/tlg004/text-001.xml
+tlg0030.tlg005.local001 | HYPERIDES Orat. | In Athenogenem | J. O. Burtt | perseus | texts/tlg0030/tlg005/text-001.xml
+tlg0030.tlg006.local001 | HYPERIDES Orat. | Epitaphius | J. O. Burtt | perseus | texts/tlg0030/tlg006/text-001.xml
+tlg0031.tlg002.local003 | NOVUM TESTAMENTUM | Evangelium secundum Marcum | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg002/text-003.xml
+tlg0031.tlg006.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Romanos | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg006/text-002.xml
+tlg0031.tlg007.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Corinthios i | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg007/text-002.xml
+tlg0031.tlg008.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Corinthios ii | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg008/text-002.xml
+tlg0031.tlg009.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Galatas | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg009/text-002.xml
+tlg0031.tlg010.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Ephesios | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg010/text-002.xml
+tlg0031.tlg011.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Philippenses | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg011/text-002.xml
+tlg0031.tlg012.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Colossenses | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg012/text-002.xml
+tlg0031.tlg013.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Thessalonicenses i | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg013/text-002.xml
+tlg0031.tlg018.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Philemonem | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg018/text-002.xml
+tlg0031.tlg019.local002 | NOVUM TESTAMENTUM | Epistula Pauli ad Hebraeos | Brooke Foss Westcott, Fenton John Anthony Hort | perseus | texts/tlg0031/tlg019/text-002.xml
+tlg0032.tlg001.local001 | XENOPHON Hist. | Hellenica | Edgar Cardew Marchant | perseus | texts/tlg0032/tlg001/text-001.xml
+tlg0032.tlg002.local001 | XENOPHON Hist. | Memorabilia | Edgar Carew Marchant | perseus | texts/tlg0032/tlg002/text-001.xml
+tlg0032.tlg004.local001 | XENOPHON Hist. | Symposium | Edgar Carew Marchant | perseus | texts/tlg0032/tlg004/text-001.xml
+tlg0032.tlg005.local001 | XENOPHON Hist. | Apologia Socratis | Edgar Carew Marchant | perseus | texts/tlg0032/tlg005/text-001.xml
+tlg0032.tlg006.local001 | XENOPHON Hist. | Anabasis | Edgar Carew Marchant | perseus | texts/tlg0032/tlg006/text-001.xml
+tlg0032.tlg007.local001 | XENOPHON Hist. | Cyropaedia | Edgar Carew Marchant | perseus | texts/tlg0032/tlg007/text-001.xml
+tlg0032.tlg008.local001 | XENOPHON Hist. | Hiero | Edgar Carew Marchant | perseus | texts/tlg0032/tlg008/text-001.xml
+tlg0032.tlg009.local001 | XENOPHON Hist. | Agesilaus | Edgar Carew Marchant | perseus | texts/tlg0032/tlg009/text-001.xml
+tlg0032.tlg011.local001 | XENOPHON Hist. | De vectigalibus | Edgar Carew Marchant | perseus | texts/tlg0032/tlg011/text-001.xml
+tlg0032.tlg012.local001 | XENOPHON Hist. | Hipparchicus | Edgar Carew Marchant | perseus | texts/tlg0032/tlg012/text-001.xml
+tlg0032.tlg013.local001 | XENOPHON Hist. | De re equestri | Edgar Carew Marchant | perseus | texts/tlg0032/tlg013/text-001.xml
+tlg0034.tlg001.local001 | LYCURGUS Orat. | Oratio in Leocratem | J. O. Burtt | perseus | texts/tlg0034/tlg001/text-001.xml
+tlg0035.tlg001.local001 | MOSCHUS Bucol. | Eros drapeta | J. M. Edmonds, John Maxwell Edmonds | perseus | texts/tlg0035/tlg001/text-001.xml
+tlg0035.tlg002.local001 | MOSCHUS Bucol. | Europa | J. M. Edmonds, John Maxwell Edmonds | perseus | texts/tlg0035/tlg002/text-001.xml
+tlg0035.tlg003.local001 | MOSCHUS Bucol. | Epitaphius Bionis | J. M. Edmonds, John Maxwell Edmonds | perseus | texts/tlg0035/tlg003/text-001.xml
+tlg0035.tlg004.local001 | MOSCHUS Bucol. | Megara | J. M. Edmonds, John Maxwell Edmonds | perseus | texts/tlg0035/tlg004/text-001.xml
+tlg0048.tlg001.local001 | PHILIPPUS II Rex Macedonum <Epist.> | Epistulae | Rudolf Hercher | ogl | texts/tlg0048/tlg001/text-001.xml
+tlg0059.tlg037.local001 | PLATO Phil. | Definitiones | John Burnet | ogl | texts/tlg0059/tlg037/text-001.xml
+tlg0060.tlg001.local001 | DIODORUS SICULUS Hist. | Bibliotheca historica | C. H. Oldfather, Charles L. Sherman, C. Bradford Welles | perseus | texts/tlg0060/tlg001/text-001.xml
+tlg0064.tlg001.local001 | PERIPLUS HANNONIS | Periplus Hannonis | Carolus Müllerus, Carolus Müller Karl Müller | ogl | texts/tlg0064/tlg001/text-001.xml
+tlg0065.tlg001.local001 | SCYLAX Perieg. | Periplus Scylacis | Karl Müller | ogl | texts/tlg0065/tlg001/text-001.xml
+tlg0068.tlg001.local001 | Pseudo-SCYMNUS Geogr. | Ad Nicomedem regem, vv. 1 | Carolus Müllerus, Carolus Müllerus Karl Müller | ogl | texts/tlg0068/tlg001/text-001.xml
+tlg0069.tlg001.local001 | DIONYSIUS Geogr. | Descriptio Graeciae | Carolus Müllerus, Carolus Müllerus Karl Müller | ogl | texts/tlg0069/tlg001/text-001.xml
+tlg0081.tlg001.local001 | DIONYSIUS HALICARNASSENSIS | Antiquitates Romanae | Karl Jacoby | perseus | texts/tlg0081/tlg001/text-001.xml
+tlg0081.tlg002.local001 | DIONYSIUS HALICARNASSENSIS | De antiquis oratoribus | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg002/text-001.xml
+tlg0081.tlg003.local001 | DIONYSIUS HALICARNASSENSIS | De Lysia | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg003/text-001.xml
+tlg0081.tlg004.local001 | DIONYSIUS HALICARNASSENSIS | De Isocrate | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg004/text-001.xml
+tlg0081.tlg005.local001 | DIONYSIUS HALICARNASSENSIS | De Isaeo | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg005/text-001.xml
+tlg0081.tlg006.local001 | DIONYSIUS HALICARNASSENSIS | De Demosthenis dictione | Hermann Usener, Ludwig Radermacher | ogl | texts/tlg0081/tlg006/text-001.xml
+tlg0081.tlg007.local001 | DIONYSIUS HALICARNASSENSIS | Libri secundi de antiquis oratoribus reliquiae | Hermann Usener, Ludwig Radermacher | ogl | texts/tlg0081/tlg007/text-001.xml
+tlg0081.tlg008.local001 | DIONYSIUS HALICARNASSENSIS | Ad Ammaeum | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg008/text-001.xml
+tlg0081.tlg009.local001 | DIONYSIUS HALICARNASSENSIS | De Dinarcho | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg009/text-001.xml
+tlg0081.tlg010.local001 | DIONYSIUS HALICARNASSENSIS | De Thucydide | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg010/text-001.xml
+tlg0081.tlg011.local001 | DIONYSIUS HALICARNASSENSIS | De Thucydidis idiomatibus | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg011/text-001.xml
+tlg0081.tlg012.local001 | DIONYSIUS HALICARNASSENSIS | De compositione verborum | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg012/text-001.xml
+tlg0081.tlg013.local001 | DIONYSIUS HALICARNASSENSIS | De compositione verborum | Hermann Usener, Ludwig Radermacher | ogl | texts/tlg0081/tlg013/text-001.xml
+tlg0081.tlg014.local001 | DIONYSIUS HALICARNASSENSIS | De imitatione | Hermann Usener, Ludwig Radermacher | ogl | texts/tlg0081/tlg014/text-001.xml
+tlg0081.tlg015.local001 | DIONYSIUS HALICARNASSENSIS | Epistula ad Pompeium Geminum | Hermann Usener, Ludwig Radermacher | perseus | texts/tlg0081/tlg015/text-001.xml
+tlg0081.tlg016.local001 | DIONYSIUS HALICARNASSENSIS | Ars rhetorica | Hermann Usener, Ludwig Radermacher | ogl | texts/tlg0081/tlg016/text-001.xml
+tlg0085.tlg001.local001 | AESCHYLUS Trag. | Supplices | Arthur Sidgwick | perseus | texts/tlg0085/tlg001/text-001.xml
+tlg0085.tlg002.local001 | AESCHYLUS Trag. | Persae | Arthur Sidgwick | perseus | texts/tlg0085/tlg002/text-001.xml
+tlg0085.tlg003.local001 | AESCHYLUS Trag. | Prometheus vinctus | Arthur Sidgwick | perseus | texts/tlg0085/tlg003/text-001.xml
+tlg0085.tlg004.local001 | AESCHYLUS Trag. | Septem contra Thebas | Arthur Sidgwick | perseus | texts/tlg0085/tlg004/text-001.xml
+tlg0085.tlg005.local001 | AESCHYLUS Trag. | Agamemnon | Arthur Sidgwick | perseus | texts/tlg0085/tlg005/text-001.xml
+tlg0085.tlg006.local001 | AESCHYLUS Trag. | Choephoroe | Arthur Sidgwick | perseus | texts/tlg0085/tlg006/text-001.xml
+tlg0085.tlg007.local001 | AESCHYLUS Trag. | Eumenides | Arthur Sidgwick | perseus | texts/tlg0085/tlg007/text-001.xml
+tlg0086.tlg001.local001 | ARISTOTELES Phil. et CORPUS AR- | Analytica priora et posteriora | Immanuel Bekker | ogl | texts/tlg0086/tlg001/text-001.xml
+tlg0086.tlg002.local001 | ARISTOTELES Phil. et CORPUS AR- | De anima | Immanuel Bekker | ogl | texts/tlg0086/tlg002/text-001.xml
+tlg0086.tlg003.local001 | ARISTOTELES Phil. et CORPUS AR- | Ἀθηναίων πολιτεία | Frederic G. Kenyon | ogl | texts/tlg0086/tlg003/text-001.xml
+tlg0086.tlg004.local001 | ARISTOTELES Phil. et CORPUS AR- | De audibilibus | Immanuel Bekker | ogl | texts/tlg0086/tlg004/text-001.xml
+tlg0086.tlg005.local001 | ARISTOTELES Phil. et CORPUS AR- | De caelo | Carl Prantl | ogl | texts/tlg0086/tlg005/text-001.xml
+tlg0086.tlg006.local001 | ARISTOTELES Phil. et CORPUS AR- | Categoriae | Immanuel Bekker | ogl | texts/tlg0086/tlg006/text-001.xml
+tlg0086.tlg007.local001 | ARISTOTELES Phil. et CORPUS AR- | De coloribus | Immanuel Bekker | ogl | texts/tlg0086/tlg007/text-001.xml
+tlg0086.tlg008.local001 | ARISTOTELES Phil. et CORPUS AR- | De divinatione per somnum | Immanuel Bekker | ogl | texts/tlg0086/tlg008/text-001.xml
+tlg0086.tlg011.local001 | ARISTOTELES Phil. et CORPUS AR- | Epistulae | Rudolf Hercher | ogl | texts/tlg0086/tlg011/text-001.xml
+tlg0086.tlg012.local001 | ARISTOTELES Phil. et CORPUS AR- | De generatione animalium | Immanuel Bekker | ogl | texts/tlg0086/tlg012/text-001.xml
+tlg0086.tlg013.local001 | ARISTOTELES Phil. et CORPUS AR- | De generatione et corruptione | E. S. Forster, E.S. Forster, D.J. Furley | ogl | texts/tlg0086/tlg013/text-001.xml
+tlg0086.tlg014.local001 | ARISTOTELES Phil. et CORPUS AR- | Historia animalium | Immanuel Bekker | ogl | texts/tlg0086/tlg014/text-001.xml
+tlg0086.tlg015.local001 | ARISTOTELES Phil. et CORPUS AR- | De incessu animalium | Werner Jaeger | ogl | texts/tlg0086/tlg015/text-001.xml
+tlg0086.tlg016.local001 | ARISTOTELES Phil. et CORPUS AR- | De insomniis | Immanuel Bekker | ogl | texts/tlg0086/tlg016/text-001.xml
+tlg0086.tlg017.local001 | ARISTOTELES Phil. et CORPUS AR- | De interpretatione | Immanuel Bekker | ogl | texts/tlg0086/tlg017/text-001.xml
+tlg0086.tlg018.local001 | ARISTOTELES Phil. et CORPUS AR- | De juventute et senectute | Immanuel Bekker | ogl | texts/tlg0086/tlg018/text-001.xml
+tlg0086.tlg019.local001 | ARISTOTELES Phil. et CORPUS AR- | De lineis insecabilibus | Immanuel Bekker | ogl | texts/tlg0086/tlg019/text-001.xml
+tlg0086.tlg021.local001 | ARISTOTELES Phil. et CORPUS AR- | De motu animalium | Werner Jaeger | ogl | texts/tlg0086/tlg021/text-001.xml
+tlg0086.tlg022.local001 | ARISTOTELES Phil. et CORPUS AR- | Magna moralia | Franz Susemihl | ogl | texts/tlg0086/tlg022/text-001.xml
+tlg0086.tlg023.local001 | ARISTOTELES Phil. et CORPUS AR- | Mechanica | Immanuel Bekker | ogl | texts/tlg0086/tlg023/text-001.xml
+tlg0086.tlg024.local001 | ARISTOTELES Phil. et CORPUS AR- | De memoria et reminiscentia | Immanuel Bekker | ogl | texts/tlg0086/tlg024/text-001.xml
+tlg0086.tlg026.local001 | ARISTOTELES Phil. et CORPUS AR- | Meteorologica | Immanuel Bekker | ogl | texts/tlg0086/tlg026/text-001.xml
+tlg0086.tlg027.local001 | ARISTOTELES Phil. et CORPUS AR- | Mirabilium auscultationes | Immanuel Bekker | ogl | texts/tlg0086/tlg027/text-001.xml
+tlg0086.tlg030.local001 | ARISTOTELES Phil. et CORPUS AR- | De partibus animalium | Bernhard Langkavel | ogl | texts/tlg0086/tlg030/text-001.xml
+tlg0086.tlg031.local001 | ARISTOTELES Phil. et CORPUS AR- | Physica | W. D. Ross | ogl | texts/tlg0086/tlg031/text-001.xml
+tlg0086.tlg032.local001 | ARISTOTELES Phil. et CORPUS AR- | Physiognomonica | Immanuel Bekker | ogl | texts/tlg0086/tlg032/text-001.xml
+tlg0086.tlg034.local001 | ARISTOTELES Phil. et CORPUS AR- | Poetica | Immanuel Bekker | perseus | texts/tlg0086/tlg034/text-001.xml
+tlg0086.tlg036.local001 | ARISTOTELES Phil. et CORPUS AR- | Problemata | Charles Ruelle | ogl | texts/tlg0086/tlg036/text-001.xml
+tlg0086.tlg037.local001 | ARISTOTELES Phil. et CORPUS AR- | De respiratione | Immanuel Bekker | ogl | texts/tlg0086/tlg037/text-001.xml
+tlg0086.tlg039.local001 | ARISTOTELES Phil. et CORPUS AR- | De plantis [Dub.] | Immanuel Bekker | ogl | texts/tlg0086/tlg039/text-001.xml
+tlg0086.tlg040.local001 | ARISTOTELES Phil. et CORPUS AR- | Sophistici elenchi | Immanuel Bekker | ogl | texts/tlg0086/tlg040/text-001.xml
+tlg0086.tlg041.local001 | ARISTOTELES Phil. et CORPUS AR- | De sensu et sensibilibus | Immanuel Bekker | ogl | texts/tlg0086/tlg041/text-001.xml
+tlg0086.tlg042.local001 | ARISTOTELES Phil. et CORPUS AR- | De somno et vigilia | Immanuel Bekker | ogl | texts/tlg0086/tlg042/text-001.xml
+tlg0086.tlg043.local001 | ARISTOTELES Phil. et CORPUS AR- | De spiritu | Werner Jaeger, Werner Guilelmus Jaeger | ogl | texts/tlg0086/tlg043/text-001.xml
+tlg0086.tlg044.local001 | ARISTOTELES Phil. et CORPUS AR- | Topica | Immanuel Bekker | ogl | texts/tlg0086/tlg044/text-001.xml
+tlg0086.tlg046.local001 | ARISTOTELES Phil. et CORPUS AR- | De ventorum situ et nominibus | Immanuel Bekker | ogl | texts/tlg0086/tlg046/text-001.xml
+tlg0086.tlg047.local001 | ARISTOTELES Phil. et CORPUS AR- | De Xenophane, de Zenone, de Gorgia | Immanuel Bekker | ogl | texts/tlg0086/tlg047/text-001.xml
+tlg0086.tlg048.local001 | ARISTOTELES Phil. et CORPUS AR- | Divisiones Aristoteleae | Hermann Mutschmann | ogl | texts/tlg0086/tlg048/text-001.xml
+tlg0086.tlg052.local001 | ARISTOTELES Phil. et CORPUS AR- | De anima | W. D. Ross | ogl | texts/tlg0086/tlg052/text-001.xml
+tlg0086.tlg054.local001 | ARISTOTELES Phil. et CORPUS AR- | Physicorum libri octavi textus alter | W. D. Ross | ogl | texts/tlg0086/tlg054/text-001.xml
+tlg0088.tlg001.local001 | ARISTOXENUS Mus. | Elementa harmonica | Henry Stewart Macran, Henry S. Macran | ogl | texts/tlg0088/tlg001/text-001.xml
+tlg0093.tlg001.local001 | THEOPHRASTUS Phil. | Historia plantarum | Arthur Hort | ogl | texts/tlg0093/tlg001/text-001.xml
+tlg0093.tlg002.local001 | THEOPHRASTUS Phil. | De causis plantarum | Friedrich Wimmer | ogl | texts/tlg0093/tlg002/text-001.xml
+tlg0093.tlg003.local001 | THEOPHRASTUS Phil. | De sensu et sensibilibus (= fr. 1, Wimmer) | Friedrich Wimmer | ogl | texts/tlg0093/tlg003/text-001.xml
+tlg0093.tlg004.local001 | THEOPHRASTUS Phil. | De lapidibus | Friedrich Wimmer | ogl | texts/tlg0093/tlg004/text-001.xml
+tlg0093.tlg005.local001 | THEOPHRASTUS Phil. | De igne | Friedrich Wimmer | ogl | texts/tlg0093/tlg005/text-001.xml
+tlg0093.tlg006.local001 | THEOPHRASTUS Phil. | Metaphysica | Friedrich Wimmer | ogl | texts/tlg0093/tlg006/text-001.xml
+tlg0093.tlg009.local001 | THEOPHRASTUS Phil. | Characteres | Hermann Diels | perseus | texts/tlg0093/tlg009/text-001.xml
+tlg0096.tlg002.local001 | AESOPUS et AESOPICA Scr. Fab. | Fabulae | Karl Halm | ogl | texts/tlg0096/tlg002/text-001.xml
+tlg0199.tlg001.local001 | BACCHYLIDES Lyr. | Epinicia | Richard C. Jebb | perseus | texts/tlg0199/tlg001/text-001.xml
+tlg0199.tlg002.local001 | BACCHYLIDES Lyr. | Dithyrambi | Richard C. Jebb | perseus | texts/tlg0199/tlg002/text-001.xml
+tlg0357.tlg001.local001 | DIDYMUS Scriptor De Mensuris | Mensurae marmorum ac lignorum | Frederick Hultsch | ogl | texts/tlg0357/tlg001/text-001.xml
+tlg0361.tlg001.local001 | CLEONIDES Mus. | Introductio harmonica | Karl von Jan | ogl | texts/tlg0361/tlg001/text-001.xml
+tlg0509.tlg001.local001 | Myia Phil. | Epistula ad Phyllidem | Rudolf Hercher | ogl | texts/tlg0509/tlg001/text-001.xml
+tlg0527.tlg001.local002 | SEPTUAGINTA | Genesis | Henry Barclay Swete | ogl | texts/tlg0527/tlg001/text-002.xml
+tlg0527.tlg002.local002 | SEPTUAGINTA | Exodus | Henry Barclay Swete | ogl | texts/tlg0527/tlg002/text-002.xml
+tlg0527.tlg003.local002 | SEPTUAGINTA | Leviticus | Henry Barclay Swete | ogl | texts/tlg0527/tlg003/text-002.xml
+tlg0527.tlg004.local002 | SEPTUAGINTA | Numeri | Henry Barclay Swete | ogl | texts/tlg0527/tlg004/text-002.xml
+tlg0527.tlg005.local002 | SEPTUAGINTA | Deuteronomium | Henry Barclay Swete | ogl | texts/tlg0527/tlg005/text-002.xml
+tlg0527.tlg006.local002 | SEPTUAGINTA | Josue | Henry Barclay Swete | ogl | texts/tlg0527/tlg006/text-002.xml
+tlg0527.tlg008.local001 | SEPTUAGINTA | Judices | Henry Barclay Swete | ogl | texts/tlg0527/tlg008/text-001.xml
+tlg0527.tlg010.local002 | SEPTUAGINTA | Ruth | Henry Barclay Swete | ogl | texts/tlg0527/tlg010/text-002.xml
+tlg0527.tlg011.local002 | SEPTUAGINTA | Regnorum i | Henry Barclay Swete | ogl | texts/tlg0527/tlg011/text-002.xml
+tlg0527.tlg012.local002 | SEPTUAGINTA | Regnorum ii | Henry Barclay Swete | ogl | texts/tlg0527/tlg012/text-002.xml
+tlg0527.tlg013.local002 | SEPTUAGINTA | Regnorum iii | Henry Barclay Swete | ogl | texts/tlg0527/tlg013/text-002.xml
+tlg0527.tlg014.local002 | SEPTUAGINTA | Regnorum iv | Henry Barclay Swete | ogl | texts/tlg0527/tlg014/text-002.xml
+tlg0527.tlg015.local002 | SEPTUAGINTA | Paralipomenon i | Henry Barclay Swete D.D., Henry Barclay Swete | ogl | texts/tlg0527/tlg015/text-002.xml
+tlg0527.tlg016.local002 | SEPTUAGINTA | Paralipomenon ii | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg016/text-002.xml
+tlg0527.tlg017.local002 | SEPTUAGINTA | Esdras i | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg017/text-002.xml
+tlg0527.tlg018.local002 | SEPTUAGINTA | Esdras ii | Henry Barclay Swete, Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg018/text-002.xml
+tlg0527.tlg019.local002 | SEPTUAGINTA | Esther | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg019/text-002.xml
+tlg0527.tlg020.local002 | SEPTUAGINTA | Judith | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg020/text-002.xml
+tlg0527.tlg021.local003 | SEPTUAGINTA | Tobias | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg021/text-003.xml
+tlg0527.tlg023.local002 | SEPTUAGINTA | Machabaeorum i | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg023/text-002.xml
+tlg0527.tlg024.local002 | SEPTUAGINTA | Machabaeorum ii | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg024/text-002.xml
+tlg0527.tlg025.local002 | SEPTUAGINTA | Machabaeorum iii | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg025/text-002.xml
+tlg0527.tlg026.local002 | SEPTUAGINTA | Machabaeorum iv | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg026/text-002.xml
+tlg0527.tlg027.local002 | SEPTUAGINTA | Psalmi | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg027/text-002.xml
+tlg0527.tlg028.local002 | SEPTUAGINTA | Odae | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg028/text-002.xml
+tlg0527.tlg029.local002 | SEPTUAGINTA | Proverbia | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg029/text-002.xml
+tlg0527.tlg031.local002 | SEPTUAGINTA | Canticum | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg031/text-002.xml
+tlg0527.tlg032.local002 | SEPTUAGINTA | Job | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg032/text-002.xml
+tlg0527.tlg033.local002 | SEPTUAGINTA | Sapientia Salomonis | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg033/text-002.xml
+tlg0527.tlg034.local002 | SEPTUAGINTA | Ecclesiasticus | John Henry Arthur Hart | ogl | texts/tlg0527/tlg034/text-002.xml
+tlg0527.tlg035.local002 | SEPTUAGINTA | Psalmi Salomonis | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg035/text-002.xml
+tlg0527.tlg036.local002 | SEPTUAGINTA | Osee | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg036/text-002.xml
+tlg0527.tlg037.local002 | SEPTUAGINTA | Amos | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg037/text-002.xml
+tlg0527.tlg038.local002 | SEPTUAGINTA | Michaeas | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg038/text-002.xml
+tlg0527.tlg039.local002 | SEPTUAGINTA | Joel | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg039/text-002.xml
+tlg0527.tlg040.local002 | SEPTUAGINTA | Abdias | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg040/text-002.xml
+tlg0527.tlg041.local002 | SEPTUAGINTA | Jonas | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg041/text-002.xml
+tlg0527.tlg042.local002 | SEPTUAGINTA | Nahum | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg042/text-002.xml
+tlg0527.tlg043.local002 | SEPTUAGINTA | Habacuc | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg043/text-002.xml
+tlg0527.tlg044.local002 | SEPTUAGINTA | Sophonias | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg044/text-002.xml
+tlg0527.tlg045.local002 | SEPTUAGINTA | Aggaeus | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg045/text-002.xml
+tlg0527.tlg046.local002 | SEPTUAGINTA | Zacharias | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg046/text-002.xml
+tlg0527.tlg047.local002 | SEPTUAGINTA | Malachias | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg047/text-002.xml
+tlg0527.tlg048.local002 | SEPTUAGINTA | Isaias | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg048/text-002.xml
+tlg0527.tlg049.local002 | SEPTUAGINTA | Jeremias | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg049/text-002.xml
+tlg0527.tlg050.local002 | SEPTUAGINTA | Baruch | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg050/text-002.xml
+tlg0527.tlg051.local002 | SEPTUAGINTA | Threni | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg051/text-002.xml
+tlg0527.tlg052.local002 | SEPTUAGINTA | Epistula Jeremiae | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg052/text-002.xml
+tlg0527.tlg053.local002 | SEPTUAGINTA | Ezechiel | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg053/text-002.xml
+tlg0527.tlg054.local003 | SEPTUAGINTA | Susanna | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg054/text-003.xml
+tlg0527.tlg055.local001 | SEPTUAGINTA | Susanna | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg055/text-001.xml
+tlg0527.tlg056.local003 | SEPTUAGINTA | Daniel | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg056/text-003.xml
+tlg0527.tlg057.local001 | SEPTUAGINTA | Daniel | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg057/text-001.xml
+tlg0527.tlg058.local003 | SEPTUAGINTA | Bel et Draco | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg058/text-003.xml
+tlg0527.tlg059.local001 | SEPTUAGINTA | Bel et Draco | Henry Barclay Swete D.D. | ogl | texts/tlg0527/tlg059/text-001.xml
+tlg0529.tlg002.local001 | ARIUS DIDYMUS Doxogr. | Liber de philosophorum sectis | Friedrich Wilhelm August Mullach | ogl | texts/tlg0529/tlg002/text-001.xml
+tlg0533.tlg006.local001 | CALLIMACHUS Philol. | Aetia | A. W. Mair, G. R. Mair | ogl | texts/tlg0533/tlg006/text-001.xml
+tlg0533.tlg007.local001 | CALLIMACHUS Philol. | Iambi | A. W. Mair, G. R. Mair | ogl | texts/tlg0533/tlg007/text-001.xml
+tlg0533.tlg009.local001 | CALLIMACHUS Philol. | Hecala | A. W. Mair, G. R. Mair | ogl | texts/tlg0533/tlg009/text-001.xml
+tlg0537.tlg010.local001 | EPICURUS Phil. | Epistula ad Herodotum | Peter von der Mühll | ogl | texts/tlg0537/tlg010/text-001.xml
+tlg0537.tlg011.local001 | EPICURUS Phil. | Epistula ad Pythoclem | Peter von der Mühll | ogl | texts/tlg0537/tlg011/text-001.xml
+tlg0537.tlg012.local001 | EPICURUS Phil. | Epistula ad Menoeceum | Peter von der Mühll | ogl | texts/tlg0537/tlg012/text-001.xml
+tlg0537.tlg013.local001 | EPICURUS Phil. | Ratae sententiae | Peter von der Mühll | ogl | texts/tlg0537/tlg013/text-001.xml
+tlg0537.tlg014.local001 | EPICURUS Phil. | Gnomologium Vaticanum Epicureum | Peter von der Mühll | ogl | texts/tlg0537/tlg014/text-001.xml
+tlg0540.tlg001.local001 | LYSIAS Orat. | De caede Eratosthenis | W.R.M. Lamb | perseus | texts/tlg0540/tlg001/text-001.xml
+tlg0540.tlg002.local001 | LYSIAS Orat. | Epitaphius | W.R.M. Lamb | perseus | texts/tlg0540/tlg002/text-001.xml
+tlg0540.tlg003.local001 | LYSIAS Orat. | Contra Simonem | W.R.M. Lamb | perseus | texts/tlg0540/tlg003/text-001.xml
+tlg0540.tlg004.local001 | LYSIAS Orat. | Περὶ τραύματος ἐκ προνοίας ὑπὲρ οὗ καὶ πρὸς ὃν <ἄδηλον> | W.R.M. Lamb | perseus | texts/tlg0540/tlg004/text-001.xml
+tlg0540.tlg005.local001 | LYSIAS Orat. | Pro Callia | W.R.M. Lamb | perseus | texts/tlg0540/tlg005/text-001.xml
+tlg0540.tlg006.local001 | LYSIAS Orat. | In Andocidem | W.R.M. Lamb | perseus | texts/tlg0540/tlg006/text-001.xml
+tlg0540.tlg007.local001 | LYSIAS Orat. | Areopagiticus | W.R.M. Lamb | perseus | texts/tlg0540/tlg007/text-001.xml
+tlg0540.tlg008.local001 | LYSIAS Orat. | Κατηγορία πρὸς τοὺς συνουσιαστὰς κακολογιῶν [Sp.] | W.R.M. Lamb | perseus | texts/tlg0540/tlg008/text-001.xml
+tlg0540.tlg009.local001 | LYSIAS Orat. | Pro milite | W.R.M. Lamb | perseus | texts/tlg0540/tlg009/text-001.xml
+tlg0540.tlg010.local001 | LYSIAS Orat. | In Theomnestum 1 | W.R.M. Lamb | perseus | texts/tlg0540/tlg010/text-001.xml
+tlg0540.tlg011.local001 | LYSIAS Orat. | In Theomnestum 2 | W.R.M. Lamb | perseus | texts/tlg0540/tlg011/text-001.xml
+tlg0540.tlg012.local001 | LYSIAS Orat. | In Eratosthenem | W.R.M. Lamb | perseus | texts/tlg0540/tlg012/text-001.xml
+tlg0540.tlg013.local001 | LYSIAS Orat. | In Agoratum | W.R.M. Lamb | perseus | texts/tlg0540/tlg013/text-001.xml
+tlg0540.tlg014.local001 | LYSIAS Orat. | In Alcibiadem 1 | W.R.M. Lamb | perseus | texts/tlg0540/tlg014/text-001.xml
+tlg0540.tlg015.local001 | LYSIAS Orat. | In Alcibiadem 2 | W.R.M. Lamb | perseus | texts/tlg0540/tlg015/text-001.xml
+tlg0540.tlg016.local001 | LYSIAS Orat. | Pro Mantitheo | W.R.M. Lamb | perseus | texts/tlg0540/tlg016/text-001.xml
+tlg0540.tlg017.local001 | LYSIAS Orat. | Πρὸς τὸ δημόσιον περὶ τῶν Ἐράτωνος χρημάτων | W.R.M. Lamb | perseus | texts/tlg0540/tlg017/text-001.xml
+tlg0540.tlg018.local001 | LYSIAS Orat. | Περὶ τῆς δημεύσεως <τῶν> τοῦ Νικίου ἀδελφοῦ ἐπίλογος | W.R.M. Lamb | perseus | texts/tlg0540/tlg018/text-001.xml
+tlg0540.tlg019.local001 | LYSIAS Orat. | Ὑπὲρ τῶν Ἀριστοφάνους χρημάτων, πρὸς τὸ δημόσιον | W.R.M. Lamb | perseus | texts/tlg0540/tlg019/text-001.xml
+tlg0540.tlg020.local001 | LYSIAS Orat. | Pro Polystrato | W.R.M. Lamb | perseus | texts/tlg0540/tlg020/text-001.xml
+tlg0540.tlg021.local001 | LYSIAS Orat. | Ἀπολογία δωροδοκίας ἀπαράσημος | W.R.M. Lamb | perseus | texts/tlg0540/tlg021/text-001.xml
+tlg0540.tlg022.local001 | LYSIAS Orat. | Κατὰ τῶν σιτοπωλῶν | W.R.M. Lamb | perseus | texts/tlg0540/tlg022/text-001.xml
+tlg0540.tlg023.local001 | LYSIAS Orat. | In Pancleonem | W.R.M. Lamb | perseus | texts/tlg0540/tlg023/text-001.xml
+tlg0540.tlg024.local001 | LYSIAS Orat. | Ὑπὲρ τοῦ ἀδυνάτου | W.R.M. Lamb | perseus | texts/tlg0540/tlg024/text-001.xml
+tlg0540.tlg025.local001 | LYSIAS Orat. | [Δήμου καταλύσεως] ἀπολογία | W.R.M. Lamb | perseus | texts/tlg0540/tlg025/text-001.xml
+tlg0540.tlg026.local001 | LYSIAS Orat. | Περὶ τῆς Εὐάνδρου δοκιμασίας | W.R.M. Lamb | perseus | texts/tlg0540/tlg026/text-001.xml
+tlg0540.tlg027.local001 | LYSIAS Orat. | In Epicratem | W.R.M. Lamb | perseus | texts/tlg0540/tlg027/text-001.xml
+tlg0540.tlg028.local001 | LYSIAS Orat. | In Ergoclem | W.R.M. Lamb | perseus | texts/tlg0540/tlg028/text-001.xml
+tlg0540.tlg029.local001 | LYSIAS Orat. | In Philocratem | W.R.M. Lamb | perseus | texts/tlg0540/tlg029/text-001.xml
+tlg0540.tlg030.local001 | LYSIAS Orat. | In Nicomachum | W.R.M. Lamb | perseus | texts/tlg0540/tlg030/text-001.xml
+tlg0540.tlg031.local001 | LYSIAS Orat. | In Philonem | W.R.M. Lamb | perseus | texts/tlg0540/tlg031/text-001.xml
+tlg0540.tlg032.local001 | LYSIAS Orat. | In Diogitonem | W.R.M. Lamb | perseus | texts/tlg0540/tlg032/text-001.xml
+tlg0540.tlg033.local001 | LYSIAS Orat. | Olympiacus | W.R.M. Lamb | perseus | texts/tlg0540/tlg033/text-001.xml
+tlg0540.tlg034.local001 | LYSIAS Orat. | Περὶ τοῦ μὴ καταλῦσαι τὴν πάτριον πολιτείαν Ἀθήνησι | W.R.M. Lamb | perseus | texts/tlg0540/tlg034/text-001.xml
+tlg0543.tlg001.local001 | POLYBIUS Hist. | Historiae | Theodor Büttner-Wobst | perseus | texts/tlg0543/tlg001/text-001.xml
+tlg0550.tlg001.local001 | APOLLONIUS Geom. | Conica | J. L. Heiberg | ogl | texts/tlg0550/tlg001/text-001.xml
+tlg0552.tlg001.local001 | ARCHIMEDES Geom. | De sphaera et cylindro | Charles Mugler | ogl | texts/tlg0552/tlg001/text-001.xml
+tlg0552.tlg002.local001 | ARCHIMEDES Geom. | Dimensio circuli | Charles Mugler | ogl | texts/tlg0552/tlg002/text-001.xml
+tlg0552.tlg003.local001 | ARCHIMEDES Geom. | De conoidibus et sphaeroidibus | Charles Mugler | ogl | texts/tlg0552/tlg003/text-001.xml
+tlg0552.tlg004.local001 | ARCHIMEDES Geom. | De lineis spiralibus | Charles Mugler | ogl | texts/tlg0552/tlg004/text-001.xml
+tlg0552.tlg005.local001 | ARCHIMEDES Geom. | De planorum aequilibriis | Charles Mugler | ogl | texts/tlg0552/tlg005/text-001.xml
+tlg0552.tlg006.local001 | ARCHIMEDES Geom. | Arenarius | Charles Mugler | ogl | texts/tlg0552/tlg006/text-001.xml
+tlg0552.tlg007.local001 | ARCHIMEDES Geom. | Quadratura parabolae | Charles Mugler | ogl | texts/tlg0552/tlg007/text-001.xml
+tlg0552.tlg008.local001 | ARCHIMEDES Geom. | De corporibus fluitantibus | Charles Mugler | ogl | texts/tlg0552/tlg008/text-001.xml
+tlg0552.tlg009.local001 | ARCHIMEDES Geom. | Stomachion | Charles Mugler | ogl | texts/tlg0552/tlg009/text-001.xml
+tlg0552.tlg010.local001 | ARCHIMEDES Geom. | Ad Eratosthenem methodus | Charles Mugler | ogl | texts/tlg0552/tlg010/text-001.xml
+tlg0552.tlg011.local001 | ARCHIMEDES Geom. | Liber assumptorum | Charles Mugler | ogl | texts/tlg0552/tlg011/text-001.xml
+tlg0552.tlg012.local001 | ARCHIMEDES Geom. | Problema bovinum | Charles Mugler | ogl | texts/tlg0552/tlg012/text-001.xml
+tlg0609.tlg001.local001 | TRYPHON I Gramm. | Περὶ τρόπων | Leonhard von Spengel | ogl | texts/tlg0609/tlg001/text-001.xml
+tlg0627.tlg001.local001 | HIPPOCRATES Med. et CORPUS HIP- | De prisca medicina | Émile Littré | ogl | texts/tlg0627/tlg001/text-001.xml
+tlg0627.tlg002.local001 | HIPPOCRATES Med. et CORPUS HIP- | De ae+re aquis et locis | Émile Littré | ogl | texts/tlg0627/tlg002/text-001.xml
+tlg0627.tlg003.local001 | HIPPOCRATES Med. et CORPUS HIP- | Prognosticon | Émile Littré | ogl | texts/tlg0627/tlg003/text-001.xml
+tlg0627.tlg004.local001 | HIPPOCRATES Med. et CORPUS HIP- | De diaeta in morbis acutis | Émile Littré | ogl | texts/tlg0627/tlg004/text-001.xml
+tlg0627.tlg005.local001 | HIPPOCRATES Med. et CORPUS HIP- | De diaeta acutorum | Émile Littré | ogl | texts/tlg0627/tlg005/text-001.xml
+tlg0627.tlg006.local001 | HIPPOCRATES Med. et CORPUS HIP- | De morbis popularibus | Émile Littré | ogl | texts/tlg0627/tlg006/text-001.xml
+tlg0627.tlg007.local001 | HIPPOCRATES Med. et CORPUS HIP- | De capitis vulneribus | Émile Littré | ogl | texts/tlg0627/tlg007/text-001.xml
+tlg0627.tlg008.local001 | HIPPOCRATES Med. et CORPUS HIP- | De officina medici | Émile Littré | ogl | texts/tlg0627/tlg008/text-001.xml
+tlg0627.tlg009.local001 | HIPPOCRATES Med. et CORPUS HIP- | De fracturis | Émile Littré | ogl | texts/tlg0627/tlg009/text-001.xml
+tlg0627.tlg010.local001 | HIPPOCRATES Med. et CORPUS HIP- | De articulis | Émile Littré | ogl | texts/tlg0627/tlg010/text-001.xml
+tlg0627.tlg011.local001 | HIPPOCRATES Med. et CORPUS HIP- | Vectiarius | Émile Littré | ogl | texts/tlg0627/tlg011/text-001.xml
+tlg0627.tlg012.local001 | HIPPOCRATES Med. et CORPUS HIP- | Aphorismi | Émile Littré | ogl | texts/tlg0627/tlg012/text-001.xml
+tlg0627.tlg013.local001 | HIPPOCRATES Med. et CORPUS HIP- | Jusjurandum | Émile Littré | ogl | texts/tlg0627/tlg013/text-001.xml
+tlg0627.tlg014.local001 | HIPPOCRATES Med. et CORPUS HIP- | Lex | Émile Littré | ogl | texts/tlg0627/tlg014/text-001.xml
+tlg0627.tlg015.local001 | HIPPOCRATES Med. et CORPUS HIP- | De humoribus | Émile Littré | ogl | texts/tlg0627/tlg015/text-001.xml
+tlg0627.tlg016.local001 | HIPPOCRATES Med. et CORPUS HIP- | Prorrheticon | Émile Littré | ogl | texts/tlg0627/tlg016/text-001.xml
+tlg0627.tlg017.local001 | HIPPOCRATES Med. et CORPUS HIP- | Coa praesagia | Émile Littré | ogl | texts/tlg0627/tlg017/text-001.xml
+tlg0627.tlg018.local001 | HIPPOCRATES Med. et CORPUS HIP- | De arte | Émile Littré | ogl | texts/tlg0627/tlg018/text-001.xml
+tlg0627.tlg019.local001 | HIPPOCRATES Med. et CORPUS HIP- | De natura hominis | Émile Littré | ogl | texts/tlg0627/tlg019/text-001.xml
+tlg0627.tlg020.local001 | HIPPOCRATES Med. et CORPUS HIP- | De diaeta salubri | Émile Littré | ogl | texts/tlg0627/tlg020/text-001.xml
+tlg0627.tlg021.local001 | HIPPOCRATES Med. et CORPUS HIP- | De flatibus | Émile Littré | ogl | texts/tlg0627/tlg021/text-001.xml
+tlg0627.tlg022.local001 | HIPPOCRATES Med. et CORPUS HIP- | De humidorum usu | Émile Littré | ogl | texts/tlg0627/tlg022/text-001.xml
+tlg0627.tlg023.local001 | HIPPOCRATES Med. et CORPUS HIP- | De morbis iiii | Émile Littré | ogl | texts/tlg0627/tlg023/text-001.xml
+tlg0627.tlg025.local001 | HIPPOCRATES Med. et CORPUS HIP- | De affectionibus | Émile Littré | ogl | texts/tlg0627/tlg025/text-001.xml
+tlg0627.tlg026.local001 | HIPPOCRATES Med. et CORPUS HIP- | De locis in homine | Émile Littré | ogl | texts/tlg0627/tlg026/text-001.xml
+tlg0627.tlg027.local001 | HIPPOCRATES Med. et CORPUS HIP- | De morbo sacro | Émile Littré | ogl | texts/tlg0627/tlg027/text-001.xml
+tlg0627.tlg028.local001 | HIPPOCRATES Med. et CORPUS HIP- | De ulceribus | Émile Littré | ogl | texts/tlg0627/tlg028/text-001.xml
+tlg0627.tlg029.local001 | HIPPOCRATES Med. et CORPUS HIP- | De haemorrhoidibus | Émile Littré | ogl | texts/tlg0627/tlg029/text-001.xml
+tlg0627.tlg030.local001 | HIPPOCRATES Med. et CORPUS HIP- | De fistulis | Émile Littré | ogl | texts/tlg0627/tlg030/text-001.xml
+tlg0627.tlg031.local001 | HIPPOCRATES Med. et CORPUS HIP- | De diaeta iiv | Émile Littré | ogl | texts/tlg0627/tlg031/text-001.xml
+tlg0627.tlg032.local001 | HIPPOCRATES Med. et CORPUS HIP- | De affectionibus interioribus | Émile Littré | ogl | texts/tlg0627/tlg032/text-001.xml
+tlg0627.tlg033.local001 | HIPPOCRATES Med. et CORPUS HIP- | De natura muliebri | Émile Littré | ogl | texts/tlg0627/tlg033/text-001.xml
+tlg0627.tlg035.local001 | HIPPOCRATES Med. et CORPUS HIP- | De octimestri partu | Émile Littré | ogl | texts/tlg0627/tlg035/text-001.xml
+tlg0627.tlg036.local001 | HIPPOCRATES Med. et CORPUS HIP- | De mulierum affectibus iiii | Émile Littré | ogl | texts/tlg0627/tlg036/text-001.xml
+tlg0627.tlg037.local001 | HIPPOCRATES Med. et CORPUS HIP- | De virginum morbis | Émile Littré | ogl | texts/tlg0627/tlg037/text-001.xml
+tlg0627.tlg038.local001 | HIPPOCRATES Med. et CORPUS HIP- | De superfetatione | Émile Littré | ogl | texts/tlg0627/tlg038/text-001.xml
+tlg0627.tlg039.local001 | HIPPOCRATES Med. et CORPUS HIP- | De exsectione foetus | Émile Littré | ogl | texts/tlg0627/tlg039/text-001.xml
+tlg0627.tlg040.local001 | HIPPOCRATES Med. et CORPUS HIP- | De anatome | Émile Littré | ogl | texts/tlg0627/tlg040/text-001.xml
+tlg0627.tlg041.local001 | HIPPOCRATES Med. et CORPUS HIP- | De dentitione | Émile Littré | ogl | texts/tlg0627/tlg041/text-001.xml
+tlg0627.tlg042.local001 | HIPPOCRATES Med. et CORPUS HIP- | De glandulis | Émile Littré | ogl | texts/tlg0627/tlg042/text-001.xml
+tlg0627.tlg045.local001 | HIPPOCRATES Med. et CORPUS HIP- | De corde | Émile Littré | ogl | texts/tlg0627/tlg045/text-001.xml
+tlg0627.tlg046.local001 | HIPPOCRATES Med. et CORPUS HIP- | De alimento | Émile Littré | ogl | texts/tlg0627/tlg046/text-001.xml
+tlg0627.tlg047.local001 | HIPPOCRATES Med. et CORPUS HIP- | De visu | Émile Littré | ogl | texts/tlg0627/tlg047/text-001.xml
+tlg0627.tlg048.local001 | HIPPOCRATES Med. et CORPUS HIP- | De ossium natura | Émile Littré | ogl | texts/tlg0627/tlg048/text-001.xml
+tlg0627.tlg049.local001 | HIPPOCRATES Med. et CORPUS HIP- | De medico | Émile Littré | ogl | texts/tlg0627/tlg049/text-001.xml
+tlg0627.tlg050.local001 | HIPPOCRATES Med. et CORPUS HIP- | De decente habitu | Émile Littré | ogl | texts/tlg0627/tlg050/text-001.xml
+tlg0627.tlg051.local001 | HIPPOCRATES Med. et CORPUS HIP- | Praeceptiones | Émile Littré | ogl | texts/tlg0627/tlg051/text-001.xml
+tlg0627.tlg052.local001 | HIPPOCRATES Med. et CORPUS HIP- | De judicationibus | Émile Littré | ogl | texts/tlg0627/tlg052/text-001.xml
+tlg0627.tlg053.local001 | HIPPOCRATES Med. et CORPUS HIP- | De diebus judicatoriis | Émile Littré | ogl | texts/tlg0627/tlg053/text-001.xml
+tlg0627.tlg055.local001 | HIPPOCRATES Med. et CORPUS HIP- | Epistulae | Émile Littré | ogl | texts/tlg0627/tlg055/text-001.xml
+tlg0629.tlg001.local001 | PERIANDER <Phil.> | Epistulae | Rudolf Hercher | ogl | texts/tlg0629/tlg001/text-001.xml
+tlg0633.tlg001.local001 | Lysis Phil. | Epistula ad Hipparchum | Rudolf Hercher | ogl | texts/tlg0633/tlg001/text-001.xml
+tlg0639.tlg001.local001 | MENECRATES Med. | Epistula | Rudolf Hercher | ogl | texts/tlg0639/tlg001/text-001.xml
+tlg0655.tlg001.local001 | PARTHENIUS Myth. | Narrationes amatoriae | Rudolf Hercher | perseus | texts/tlg0655/tlg001/text-001.xml
+tlg0656.tlg001.local001 | DIOSCORIDES PEDANIUS Med. | De materia medica | Max Wellmann | ogl | texts/tlg0656/tlg001/text-001.xml
+tlg0656.tlg002.local001 | DIOSCORIDES PEDANIUS Med. | Euporista | Max Wellman | ogl | texts/tlg0656/tlg002/text-001.xml
+tlg0751.tlg034.local001 | Pseudo-HIPPOCRATES Med. | De septimestri partu | Émile Littré | ogl | texts/tlg0751/tlg034/text-001.xml
+tlg1129.tlg001.local001 | ANONYMI DE BARBARISMO ET SO- | De barbarismo et soloecismo | Ludwig Caspar Valckenaer | ogl | texts/tlg1129/tlg001/text-001.xml
+tlg1181.tlg001.local001 | ARISTARCHUS Astron. | De magnitudinibus et distantiis solis et lunae | Sir Thomas Heath | ogl | texts/tlg1181/tlg001/text-001.xml
+tlg1194.tlg001.local001 | ARISTONICUS Gramm. | De signis Odysseae | Otto Carnuth | ogl | texts/tlg1194/tlg001/text-001.xml
+tlg1210.tlg001.local001 | AUTOLYCUS Astron. | De sphaera quae movetur | Friedrich Hultsch | ogl | texts/tlg1210/tlg001/text-001.xml
+tlg1210.tlg002.local001 | AUTOLYCUS Astron. | De ortibus et occasibus | Friedrich Hultsch | ogl | texts/tlg1210/tlg002/text-001.xml
+tlg1383.tlg001.local001 | GEMINUS Astron. | Elementa astronomiae | Charles Manitius | ogl | texts/tlg1383/tlg001/text-001.xml
+tlg1431.tlg003.local001 | HIPPARCHUS Astron. et Geogr. | In Arati et Eudoxi phaenomena commentariorum libri iii | Karl Manitius | ogl | texts/tlg1431/tlg003/text-001.xml
+tlg1463.tlg001.local001 | LIBER ENOCH | Apocalypsis Enochi | Henry Barclay Swete D.D. | ogl | texts/tlg1463/tlg001/text-001.xml
+tlg1486.tlg001.local001 | MATRON Parodius | Convivium Atticum | Paul Brandt | ogl | texts/tlg1486/tlg001/text-001.xml
+tlg1595.tlg221.local001 | PHILODEMUS Phil. | Περὶ μουσικῆς (P. Herc. 225, 411, 424, 1094, 1497, 1572, 1575, 1576, 1578, 1583) | Johannes Kemke | ogl | texts/tlg1595/tlg221/text-001.xml
+tlg1595.tlg370.local001 | PHILODEMUS Phil. | Περὶ ῥητορικῆς (P. Herc. 220, 221, 224, 240, 245, 250, 380, 398, 408, 409, 425, 426, 455, 467, 468, 473, 1004, 1007, 1015/832, 1078/1080, 1079, 1086, 1095, 1114, 1117, 1423, 1426, 1427, 1506, 1573, 1580, 1612, 1633, 1669, 1672, 1674) | Siegfried Sudhaus | ogl | texts/tlg1595/tlg370/text-001.xml
+tlg1699.tlg001.local001 | TELES Phil. | Περὶ τοῦ δοκεῖν καὶ τοῦ εἶναι | Otto Hense | ogl | texts/tlg1699/tlg001/text-001.xml
+tlg1699.tlg002.local001 | TELES Phil. | Περὶ αὐταρκείας | Otto Hense | ogl | texts/tlg1699/tlg002/text-001.xml
+tlg1699.tlg003.local001 | TELES Phil. | Περὶ φυγῆς | Otto Hense | ogl | texts/tlg1699/tlg003/text-001.xml
+tlg1699.tlg004.local001 | TELES Phil. | Περὶ συγκρίσεως πενίας καὶ πλούτου (ap. Stobaeum) | Otto Hense | ogl | texts/tlg1699/tlg004/text-001.xml
+tlg1699.tlg005.local001 | TELES Phil. | Περὶ συγκρίσεως πενίας καὶ πλούτου (ap. Stobaeum) | Otto Hense | ogl | texts/tlg1699/tlg005/text-001.xml
+tlg1699.tlg006.local001 | TELES Phil. | Περὶ τοῦ μὴ εἶναι τέλος ἡδονήν | Otto Hense | ogl | texts/tlg1699/tlg006/text-001.xml
+tlg1699.tlg007.local001 | TELES Phil. | Περὶ περιστάσεων | Otto Hense | ogl | texts/tlg1699/tlg007/text-001.xml
+tlg1699.tlg008.local001 | TELES Phil. | Περὶ ἀπαθείας | Otto Hense | ogl | texts/tlg1699/tlg008/text-001.xml
+tlg1705.tlg001.local001 | THALES Phil. | Epistulae | Rudolf Hercher | ogl | texts/tlg1705/tlg001/text-001.xml
+tlg1719.tlg001.local001 | THEODOSIUS Astron. et Math. | Sphaerica | Ernst Nizze | ogl | texts/tlg1719/tlg001/text-001.xml
+tlg1763.tlg001.local001 | TRYPHON II Gramm. | De tropis | Leonhard von Spengel | ogl | texts/tlg1763/tlg001/text-001.xml
+tlg1799.tlg001.local001 | EUCLIDES Geom. | Elementa | Johan Ludvig Heiberg | perseus | texts/tlg1799/tlg001/text-001.xml
+tlg1799.tlg007.local001 | EUCLIDES Geom. | Data | Johan Ludvig Heiberg, Heinrich Menge | ogl | texts/tlg1799/tlg007/text-001.xml
+tlg1799.tlg008.local001 | EUCLIDES Geom. | Data | Johan Ludvig Heiberg, Heinrich Menge | ogl | texts/tlg1799/tlg008/text-001.xml
+tlg1799.tlg009.local001 | EUCLIDES Geom. | Optica | Johan Ludvig Heiberg, Heinrich Menge | ogl | texts/tlg1799/tlg009/text-001.xml
+tlg1799.tlg010.local001 | EUCLIDES Geom. | Opticorum recensio Theonis | Johan Ludvig Heiberg, Heinrich Menge | ogl | texts/tlg1799/tlg010/text-001.xml
+tlg1799.tlg011.local001 | EUCLIDES Geom. | Catoptrica | Johan Ludvig Heiberg, Heinrich Menge | ogl | texts/tlg1799/tlg011/text-001.xml
+tlg1799.tlg012.local001 | EUCLIDES Geom. | Phaenomena | Heinrich Menge | ogl | texts/tlg1799/tlg012/text-001.xml
+tlg1799.tlg013.local001 | EUCLIDES Geom. | Phaenomena | Heinrich Menge | ogl | texts/tlg1799/tlg013/text-001.xml
+tlg1799.tlg014.local001 | EUCLIDES Geom. | Phaenomena | Heinrich Menge | ogl | texts/tlg1799/tlg014/text-001.xml
+tlg1799.tlg015.local001 | EUCLIDES Geom. | Sectio canonis | Heinrich Menge | ogl | texts/tlg1799/tlg015/text-001.xml
+tlg1799.tlg017.local001 | EUCLIDES Geom. | Epigramma | Heinrich Menge | ogl | texts/tlg1799/tlg017/text-001.xml
+tlg1802.tlg001.local001 | HOMERICA | Versus heroici Homero adscripti | Thomas W. Allen | ogl | texts/tlg1802/tlg001/text-001.xml
+tlg2138.tlg001.local001 | CANTICUM EURIPIDIS | Ex Orestis stasimo i (P. Vindob. 2315) | Karl von Jan | ogl | texts/tlg2138/tlg001/text-001.xml

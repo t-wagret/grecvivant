@@ -308,6 +308,19 @@ export const ressources = {
       ],
     },
     {
+      title: "Outils de recherche",
+      description:
+        "Pour explorer des lectures possibles dans les textes grecs, sans confondre attestation et certitude papyrologique.",
+      items: [
+        {
+          title: "Philodème — lettres voisines",
+          kind: "Outil de recherche",
+          note: "Explorer les lettres précédentes et suivantes, les lacunes de longueur approximative et des parallèles dans des œuvres datées avant 79. Version publique réduite aux éditions dont la licence est explicite : 20 sections de Philodème, puis 447 œuvres en parallèle ; corpus et fréquences séparés.",
+          href: "/philodeme/Philodeme-Lettres.html",
+        },
+      ],
+    },
+    {
       title: "Lecteurs et textes gradués",
       description:
         "Des livres conçus pour lire le grec en continu dès le début : texte grec accompagné de notes ou de vocabulaire, sans traduction.",
