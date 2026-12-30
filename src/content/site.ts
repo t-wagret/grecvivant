@@ -313,9 +313,9 @@ export const ressources = {
         "Pour explorer des lectures possibles dans les textes grecs, sans confondre attestation et certitude papyrologique.",
       items: [
         {
-          title: "Philodème — lettres voisines",
+          title: "The Greek Library — lettres voisines",
           kind: "Outil de recherche",
-          note: "Explorer les lettres précédentes et suivantes, les lacunes de longueur approximative et des parallèles dans des œuvres datées avant 79. Version publique réduite aux éditions dont la licence est explicite : 20 sections de Philodème, puis 447 œuvres en parallèle ; corpus et fréquences séparés.",
+          note: "Explorer les lettres précédentes et suivantes et les lacunes approximatives à partir d’œuvres datées avant 79 dans The Greek Library. Philodème reste consultable dans un mode distinct, sans mélanger les fréquences. Version publique réduite aux éditions dont la licence est explicite (447 œuvres, dont 2 de Philodème).",
           href: "/philodeme/Philodeme-Lettres.html",
         },
       ],
